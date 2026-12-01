@@ -98,3 +98,28 @@ a[target="_blank"]::after {
     width:       1em;
     height:      1em;
 }
+
+/*
+ * RTL layout for Google-translated pages (Hebrew, Arabic, Persian...)
+ * Google Translate adds the class "translated-rtl" to <html> for RTL languages.
+ * These rules only apply then, so the English site is unaffected.
+ */
+html.translated-rtl body {
+    direction:  rtl;
+    text-align: right;
+}
+
+/* Keep code, commands and identifiers (e.g. TEAMID) left-to-right */
+html.translated-rtl pre,
+html.translated-rtl code,
+html.translated-rtl kbd,
+html.translated-rtl .highlight {
+    direction:  ltr;
+    text-align: left;
+}
+
+/* Put the new-tab arrow on the correct side in RTL */
+html.translated-rtl a[target="_blank"]::after {
+    margin-left:  0;
+    margin-right: 0.2em;
+}
