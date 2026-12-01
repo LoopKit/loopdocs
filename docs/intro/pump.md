@@ -38,7 +38,7 @@ These types of pumps are compatible with the *Loop* app.
 
 Some pumps need a special branch. Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
 
-* [Dana-i / DanaRS-v3](#sooil-dana-pumps) (new pump manager, work in progress, included in `feat/all-managers` branch)
+* [Dana-i / Dana-i2 / DanaRS-v3](#sooil-dana-pumps) (new pump manager, work in progress, included in `feat/all-managers` branch)
 * [Tandem Mobi](#tandem-mobi) (in open beta, work in progress)
 
 - - -
@@ -182,22 +182,29 @@ If you are in the position of being able to choose from different pump models, t
 
     Read these pages in LoopDocs:
 
-    * [Add a Dana Pump](../setup/add-pump.md#dana-i-danars-v3-setup){: target="_blank" }
+    * [Add a Dana Pump](../setup/add-pump.md#dana-setup){: target="_blank" }
     * [Dana Troubleshooting](../troubleshooting/dana-faq.md){: target="_blank" }
 
-**Every Dana pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Dana-i / DanaRS-v3 with the *Loop* app.**
+**Every Dana pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Dana-i / Dana-i2 / DanaRS-v3 with the *Loop* app.**
 
 ### Dana-i
 
-The Dana-i is the latest and greatest from the Korean pump manufacturer Sooil, released in 2020.
+The Dana-i was released in 2020 by the Korean pump manufacturer Sooil.
 
 ![Dana-i](img/dana-i.png){width="250"}
+{align="center"}
+
+### Dana-i2
+
+The Dana-i2 is the newest Dana model from Sooil. Build the latest `feat/all-managers` to get it.
+
+![Dana-i2](img/dana-i2.png){width="250"}
 {align="center"}
 
 ### DanaRS
 
 DanaRS pumps with firmware version v1 are not supported. Only firmware version v3 and newer are supported with the *Loop* app.
-[Check here](../setup/add-pump.md#dana-i-danars-v3-setup) to see how to check your firmware version.
+[Check here](../setup/add-pump.md#check-dana-pump-version) to see how to check your firmware version.
 
 ![DanaRS-v3](img/danars.png){width="250"}
 {align="center"}

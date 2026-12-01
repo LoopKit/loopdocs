@@ -2,7 +2,7 @@
     
     This page is under development. 
 
-    The addition of the Dana-i and DanaRS-v3 pump to iOS Open-Source Automated Insulin Delivery systems is new.
+    The addition of the Dana-i, Dana-i2 and DanaRS-v3 pumps to iOS Open-Source Automated Insulin Delivery systems is new.
     
     Please review the [DanaKit Issues](https://github.com/bastiaanv/DanaKit/issues) page for open issues reported for the DanaKit Pump Manager.
 
@@ -25,5 +25,5 @@
 
 Most of the information needed for the Dana pump can be found here:
 
-* [How to add a Dana Pump](../setup/add-pump.md#dana-i-danars-v3-setup){: target="_blank" }
+* [How to add a Dana Pump](../setup/add-pump.md#dana-setup){: target="_blank" }
 * [Dana Troubleshooting](../troubleshooting/dana-faq.md){: target="_blank" }
