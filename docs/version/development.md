@@ -58,7 +58,7 @@ The `dev` branch is subject to frequent updates. Follow along in zulipchat for i
 
 Those on the Dana pump must keep building the feature branch, `feat/all-managers`, which is kept up-to-date with the `dev` branch.
 
-* Right now `feat/all-managers` is one step ahead of `dev`: it already has the v3.14.14 hotfix updates that are waiting to be merged into `main` and `dev` ([LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" })
+* Right now `feat/all-managers` is one step ahead of `dev`: it already has the interim version of the v3.14.14 hotfix updates that are waiting to be merged into `main` and `dev` ([LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" })
 
 ### Branches
 
@@ -92,7 +92,7 @@ The table below lists active branches.
 | `main` | 3.14.13 | 13 Nov 2026 | [released code](releases.md#v31413-highlights){: target="_blank" } |
 | `dev` | 3.14.13 | expect `next-dev` to be merged here soon | [Status for `dev` Branch](#status-for-dev-branch) |
 | `next-dev` | 3.15.2 | subject to rapid change | [Status for `next-dev` Branch](#status-for-next-dev-branch)|
-| `feat/all-managers` | 3.14.14 | 1 Dec 2026| This branch has the v3.14.14 hotfix updates ([PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }), which are not yet in `main` or `dev`<br>It also provides `DanaKit @ a162b22` support, which adds the Dana-i2<br>**Please read** [Status for Dana Support](#status-for-dana-support)<br>**Please read** [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
+| `feat/all-managers` | 3.14.14 | 1 Dec 2026| This branch has the interim version of the v3.14.14 hotfix updates ([PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }), which are not yet in `main` or `dev`<br>It also provides `DanaKit @ a162b22` support, which adds the Dana-i2<br>**Please read** [Status for Dana Support](#status-for-dana-support)<br>**Please read** [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
 | `feat/tandem-next-dev` | 3.15.2 | subject to rapid change | Tandem Mobi open beta<br>Must have a Tandem Mobi<br>Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737)<br>**Please read** [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
 
 #### Tandem Mobi Open Beta
@@ -248,7 +248,7 @@ Eversense support was added to the released code, `main`, v3.14.2 or later.
 For Dana support, you must build a new feature branch, `feat/all-managers`.
 
 !!! important "Build v3.14.14"
-    The latest feat/all-managers has the v3.14.14 hotfix updates, along with earlier fixes for connectivity. The v3.14.14 release is not out yet; its changes are listed in [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }.
+    The latest feat/all-managers has the interim version of the v3.14.14 hotfix updates, along with earlier fixes for connectivity. The v3.14.14 release is not out yet; its changes are listed in [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }.
 
     * If your build does not say v3.14.14, please rebuild
     * See [v3.14.13 Highlights](releases.md#v31413-highlights){: target="_blank" } and [v3.14.12 Highlights](releases.md#v31412-highlights){: target="_blank" } for earlier updates that are also included
