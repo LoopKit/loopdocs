@@ -22,8 +22,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Minimed](#medtronic-setup)
         * Note: only some Medtronic Minimed pumps are compatible
         * Please refer to [Compatible Pump](../intro/pump.md#check-medtronic-pump-version) for additional details
-    * [Dana-i / DanaRS-v3](#dana-i-danars-v3-setup) (**work-in-progress; new pump manager, use with care**)
-        * Note: DanaRS-v1 or any Dana Korean versions are not supported
+    * [Dana](#dana-setup) (**work-in-progress; new pump manager, use with care**)
     * Insulin Pump Simulator
 
 === "Loop 4"
@@ -67,7 +66,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Omnipod Setup](#omnipod-setup)
     * [Medtrum Nano Setup](#medtrum-nano-setup)
     * [Medtronic Minimed Setup](#medtronic-setup)
-    * [Dana Setup](#dana-i-danars-v3-setup)
+    * [Dana Setup](#dana-setup)
 
     !!! note "Feature Branch Pumps"
         Dana only appears in the list of pumps if you built a feature branch that includes that pump manager.
@@ -363,18 +362,18 @@ Now that your pump is paired with Loop, you should select the type of battery yo
 
 The Medtronic status and commands available are shown in the [Pump Settings](../pumps/medtronic.md) page.
 
-## Dana-i / DanaRS-v3 Setup
+## Dana Setup
 
 !!! note "*Loop* 4"
     Dana is not available in the `next-dev` branch (*Loop* 4) at this time. This section applies to *Loop* 3 feature branches only.
 
 ### Check Dana Pump Version
 
-!!! info "Support for Dana-i"
-    All versions of the Dana-i are supported at the moment!
+!!! info "Support for Dana-i and Dana-i2"
+    All versions of the Dana-i and Dana-i2 are supported at the moment!
 
 !!! warning "Check your DanaRS version before starting"
-    Only the DanaRS firmware v3.0 or higher is supported, every other version is not supported or is untested (The korean versions are untested for example).
+    Only the DanaRS firmware v3.0 or higher is supported, every other version is not supported or is untested.
     To check your DanaRS version, please go to "Analyze" -> "Model information". The version should be at least `xxx-3.0.0`.
 
     ![DanaRS-v3 version menu](img/danars-v3-version.jpeg){width="450"}
@@ -401,11 +400,11 @@ You must build a feature branch to get Dana support in Loop
 
 You can only add the Dana when no pump is selected. If you already have a pump selected, you must first delete the pump as detailed in [Change Pump Type](#change-pump-type).
 
-1. Select [Dana-i / DanaRS-v3](#select-dana-idanars-v3)
+1. Select [Dana-i/RS](#select-dana-irs)
 1. Select [Insulin Type](#insulin-type)
 1. Select [Delivery speed](#delivery-speed)
 1. [Pair Dana](#pair-dana)
-    * [Dana-i pump](#pairing-dana-i)
+    * [Dana-i or Dana-i2 pump](#pairing-dana-i-or-dana-i2)
     * [DanaRS-v3 pump](#pairing-danars-v3)
 1. (Optional): Enable [silent pump tones](#optional-enable-silent-pump-tones)
 1. (Optional): [Check if you need a heartbeat](#optional-check-if-you-need-a-heartbeat)
@@ -423,11 +422,11 @@ The example below is from a Dana-i, but is the same for every Dana pump
 ![Dana-i SN example](img/dana-i-sn.jpg){width="450"}
 {align="center"}
 
-### Select Dana-i/DanaRS-v3
+### Select Dana-i/RS
 
 When you select the "Dana-i/RS" option in the Add Pump screen, you will be prompted to select your pump model.
 
-Choose the pump you plan to use: either Dana-i or DanaRS-v3. You will see a third option, but it is not supported at this time.
+Choose the pump you plan to use: either Dana-i/i2 (for a Dana-i or Dana-i2) or DanaRS-v3.
 
 After this selection, you will get a short description on how the pairing process will work.
 
@@ -456,16 +455,16 @@ After you choose Delivery Speed, you will land on the Dana scanning page.
 This page will show all the Dana pumps it could find in your area.
 Once you see your [device name](#device-name) in the list, click on it and Loop will try to connect to pair with:
 
-* [Dana-i](#pairing-dana-i)
+* [Dana-i or Dana-i2](#pairing-dana-i-or-dana-i2)
 * [DanaRS-v3](#pairing-danars-v3)
 
-#### Pairing Dana-i
+#### Pairing Dana-i or Dana-i2
 
-Once connected, your Dana-i will prompt you with a question if you want to connect.
-Accept this and you will see a code on your Dana-i.
+Once connected, your Dana-i or Dana-i2 will prompt you with a question if you want to connect.
+Accept this and you will see a code on your pump.
 Meanwhile, you will see the standard iOS Bluetooth pairing modal.
 Also accept this and fill in the code from your pump into iOS.
-After that is done, Loop is ready to use your Dana-i!
+After that is done, Loop is ready to use your Dana-i or Dana-i2!
 
 #### Pairing DanaRS-v3
 
