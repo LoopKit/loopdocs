@@ -1278,15 +1278,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dana-i-danars-v3-setup" class="md-nav__link">
+  <a href="#dana-setup" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dana-i / DanaRS-v3 Setup
+        Dana Setup
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Dana-i / DanaRS-v3 Setup">
+    <nav class="md-nav" aria-label="Dana Setup">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1345,10 +1345,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#select-dana-idanars-v3" class="md-nav__link">
+  <a href="#select-dana-irs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Select Dana-i/DanaRS-v3
+        Select Dana-i/RS
       
     </span>
   </a>
@@ -5156,15 +5156,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dana-i-danars-v3-setup" class="md-nav__link">
+  <a href="#dana-setup" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dana-i / DanaRS-v3 Setup
+        Dana Setup
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Dana-i / DanaRS-v3 Setup">
+    <nav class="md-nav" aria-label="Dana Setup">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -5223,10 +5223,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#select-dana-idanars-v3" class="md-nav__link">
+  <a href="#select-dana-irs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Select Dana-i/DanaRS-v3
+        Select Dana-i/RS
       
     </span>
   </a>
@@ -5481,10 +5481,7 @@
 <li>Please refer to <a href="../../intro/pump/#check-medtronic-pump-version">Compatible Pump</a> for additional details</li>
 </ul>
 </li>
-<li><a href="#dana-i-danars-v3-setup">Dana-i / DanaRS-v3</a> (<strong>work-in-progress; new pump manager, use with care</strong>)<ul>
-<li>Note: DanaRS-v1 or any Dana Korean versions are not supported</li>
-</ul>
-</li>
+<li><a href="#dana-setup">Dana</a> (<strong>work-in-progress; new pump manager, use with care</strong>)</li>
 <li>Insulin Pump Simulator</li>
 </ul>
 </div>
@@ -5535,7 +5532,7 @@
 <li><a href="#omnipod-setup"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Setup</a></li>
 <li><a href="#medtrum-nano-setup">Medtrum Nano Setup</a></li>
 <li><a href="#medtronic-setup">Medtronic Minimed Setup</a></li>
-<li><a href="#dana-i-danars-v3-setup">Dana Setup</a></li>
+<li><a href="#dana-setup">Dana Setup</a></li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Feature Branch Pumps</p>
@@ -5802,19 +5799,19 @@ From here, you can attach the patch to your body and complete the activation pro
 </li>
 </ol>
 <p>The Medtronic status and commands available are shown in the <a href="../../pumps/medtronic/">Pump Settings</a> page.</p>
-<h2 id="dana-i-danars-v3-setup">Dana-i / DanaRS-v3 Setup<a class="headerlink" href="#dana-i-danars-v3-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="dana-setup">Dana Setup<a class="headerlink" href="#dana-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
 <p>Dana is not available in the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4) at this time. This section applies to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 feature branches only.</p>
 </div>
 <h3 id="check-dana-pump-version">Check Dana Pump Version<a class="headerlink" href="#check-dana-pump-version" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition info">
-<p class="admonition-title">Support for Dana-i</p>
-<p>All versions of the Dana-i are supported at the moment!</p>
+<p class="admonition-title">Support for Dana-i and Dana-i2</p>
+<p>All versions of the Dana-i and Dana-i2 are supported at the moment!</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Check your DanaRS version before starting</p>
-<p>Only the DanaRS firmware v3.0 or higher is supported, every other version is not supported or is untested (The korean versions are untested for example).
+<p>Only the DanaRS firmware v3.0 or higher is supported, every other version is not supported or is untested.
 To check your DanaRS version, please go to "Analyze" -&gt; "Model information". The version should be at least <code>xxx-3.0.0</code>.</p>
 <p align="center"><img alt="DanaRS-v3 version menu" src="../img/danars-v3-version.jpeg" width="450" /></p>
 </div>
@@ -5837,11 +5834,11 @@ To check your DanaRS version, please go to "Analyze" -&gt; "Model information". 
 <h3 id="add-dana-pump">Add Dana Pump<a class="headerlink" href="#add-dana-pump" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>You can only add the Dana when no pump is selected. If you already have a pump selected, you must first delete the pump as detailed in <a href="#change-pump-type">Change Pump Type</a>.</p>
 <ol>
-<li>Select <a href="#select-dana-idanars-v3">Dana-i / DanaRS-v3</a></li>
+<li>Select <a href="#select-dana-irs">Dana-i/RS</a></li>
 <li>Select <a href="#insulin-type">Insulin Type</a></li>
 <li>Select <a href="#delivery-speed">Delivery speed</a></li>
 <li><a href="#pair-dana">Pair Dana</a><ul>
-<li><a href="#pairing-dana-i">Dana-i pump</a></li>
+<li><a href="#pairing-dana-i-or-dana-i2">Dana-i or Dana-i2 pump</a></li>
 <li><a href="#pairing-danars-v3">DanaRS-v3 pump</a></li>
 </ul>
 </li>
@@ -5855,9 +5852,9 @@ To check your DanaRS version, please go to "Analyze" -&gt; "Model information". 
 Observe the a 10 character device-name listed behind the SN.
 The example below is from a Dana-i, but is the same for every Dana pump</p>
 <p align="center"><img alt="Dana-i SN example" src="../img/dana-i-sn.jpg" width="450" /></p>
-<h3 id="select-dana-idanars-v3">Select Dana-i/DanaRS-v3<a class="headerlink" href="#select-dana-idanars-v3" title="Anchor link to this Header on this Page">&para;</a></h3>
+<h3 id="select-dana-irs">Select Dana-i/RS<a class="headerlink" href="#select-dana-irs" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>When you select the "Dana-i/RS" option in the Add Pump screen, you will be prompted to select your pump model.</p>
-<p>Choose the pump you plan to use: either Dana-i or DanaRS-v3. You will see a third option, but it is not supported at this time.</p>
+<p>Choose the pump you plan to use: either Dana-i/i2 (for a Dana-i or Dana-i2) or DanaRS-v3.</p>
 <p>After this selection, you will get a short description on how the pairing process will work.</p>
 <p>Once you enter the pump type, you will see an information screen for that pump. Read the information and then continue to select the <a href="#insulin-type">Insulin Type</a>.</p>
 <p>After choosing insulin type, you will see the <a href="#delivery-speed">Delivery speed</a> screen.</p>
@@ -5879,15 +5876,15 @@ This might be interesting to customize if you want to slow down the bolus speed 
 <p>This page will show all the Dana pumps it could find in your area.
 Once you see your <a href="#device-name">device name</a> in the list, click on it and <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> will try to connect to pair with:</p>
 <ul>
-<li><a href="#pairing-dana-i">Dana-i</a></li>
+<li><a href="#pairing-dana-i-or-dana-i2">Dana-i or Dana-i2</a></li>
 <li><a href="#pairing-danars-v3">DanaRS-v3</a></li>
 </ul>
-<h4 id="pairing-dana-i">Pairing Dana-i<a class="headerlink" href="#pairing-dana-i" title="Anchor link to this Header on this Page">&para;</a></h4>
-<p>Once connected, your Dana-i will prompt you with a question if you want to connect.
-Accept this and you will see a code on your Dana-i.
+<h4 id="pairing-dana-i-or-dana-i2">Pairing Dana-i or Dana-i2<a class="headerlink" href="#pairing-dana-i-or-dana-i2" title="Anchor link to this Header on this Page">&para;</a></h4>
+<p>Once connected, your Dana-i or Dana-i2 will prompt you with a question if you want to connect.
+Accept this and you will see a code on your pump.
 Meanwhile, you will see the standard <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> Bluetooth pairing <abbr title="message or alert appearing in front of app that must be acknowledged to return to app">modal</abbr>.
 Also accept this and fill in the code from your pump into <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr>.
-After that is done, <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> is ready to use your Dana-i!</p>
+After that is done, <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> is ready to use your Dana-i or Dana-i2!</p>
 <h4 id="pairing-danars-v3">Pairing DanaRS-v3<a class="headerlink" href="#pairing-danars-v3" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p>Once you see your device name in the list, click on it and <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> will try to connect to your DanaRS-v3.</p>
 <p align="center"><img alt="Dana pairing request example" src="../img/dana-pairing.jpg" width="450" /></p>

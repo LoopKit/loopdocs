@@ -5389,6 +5389,9 @@
 <li>For additional information, the <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> history is found here: <a href="https://github.com/LoopKit/LoopWorkspace/commits/dev/">LoopWorkspace dev <abbr title="version of code within a single repository or workspace repository">branch</abbr> <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> history</a></li>
 </ul>
 <p>Those on the Dana pump must keep building the feature <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>feat/all-managers</code>, which is kept up-to-date with the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
+<ul>
+<li>Right now <code>feat/all-managers</code> is one step ahead of <code>dev</code>: it already has the interim version of the v3.14.14 <abbr title="An urgent fix that is applied to both the released and development branches at the same time">hotfix</abbr> updates that are waiting to be merged into <code>main</code> and <code>dev</code> (<a href="https://github.com/LoopKit/LoopWorkspace/pull/600" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 600</a>)</li>
+</ul>
 <h3 id="branches">Branches<a class="headerlink" href="#branches" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>In addition to the main and dev branches, which are tightly controlled and only updated through a formal pull request and approval process, there are also some feature branches. These branches are subject to more frequent updates, so users testing these branches should follow along in zulipchat for information.</p>
 <ul>
@@ -5449,9 +5452,9 @@
 </tr>
 <tr>
 <td style="text-align: left;"><code>feat/all-managers</code></td>
-<td style="text-align: left;">3.14.13</td>
-<td style="text-align: left;">13 Nov 2026</td>
-<td style="text-align: left;">This <abbr title="version of code within a single repository or workspace repository">branch</abbr> matches latest updates for dev<br>It also provides <code>DanaKit @ b494109</code> support<br><strong>Please read</strong> <a href="#status-for-dana-support">Status for Dana Support</a><br><strong>Please read</strong> <a href="#feature-branch-featall-managers">Feature Branch: feat/all-managers</a></td>
+<td style="text-align: left;">3.14.14</td>
+<td style="text-align: left;">1 Dec 2026</td>
+<td style="text-align: left;">This <abbr title="version of code within a single repository or workspace repository">branch</abbr> has the interim version of the v3.14.14 <abbr title="An urgent fix that is applied to both the released and development branches at the same time">hotfix</abbr> updates (<a href="https://github.com/LoopKit/LoopWorkspace/pull/600" target="_blank"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 600</a>), which are not yet in <code>main</code> or <code>dev</code><br>It also provides <code>DanaKit @ a162b22</code> support, which adds the Dana-i2<br><strong>Please read</strong> <a href="#status-for-dana-support">Status for Dana Support</a><br><strong>Please read</strong> <a href="#feature-branch-featall-managers">Feature Branch: feat/all-managers</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>feat/tandem-next-dev</code></td>
@@ -5600,11 +5603,12 @@
 <h3 id="status-for-dana-support">Status for Dana Support<a class="headerlink" href="#status-for-dana-support" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>For Dana support, you must build a new feature <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>feat/all-managers</code>.</p>
 <div class="admonition important">
-<p class="admonition-title">Build v3.14.13</p>
-<p>The latest feat/all-managers matches the v3.14.13 release and includes its fixes, along with earlier fixes for connectivity.</p>
+<p class="admonition-title">Build v3.14.14</p>
+<p>The latest feat/all-managers has the interim version of the v3.14.14 <abbr title="An urgent fix that is applied to both the released and development branches at the same time">hotfix</abbr> updates, along with earlier fixes for connectivity. The v3.14.14 release is not out yet; its changes are listed in <a href="https://github.com/LoopKit/LoopWorkspace/pull/600" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 600</a>.</p>
 <ul>
-<li>If your build does not say v3.14.13, please rebuild</li>
-<li>See <a href="../releases/#v31413-highlights" target="_blank">v3.14.13 Highlights</a> and <a href="../releases/#v31412-highlights" target="_blank">v3.14.12 Highlights</a> for what is included</li>
+<li>If your build does not say v3.14.14, please rebuild</li>
+<li>See <a href="../releases/#v31413-highlights" target="_blank">v3.14.13 Highlights</a> and <a href="../releases/#v31412-highlights" target="_blank">v3.14.12 Highlights</a> for earlier updates that are also included</li>
+<li>DanaKit now supports the Dana-i2 (<a href="https://github.com/bastiaanv/DanaKit/pull/67" target="_blank">DanaKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 67</a>)</li>
 <li>The earlier v3.14.7 version of feat/all-managers did not show the bolus progress display - that is fixed now</li>
 </ul>
 </div>
