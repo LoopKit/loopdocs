@@ -217,6 +217,11 @@ See image below:
 ![Medtrum SN example](img/medtrum-sn.png){width="450"}
 {align="center"}
 
+You can type in the serial number, or, starting with v3.14.14, tap the QR code button at the right of the Serial number field and scan the QR code with the camera.
+
+* The first time, iOS asks to allow camera access; if you don't allow it, type the serial number in instead
+* Make sure the serial number shown is correct before you continue
+
 ### Activation flow
 
 !!! warning "IMPORTANT"
