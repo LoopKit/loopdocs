@@ -253,33 +253,55 @@ The *Loop* app will display this warning modal screen if it detects a problem wi
     Connect your pump base to the patch before adding insulin to your patch.
     Otherwise, you might corrupt the activation flow.
 
+After the [pump base serial number](../setup/add-pump.md#check-pump-base-serial-number){: target="_blank" } prompt, the *Loop* app takes you through two screens:
 
-!!! abstract ""
-    The graphics walk you through each step of the filling, pairing, priming, attaching and insertion process.
+* **Fill and Prime the Patch**: tap **How to Fill and Prime the Patch** for the step-by-step guide, then tap **Start priming**
+* **Attach and Activate the Patch**: tap **How to Attach the Patch** for the step-by-step guide, then tap **Activate Patch**
 
-    You will probably need to scroll up or down to see all the instructions on your phone.
-
-![activate a new patch](img/patch-activation-flow.svg){width="500"}
+![overview of the Medtrum activation screens: pump base settings, fill and prime, attach and activate](../setup/img/medtrum-activation-flow.png){width="600"}
 {align="center"}
 
-After the serial number prompt:
+#### How to Fill and Prime the Patch
 
-1. Attach the base to the patch and then tap on Continue
-2. Follow the visual guide in the *OS-AID* app to pull out air and fill the patch with insulin
-3. Press "Start priming" to start priming the patch
+![the seven steps of the How to Fill and Prime the Patch guide](img/medtrum-prime-guide.png){width="700"}
+{align="center"}
 
-It is important to not attach the patch on your body before the priming process completes.
+1. **Connect pump base**: Insert the pump base straight down into a new patch and push it all the way until it clicks into place
+    * The pump beeps 4 times; check that the serial number on the pump base matches the one in the pump base settings
+1. **Prepare syringe**: Push air into the insulin vial
+1. **Prepare syringe**: Fill the syringe with insulin
+1. **Remove air**: Insert the needle straight into the fill port and gently pull the plunger back to draw one to two air bubbles into the syringe
+1. **Remove air**: Remove the needle from the fill port, hold the syringe upright, tap it to move the air bubbles to the top, and push the plunger until a drop of insulin appears at the tip
+1. **Fill patch**: Insert the needle straight into the fill port again and slowly fill the patch with insulin
+    * At least 70 U is required to activate the patch
+    * Do not inject air into the fill port; it may cause unintended or interrupted insulin delivery
+1. **Prime patch**: With the safety lock still on, press the needle button, then tap "Start priming"
+    * Do not attach the patch to your body yet
+    * Priming takes about 3 minutes; keep your phone within about 30 cm (1 ft) of the pump
+
+When the patch is filled, the Fill and Prime the Patch screen shows "Patch is filled and ready" with the reservoir amount, and the **Start priming** button is enabled.
 
 !!! warning "IMPORTANT"
     While the priming is running, DO NOT USE THE CANCEL BUTTON.
     This might corrupt the activation flow, so please be patient while the priming process is running.
 
-After priming, follow the rest of the visual guide in the *OS-AID* app .
-From here, you can attach the patch to your body and complete the activation process.
+#### How to Attach the Patch
 
-* Do not forget to insert the cannula manually
-* Press firmly until you feel and hear a click - make sure the cannula stays inserted when you let go
-* Tap on activate and in a few seconds you will see the nominal [Medtrum Nano Screen](#medtrum-nano-screen)
+When priming is complete, the Attach and Activate the Patch screen opens.
+
+![the six steps of the How to Attach the Patch guide](img/medtrum-attach-guide.png){width="600"}
+{align="center"}
+
+1. **Prepare site**: Choose a site on your abdomen, hips, lower back, upper arms or thighs; wash your hands, clean the site with an alcohol wipe and let it dry completely
+    * Pick a site with enough fat, at least 2.5 cm (1 inch) from the last one and away from your navel
+    * On the abdomen, back or buttocks, apply the patch horizontally; on the upper arm or thigh, apply it vertically
+1. **Apply patch**: Slide the safety lock off horizontally
+1. **Apply patch**: Peel off the adhesive liners
+1. **Apply patch**: Attach the patch to your skin
+1. **Apply patch**: Run your finger around the entire edge of the adhesive pad and press the patch in place for 5 to 10 seconds
+1. **Insert needle**: Press the needle button with one quick motion to insert the needle, then tap "Activate Patch"
+
+In a few seconds you will see the nominal [Medtrum Nano Screen](#medtrum-nano-screen).
 
 - - -
 
