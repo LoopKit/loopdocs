@@ -83,6 +83,7 @@ This is a hotfix release made from `main` with [LoopWorkspace PR 600](https://gi
 * The time check against an internet time server is more robust ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [TrueTime PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6))
     * A slow reply is discarded and retried; it could give a wrong time offset and a false time-settings warning
     * Fixed a crash in the background that ended *Loop* with no crash report, which could lead to missed CGM readings until the app was opened
+* Updated translations for *Loop* support screens, Omnipod and Medtrum ([LoopSupport PR 51](https://github.com/LoopKit/LoopSupport/pull/51), [OmnipodKit PR 233](https://github.com/loopandlearn/OmnipodKit/pull/233), [MedtrumKit PR 228](https://github.com/jbr7rr/MedtrumKit/pull/228))
 
 - - -
 
