@@ -49,7 +49,7 @@ Please read this entire page before using any version of *Loop* other than the r
 
 ## Updates in `dev`
 
-This section provides a permanent link for the overview of changes to `dev` compared to the current release: [`Loop v3.14.13`](releases.md#v31413-highlights){: target="_blank" }.
+This section provides a permanent link for the overview of changes to `dev` compared to the current release: [`Loop v3.14.14`](releases.md#v31414-highlights){: target="_blank" }.
 
 The `dev` branch is subject to frequent updates. Follow along in zulipchat for information about those updates.
 
@@ -58,7 +58,7 @@ The `dev` branch is subject to frequent updates. Follow along in zulipchat for i
 
 Those on the Dana pump must keep building the feature branch, `feat/all-managers`, which is kept up-to-date with the `dev` branch.
 
-* Right now `feat/all-managers` is one step ahead of `dev`: it already has the interim version of the v3.14.14 hotfix updates that are waiting to be merged into `main` and `dev` ([LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" })
+* Right now `feat/all-managers` is one step ahead of `dev`: it already has the v3.14.14 release, which has not yet been merged into `dev`
 
 ### Branches
 
@@ -89,10 +89,10 @@ The table below lists active branches.
 
 | <div style="width:140px"> branch | version # | <div style="width:140px">last updated | comments |
 |:--|:--|:--|:--|
-| `main` | 3.14.13 | 13 Nov 2026 | [released code](releases.md#v31413-highlights){: target="_blank" } |
+| `main` | 3.14.14 | 02 Dec 2026 | [released code](releases.md#v31414-highlights){: target="_blank" } |
 | `dev` | 3.14.13 | expect `next-dev` to be merged here soon | [Status for `dev` Branch](#status-for-dev-branch) |
 | `next-dev` | 3.15.2 | subject to rapid change | [Status for `next-dev` Branch](#status-for-next-dev-branch)|
-| `feat/all-managers` | 3.14.14 | 1 Dec 2026| This branch has the interim version of the v3.14.14 hotfix updates ([PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }), which are not yet in `main` or `dev`<br>It also provides `DanaKit @ a162b22` support, which adds the Dana-i2<br>**Please read** [Status for Dana Support](#status-for-dana-support)<br>**Please read** [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
+| `feat/all-managers` | 3.14.14 | 1 Dec 2026| This branch matches the v3.14.14 release, which is not yet in `dev`<br>It also provides `DanaKit @ a162b22` support, which adds the Dana-i2<br>**Please read** [Status for Dana Support](#status-for-dana-support)<br>**Please read** [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
 | `feat/tandem-next-dev` | 3.15.2 | subject to rapid change | Tandem Mobi open beta<br>Must have a Tandem Mobi<br>Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737)<br>**Please read** [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
 
 #### Tandem Mobi Open Beta
@@ -205,12 +205,15 @@ If you have any trouble with Omnipod 5, or any of the Omnipod Types, report them
 
 ### Status for Pod Keep Alive Support
 
-!!! important "Omnipod Users: Update to v3.14.13"
-    There were important fixes to Bluetooth connection timing in v3.14.11, and more fixes in v3.14.12. The v3.14.13 release keeps all the Omnipod fixes from v3.14.12.
+!!! important "Omnipod Users: Update to v3.14.14"
+    There were important fixes to Bluetooth connection timing in v3.14.11, and more fixes in v3.14.12. The v3.14.13 and v3.14.14 releases keep all the Omnipod fixes from v3.14.12.
+
+    * The release of v3.14.14 lets Pod setup recover after lost communication without sending the prime again, which could deliver an extra 2.6 U and fault the Pod
 
     * The release of v3.14.12 fixed a crash when an old Pod connection finished after a new one had taken over, and counts only the delivered insulin when a Pod faults partway through a bolus
     * The release of v3.14.12 also included a G7 change to fix multi-hour background gaps for Dexcom G7 users that became visible after the Pod Keep Alive change in v3.14.9
         * That G7 change caused missed readings for some users who also run the Dexcom app, so it was reverted in v3.14.13; G7 reconnects behave as they did in v3.14.11
+        * Improved G7 reconnects were added back in v3.14.14, with the delay only after a reading
     * The release of v3.14.11 fixed an issue for iPhone 16/17e users of Atlas (InPlay) Pods and fixed an excessive delay before offering to discard a Pod that cannot be deactivated and improved fidelity of acknowledging alerts on Pods
     * The combination of Eversense CGM (which wakes up the app every minute even while locked) and Omnipod Pods revealed an issue in v3.14.8 that is fixed in v3.14.11
         * In v3.14.8, the When Open would keep working while the phone was locked when the app woke up from the Eversense Bluetooth signal, even those the app was in the background
@@ -219,10 +222,10 @@ If you have any trouble with Omnipod 5, or any of the Omnipod Types, report them
         * There were several issues in v3.14.8 that kept the Eversense CGM working through a variety of responses that previously caused glucose data to stop being provided
         * Eversense users need to update to v3.14.11 to enable newer Transmitters to connect properly
 
-!!! tip "Update to v3.14.13 for iPhone 16/17e with Atlas DASH Pods"
+!!! tip "Update to v3.14.14 for iPhone 16/17e with Atlas DASH Pods"
     If your phone model is a 16 or 17e and you use Atlas DASH Pods:
 
-    * Update to v3.14.13 or later for faster connection speed
+    * Update to v3.14.14 or later for faster connection speed
         * Note that while the Pod Keep Alive selection can still be modified, you should be able to leave it at the default value of When Open
         * This works for all iPhone and BLE Pod models
 
@@ -248,10 +251,10 @@ Eversense support was added to the released code, `main`, v3.14.2 or later.
 For Dana support, you must build a new feature branch, `feat/all-managers`.
 
 !!! important "Build v3.14.14"
-    The latest feat/all-managers has the interim version of the v3.14.14 hotfix updates, along with earlier fixes for connectivity. The v3.14.14 release is not out yet; its changes are listed in [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600){: target="_blank" }.
+    The latest feat/all-managers matches the v3.14.14 release and includes its fixes, along with earlier fixes for connectivity.
 
     * If your build does not say v3.14.14, please rebuild
-    * See [v3.14.13 Highlights](releases.md#v31413-highlights){: target="_blank" } and [v3.14.12 Highlights](releases.md#v31412-highlights){: target="_blank" } for earlier updates that are also included
+    * See [v3.14.14 Highlights](releases.md#v31414-highlights){: target="_blank" } for what is included
     * DanaKit now supports the Dana-i2 ([DanaKit PR 67](https://github.com/bastiaanv/DanaKit/pull/67){: target="_blank" })
     * The earlier v3.14.7 version of feat/all-managers did not show the bolus progress display - that is fixed now
 
@@ -333,15 +336,15 @@ When you build the `main` or `dev` (v3.14.2 or newer) branch or `next-dev` (v3.1
 * Some new labels
 * Some reworked sub-menus with added information or features
 * Omnipod 5 Support provided along with Classic and DASH support
-    * Released version v3.14.7 or newer (please build the latest v3.14.13 for important updates)
+    * Released version v3.14.7 or newer (please build the latest v3.14.14 for important updates)
     * Starting with development versions v3.14.3
 
-!!! warning "Update to v3.14.13 or later"
-    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.13 as soon as possible. 
+!!! warning "Update to v3.14.14 or later"
+    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.14 as soon as possible. 
     
     Even if you do not use an iPhone 16/17e model with Atlas DASH Pods, it is still worth updating.
 
-    For those who do use an iPhone 16/17e model with Atlas DASH Pods, you will get better performance with v3.14.13 and should leave the Pod Keep Alive setting at the default value of "When Open".
+    For those who do use an iPhone 16/17e model with Atlas DASH Pods, you will get better performance with v3.14.14 and should leave the Pod Keep Alive setting at the default value of "When Open".
 
 One of the biggest things is that you can [Switch Pod Type](../pumps/omnipod.md#switch-pod-type){: target="_blank" } between Pods without deleting the pump manager. That means all your configuration choices for desired notifications and type of Insulin are maintained when you change Pod Type. With the `main` (v3.14.2) branch, only Eros and DASH are supported. With the `dev` (3.14.3 or newer) or `next-dev` ( 3.15.0 and newer) branches, Eros, DASH and Omnipod 5 are all supported.
 
@@ -359,6 +362,18 @@ One of the biggest things is that you can [Switch Pod Type](../pumps/omnipod.md#
 - - -
 
 ## Older updates
+
+### Detailed updates from v3.14.13 to v3.14.14
+
+This was a hotfix release made directly to `main` with [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600).
+
+| Date | # of commits | Summary |
+|:--|:-:|:--|
+| 29 Nov 2026 | 7 | Update G7SensorKit to `305a891`: control responses before authentication, read every backfill record ([G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121), [PR 122](https://github.com/LoopKit/G7SensorKit/pull/122))<br>Update TrueTime.swift to `a9fee6a`: NTP round-trip timeout, crash fix, iOS 15.0 deployment target ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6), [PR 4](https://github.com/LoopKit/TrueTime.swift/pull/4))<br>Update MedtrumKit to `a191a1f`: connect rework, suspended status, dose floor, base serial QR scan ([MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206), [PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220), [PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222), [PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223))<br>Bump version to 3.14.14<br>Update OmnipodKit to `4f59a04`: test only ([OmnipodKit PR 227](https://github.com/loopandlearn/OmnipodKit/pull/227))<br>Update LibreTransmitter to `23df4dd`: Libre 2 EU pairing for 303 serials ([LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68))<br>Update EversenseKit to `7b9a571`: report the actual alarm instead of weekly calibration ([EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72)) |
+| 30 Nov 2026 | 1 | Update OmnipodKit to `f586724`: Pod setup recovery after lost communication, O5 reset fault decoding ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231), [PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229)) |
+| 01 Dec 2026 | 4 | Update CGMBLEKit to `fadca5c`: "Temporary sensor issue" for calibration state 18 ([CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229))<br>Update G7SensorKit to `bc547f3`: G7 reconnect fixes from `next-dev` ([G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))<br>Update MedtrumKit to `558dd81`: keep a delivered bolus when a second one is sent ([MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221))<br>Update MinimedKit to `2187ed2`: read the RileyLink battery level on every refresh ([MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42)) |
+
+The `dev` branch has not yet been brought into alignment with `main`.
 
 ### Detailed updates from v3.14.12 to v3.14.13
 

@@ -8,7 +8,7 @@ For information about version 2 releases and compatibility between version 2 and
 
 ## Current Release
 
-The current released version for the *Loop* app is v3.14.13 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
+The current released version for the *Loop* app is v3.14.14 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
 
 ### What Version Do I Have?
 
@@ -29,6 +29,63 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 - - -
 
+## Loop v3.14.14
+
+[*Loop* v3.14.14](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14) was released on 02 December 2026.
+
+This is a hotfix release made from `main` with [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600). Besides the version number, it brings in fixes for several CGMs and pumps.
+
+#### v3.14.14 Highlights
+
+**Dexcom G7 Users**
+
+* Fewer missed readings when the Dexcom app is also running: *Loop* now turns on the notifications that carry the reading before the Dexcom app finishes authenticating ([G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121))
+* Backfill after a gap now fills in the missing readings ([G7SensorKit PR 122](https://github.com/LoopKit/G7SensorKit/pull/122))
+* More reliable reconnects, from the `next-dev` branch ([G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))
+    * *Loop* connects when the Dexcom app connects, and no longer forgets the sensor after a link that looked like the end of a session
+    * After a link that delivered a reading, *Loop* waits 30 seconds before reconnecting
+    * Unlike the v3.14.12 change that was reverted in v3.14.13, the wait only follows a link with a reading, so users who also run the Dexcom app keep getting every reading
+
+**Dexcom G5 and G6 Users**
+
+* A sensor problem in the middle of a session now shows "Temporary sensor issue" instead of "Sensor is warming up" ([CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229))
+
+**Libre 2 EU Users**
+
+* New sensors with serial numbers starting with 303 now pair; they used to fail with "Wrong sensor type detected" ([LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68))
+
+**Eversense 365 Users**
+
+* A transmitter alarm, such as Low Glucose, now raises its own alert instead of showing "1 Weekly Calibration Phase" ([EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72))
+
+**Omnipod Users**
+
+* Pod setup recovers after lost communication ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231))
+    * If *Loop* lost the reply to the initial basal program, reopening setup used to send the prime again; the Pod took it as the cannula insertion bolus (2.6 U), and a second resend faulted the Pod (049)
+    * *Loop* now checks the Pod's progress, skips the prime once it is done, and continues to Attach Pod or Insert Cannula
+* Omnipod 5: some reset Pod faults now show the correct "bolus not delivered" amount and fault description ([OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229))
+
+**Medtrum Users**
+
+* A bolus the patch delivered is no longer lost from the insulin history when a second bolus is sent at the same moment, for example a remote bolus and an automatic bolus ([MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221))
+* A more reliable connection to the pump base ([MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206))
+* A suspended patch shows "Suspended" instead of "Patch Error" ([MedtrumKit PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220))
+* Temp basal rates and boluses are rounded down to the patch's 0.05 U steps, never up ([MedtrumKit PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222))
+* The pump base serial number can be entered by scanning its QR code ([MedtrumKit PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223))
+
+**Medtronic Users**
+
+* Without MySentry, the RileyLink battery level is now read on every pump data refresh ([MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42))
+    * If you set a RileyLink battery alert level, you can now get the Low RileyLink Battery alert, which repeats hourly
+
+**All Users**
+
+* The time check against an internet time server is more robust ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [TrueTime PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6))
+    * A slow reply is discarded and retried; it could give a wrong time offset and a false time-settings warning
+    * Fixed a crash in the background that ended *Loop* with no crash report, which could lead to missed CGM readings until the app was opened
+
+- - -
+
 ## Loop v3.14.13
 
 [*Loop* v3.14.13](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.13) was released on 13 November 2026.
@@ -42,6 +99,7 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 * Reverted the v3.14.12 change that reconnects to the G7 with a start delay ([G7SensorKit PR 120](https://github.com/LoopKit/G7SensorKit/pull/120), reverting [G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109))
     * With the Dexcom app also running, v3.14.12 missed G7 readings in *Loop*; one user saw 6 to 8 readings an hour instead of 12
     * G7 reconnects now behave as they did in v3.14.11
+    * Improved G7 reconnects were added back in v3.14.14; see [v3.14.14 Highlights](#v31414-highlights)
 * If you use a G7 and updated to v3.14.12, please update to v3.14.13
 
 **All Other Users**
