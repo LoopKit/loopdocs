@@ -33,57 +33,82 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 [*Loop* v3.14.14](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14) was released on 02 December 2026.
 
-This is a hotfix release made from `main` with [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600). Besides the version number, it brings in fixes for several CGMs and pumps.
+This hotfix release fixes several CGMs and pumps.
 
 #### v3.14.14 Highlights
 
 **Dexcom G7 Users**
 
-* Fewer missed readings when the Dexcom app is also running: *Loop* now turns on the notifications that carry the reading before the Dexcom app finishes authenticating ([G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121))
-* Backfill after a gap now fills in the missing readings ([G7SensorKit PR 122](https://github.com/LoopKit/G7SensorKit/pull/122))
-* More reliable reconnects, from the `next-dev` branch ([G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))
-    * *Loop* connects when the Dexcom app connects, and no longer forgets the sensor after a link that looked like the end of a session
-    * After a link that delivered a reading, *Loop* waits 30 seconds before reconnecting
-    * Unlike the v3.14.12 change that was reverted in v3.14.13, the wait only follows a link with a reading, so users who also run the Dexcom app keep getting every reading
+* Fewer missed readings, especially when the Dexcom app is also running
+* *Loop* fills in readings missed during a gap
+* More reliable reconnects to the sensor
+    * Restores the improvement v3.14.13 reverted, without the missed readings
 
 **Dexcom G5 and G6 Users**
 
-* A sensor problem in the middle of a session now shows "Temporary sensor issue" instead of "Sensor is warming up" ([CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229))
+* A sensor problem mid-session shows "Temporary sensor issue" instead of "Sensor is warming up"
 
 **Libre 2 EU Users**
 
-* New sensors with serial numbers starting with 303 now pair; they used to fail with "Wrong sensor type detected" ([LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68))
+* Sensors with serial numbers starting with 303 pair instead of failing with "Wrong sensor type detected"
 
 **Eversense 365 Users**
 
-* A transmitter alarm, such as Low Glucose, now raises its own alert instead of showing "1 Weekly Calibration Phase" ([EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72))
+* Transmitter alarms, such as Low Glucose, show the correct alert instead of "1 Weekly Calibration Phase"
 
 **Omnipod Users**
 
-* Pod setup recovers after lost communication ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231))
-    * If *Loop* lost the reply to the initial basal program, reopening setup used to send the prime again; the Pod took it as the cannula insertion bolus (2.6 U), and a second resend faulted the Pod (049)
-    * *Loop* now checks the Pod's progress, skips the prime once it is done, and continues to Attach Pod or Insert Cannula
-* Omnipod 5: some reset Pod faults now show the correct "bolus not delivered" amount and fault description ([OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229))
+* Pod setup recovers if *Loop* loses communication with the Pod partway through
+    * Fixes a rare case reported only once: *Loop* lost communication at one particular setup step, and the Pod delivered an extra insulin dose and then faulted
+    * Pod setup handles lost communication more robustly
 
 **Medtrum Users**
 
-* A bolus the patch delivered is no longer lost from the insulin history when a second bolus is sent at the same moment, for example a remote bolus and an automatic bolus ([MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221))
-* A more reliable connection to the pump base ([MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206))
-* A suspended patch shows "Suspended" instead of "Patch Error" ([MedtrumKit PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220))
-* Temp basal rates and boluses are rounded down to the patch's 0.05 U steps, never up ([MedtrumKit PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222))
-* The pump base serial number can be entered by scanning its QR code ([MedtrumKit PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223))
+* Insulin history keeps both boluses when *Loop* sends two at once, such as a remote bolus and an automatic bolus
+* A more reliable connection to the pump base
+* A suspended patch shows "Suspended" instead of "Patch Error"
+* *Loop* rounds temp basal rates and boluses down, never up, to amounts the patch can deliver
+* You can enter the pump base serial number by scanning its QR code
 
 **Medtronic Users**
 
-* Without MySentry, the RileyLink battery level is now read on every pump data refresh ([MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42))
-    * If you set a RileyLink battery alert level, you can now get the Low RileyLink Battery alert, which repeats hourly
+* Without MySentry, the RileyLink battery level updates regularly
+    * If you set a RileyLink battery alert level, you get the Low RileyLink Battery alert
 
 **All Users**
 
-* The time check against an internet time server is more robust ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [TrueTime PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6))
-    * A slow reply is discarded and retried; it could give a wrong time offset and a false time-settings warning
-    * Fixed a crash in the background that ended *Loop* with no crash report, which could lead to missed CGM readings until the app was opened
-* Updated translations for *Loop* support screens, Omnipod and Medtrum ([LoopSupport PR 51](https://github.com/LoopKit/LoopSupport/pull/51), [OmnipodKit PR 233](https://github.com/loopandlearn/OmnipodKit/pull/233), [MedtrumKit PR 228](https://github.com/jbr7rr/MedtrumKit/pull/228))
+* More reliable check of your phone's time against an internet time server
+    * Fixes false warnings about your phone's time settings
+    * Fixes a background crash that could stop CGM readings until you opened the app
+* Updated translations for *Loop* support screens, Omnipod and Medtrum
+
+??? abstract "PR included in v3.14.14 (click to open)"
+
+    [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600) added the changes in v3.14.14 to `main`. The table below lists the PRs it includes. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Dexcom G7 | [G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121) | Turn on the notifications that carry the reading before the Dexcom app finishes authenticating |
+    | Dexcom G7 | [G7SensorKit PR 122](https://github.com/LoopKit/G7SensorKit/pull/122) | Read every backfill record |
+    | Dexcom G7 | [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143) | Reconnect fixes from `next-dev`: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading |
+    | Dexcom G5/G6 | [CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229) | "Temporary sensor issue" for calibration state 18 |
+    | Libre 2 EU | [LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68) | Pairing for sensors with 303 serial numbers |
+    | Eversense 365 | [EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72) | Report the actual alarm instead of weekly calibration |
+    | Omnipod | [OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231) | Pod setup recovery after lost communication: skip the prime once it is done; the Pod took a resent prime as the 2.6 U insertion bolus, and a second resend faulted the Pod (049) |
+    | Omnipod 5 | [OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229) | Reset fault decoding: bolus not delivered and fault description |
+    | Omnipod | [OmnipodKit PR 227](https://github.com/loopandlearn/OmnipodKit/pull/227) | Tests only |
+    | Medtrum | [MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221) | Keep a delivered bolus when *Loop* sends a second bolus |
+    | Medtrum | [MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206) | Connect rework |
+    | Medtrum | [MedtrumKit PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220) | Suspended status |
+    | Medtrum | [MedtrumKit PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222) | Round temp basal and bolus down to 0.05 U steps |
+    | Medtrum | [MedtrumKit PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223) | Base serial number QR scan |
+    | Medtronic | [MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42) | Read the RileyLink battery level on every pump data refresh without MySentry |
+    | Time check | [TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5) | NTP round-trip timeout: discard and retry a slow reply |
+    | Time check | [TrueTime PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6) | Fix a background crash with no crash report |
+    | Time check | [TrueTime PR 4](https://github.com/LoopKit/TrueTime.swift/pull/4) | iOS 15.0 deployment target |
+    | Translations | [LoopSupport PR 51](https://github.com/LoopKit/LoopSupport/pull/51) | Updated translations |
+    | Translations | [OmnipodKit PR 233](https://github.com/loopandlearn/OmnipodKit/pull/233) | Updated translations |
+    | Translations | [MedtrumKit PR 228](https://github.com/jbr7rr/MedtrumKit/pull/228) | Updated translations |
 
 - - -
 
@@ -97,7 +122,7 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 
 **Dexcom G7 Users**
 
-* Reverted the v3.14.12 change that reconnects to the G7 with a start delay ([G7SensorKit PR 120](https://github.com/LoopKit/G7SensorKit/pull/120), reverting [G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109))
+* Reverted the v3.14.12 change that reconnects to the G7 with a start delay
     * With the Dexcom app also running, v3.14.12 missed G7 readings in *Loop*; one user saw 6 to 8 readings an hour instead of 12
     * G7 reconnects now behave as they did in v3.14.11
     * Improved G7 reconnects were added back in v3.14.14; see [v3.14.14 Highlights](#v31414-highlights)
@@ -106,6 +131,14 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 **All Other Users**
 
 * There is no functional change from v3.14.12; update when convenient
+
+??? abstract "PR included in v3.14.13 (click to open)"
+
+    [LoopWorkspace PR 588](https://github.com/LoopKit/LoopWorkspace/pull/588) added the changes in v3.14.13 to `main`. The table below lists the PRs it includes. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Dexcom G7 | [G7SensorKit PR 120](https://github.com/LoopKit/G7SensorKit/pull/120) | Revert the reconnect with a start delay ([G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109)) |
 
 - - -
 
@@ -159,6 +192,33 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 * Create Certificates now fails with a clear error when Fastlane Match cannot use the Distribution certificate in Match-Secrets and no automatic renewal will run; the error points to [Delete `Match-Secrets`](../browser/bb-errors.md#delete-match-secrets){: target="_blank" }
 * Fastlane update checks are skipped in all workflows to remove a confusing message from the logs
 
+
+??? abstract "PR included in v3.14.12 (click to open)"
+
+    [LoopWorkspace PR 584](https://github.com/LoopKit/LoopWorkspace/pull/584) merged `dev` into `main` for v3.14.12. The table below lists the PRs it includes. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Loop | [Loop PR 2627](https://github.com/LoopKit/Loop/pull/2627) | Status screen layout for the iPhone Duo inner display: HUD and status row no longer disappear after fold/unfold |
+    | Loop | [LoopKit PR 690](https://github.com/LoopKit/LoopKit/pull/690) | Refresh glucose rate formatting when display units change |
+    | Loop | [LoopKit PR 670](https://github.com/LoopKit/LoopKit/pull/670) | Read settings saved by `next-dev` builds with presets |
+    | Omnipod | [OmnipodKit PR 214](https://github.com/loopandlearn/OmnipodKit/pull/214) | Fix a crash when a stale Pod connection finished after another had taken over |
+    | Omnipod | [OmnipodKit PR 209](https://github.com/loopandlearn/OmnipodKit/pull/209) | Log each connect's setup and every failed exchange and disconnect |
+    | Omnipod | [OmnipodKit PR 211](https://github.com/loopandlearn/OmnipodKit/pull/211) | Record a bolus cut short by a Pod fault, so insulin on board counts only the insulin delivered |
+    | Dexcom G7 | [G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109) | Reconnect with a start delay (reverted in v3.14.13) |
+    | Eversense | [EversenseKit PR 71](https://github.com/bastiaanv/EversenseKit/pull/71) | Read glucose right after connecting, before the full sync |
+    | Eversense | [EversenseKit PR 66](https://github.com/bastiaanv/EversenseKit/pull/66) | Send sensorStart for each new sensor |
+    | Medtrum | [MedtrumKit PR 215](https://github.com/jbr7rr/MedtrumKit/pull/215) | Reconnect after a Bluetooth reset |
+    | Medtrum | [MedtrumKit PR 214](https://github.com/jbr7rr/MedtrumKit/pull/214) | Keep unsaved patch settings on sync |
+    | Medtrum | [MedtrumKit PR 207](https://github.com/jbr7rr/MedtrumKit/pull/207) | Base reset detection |
+    | Medtrum | [MedtrumKit PR 211](https://github.com/jbr7rr/MedtrumKit/pull/211) | Patch change delivery state |
+    | Medtrum | [MedtrumKit PR 208](https://github.com/jbr7rr/MedtrumKit/pull/208) | Updated instruction screens with "how to" buttons |
+    | Submodules | [LoopWorkspace PR 580](https://github.com/LoopKit/LoopWorkspace/pull/580) | Bring the submodule PRs above into LoopWorkspace |
+    | Translations | [LoopWorkspace PR 582](https://github.com/LoopKit/LoopWorkspace/pull/582) | Translations from lokalise, including updated Czech strings |
+    | Browser Build | [LoopWorkspace PR 567](https://github.com/LoopKit/LoopWorkspace/pull/567) | Build with Xcode 27.1 in *GitHub* Actions |
+    | Browser Build | [LoopWorkspace PR 581](https://github.com/LoopKit/LoopWorkspace/pull/581) | Weekly schedule back in `4. Build Loop`; phase out `4. Build Loop Auto`; skip the fastlane update check |
+    | Browser Build | [LoopWorkspace PR 573](https://github.com/LoopKit/LoopWorkspace/pull/573) | Create Certificates fails with a clear message when Match rejects the stored certificate |
+    | Version | [LoopWorkspace PR 578](https://github.com/LoopKit/LoopWorkspace/pull/578) | Bump version to 3.14.12 |
 
 - - -
 
