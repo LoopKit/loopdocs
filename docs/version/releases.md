@@ -43,6 +43,7 @@ This hotfix release fixes several CGMs and pumps.
 * *Loop* fills in readings missed during a gap
 * More reliable reconnects to the sensor
     * Restores the improvement v3.14.13 reverted, without the missed readings
+* *Loop* no longer interferes when the Dexcom app pairs a new sensor
 
 **Dexcom G5 and G6 Users**
 
@@ -91,6 +92,7 @@ This hotfix release fixes several CGMs and pumps.
     | Dexcom G7 | [G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121) | Turn on the notifications that carry the reading before the Dexcom app finishes authenticating |
     | Dexcom G7 | [G7SensorKit PR 122](https://github.com/LoopKit/G7SensorKit/pull/122) | Read every backfill record |
     | Dexcom G7 | [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143) | Reconnect fixes from `next-dev`: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading |
+    | Dexcom G7 | [G7SensorKit PR 146](https://github.com/LoopKit/G7SensorKit/pull/146) | Stop identify links from making iOS pair with a new sensor: before *Loop* identifies the sensor, turn on control notifications only after authentication and connect to an unidentified sensor at most once every 5 minutes |
     | Dexcom G5/G6 | [CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229) | "Temporary sensor issue" for calibration state 18 |
     | Libre 2 EU | [LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68) | Pairing for sensors with 303 serial numbers |
     | Eversense 365 | [EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72) | Report the actual alarm instead of weekly calibration |
