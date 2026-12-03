@@ -51,12 +51,13 @@ OmnipodKit provides support for Classic, DASH and Omnipod 5 Pods
 
 For details about the different Bluetooth connection methods nicknamed *keep-connected*, *ble-heartbeat* and *eager-connect*, please read [OS-AID Omnipod History](#os-aid-omnipod-history). 
 
-The table below references which *Loop* version is associated with which Bluetooth connection method in OmnpodKit. The released *Loop* version, v3.14.11, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.
+The table below references which *Loop* version is associated with which Bluetooth connection method in OmnpodKit. The released *Loop* version, v3.14.14, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.
 
 | Loop Version | Branch | OmnipodKit BLE Method<br>- status | Supports |
 |:--|:--|:--|:--|
-| v3.14.11 | `main`<br>- current release | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
+| v3.14.14 | `main`<br>- current release | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced<br>- Pod setup recovers after lost communication | Classic, DASH, Omnipod 5 |
 | v3.15.2 | `next-dev` | *eager-connect*<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
+| v3.14.13<br>v3.14.12<br>v3.14.11 | - previous releases | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
 | v3.14.9<br>v3.14.8 | - previous releases| *eager-connect*<br>- iPhone 16/17e connect delay improved but frequency of 203 increased compared to v3.14.7<br>- very slow to offer to Discard pod<br>- issues fixed with v3.14.11, please update | Classic, DASH, Omnipod 5 |
 | v3.14.7 | - previous release| *ble-heartbeat*<br>- iPhone 16/17e + Atlas DASH needs Pod Keep Alive | Classic, DASH, Omnipod 5 |
 | v3.14.2 | - older release | *keep-connected*<br>- increased 203 faults with Atlas DASH<br>- iPhone 16/17e + Atlas DASH needs Pod Keep Alive | Classic, DASH |
@@ -86,6 +87,12 @@ Recent changes to OmnipodKit `dev`. Please do not use OmnipodKit `main` branch.
     * Fixed a bug where an acknowledgement for an alert got lost, this fix means your Pod won't keep beeping from an alert
     * Fixed a bug where it took a long time to offer to Discard a Pod the phone cannot reach, now it is 20 sec for most and less than a minute for iPhone 16/17e with Atlas Pods
     * Pod Keep Alive was simplified and language updated
+* associated with v3.14.12
+    * Fixed a crash that could happen when an old Pod connection finished after a new one had taken over
+    * When a Pod faults partway through a bolus, only the insulin that was delivered counts toward insulin on board
+* associated with v3.14.14
+    * Pod setup recovers after lost communication: once the Pod has moved past priming, the prime is not sent again ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231))
+    * Omnipod 5: for some reset Pod faults, the Pod details show "Bolus Not Delivered" as 0 U instead of a false 51.15 U; insulin on board was already correct ([OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229))
 
 * be sure to check [GitHub](https://github.com/loopandlearn/OmnipodKit/branches)
 
@@ -314,7 +321,7 @@ For pod users, your pod will finish any currently running temporary basal rate a
 
 ## Is there an increase in pod failures on Loop?
 
-This section used to be accurate. But there was an issue with some Atlas DASH pods. The statistics indicated a big increase in frequency of faults (Pods starting to scream). This has been resolved with the latest release, so update to v3.14.11 as soon as possible.
+This section used to be accurate. But there was an issue with some Atlas DASH pods. The statistics indicated a big increase in frequency of faults (Pods starting to scream). This was resolved in v3.14.11, so update to the latest release as soon as possible.
 
 See [Increase in DASH Faults](#increase-in-dash-faults).
 
