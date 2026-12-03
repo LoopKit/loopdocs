@@ -164,6 +164,16 @@ This section covers adding the pump the first time. For changing patches, the Me
 
     If you used the pump base with EasyPatch, forget the pump base serial number in the EasyPatch app before you add it to the *Loop* app.
 
+!!! danger "Make Sure the Pump Base Matches the Patch"
+    Before you connect the pump base to a new patch, compare the REF on the patch with the REF on the pump base.
+
+    * The first 3 digits must match
+    * The patch REF ends with 0; the pump base REF ends with 1
+    * Do not use the patch with that pump base if they do not match
+
+    ![Medtrum REF](img/medtrum-ref.JPG){width="450"}
+    {align="center"}
+
 You can only add a pump when no pump is selected. If you already have a pump, first delete it as described in [Change Pump Type](#change-pump-type).
 
 ### Add Medtrum Nano Pump
@@ -174,7 +184,8 @@ The *Loop* app takes you through these screens:
 1. Select [Insulin Type](#insulin-type)
 1. Check the [Patch Settings](#medtrum-patch-settings)
 1. Enter the [pump base serial number](#check-pump-base-serial-number)
-1. Fill and prime the patch, then attach and activate it; see [Activate Your First Patch](#activate-your-first-patch)
+1. Fill and prime the patch; see [Patch Priming](#patch-priming)
+1. Attach and activate the patch; see [Patch Activation](#patch-activation)
 
 ![the Medtrum setup screens: welcome, insulin type, patch settings, pump base settings, fill and prime, attach and activate](img/medtrum-setup-flow.png){width="600"}
 {align="center"}
@@ -197,11 +208,17 @@ Type the 8-character serial number, or, starting with v3.14.14, tap the QR code 
 * The first time, iOS asks to allow camera access; if you don't allow it, type the serial number instead
 * Make sure the serial number shown is correct before you continue
 
-### Activate Your First Patch
+### Patch Priming
 
-After the serial number, the *Loop* app takes you through the same two screens you use for every new patch: **Fill and Prime the Patch**, then **Attach and Activate the Patch**.
+On the **Fill and Prime the Patch** screen: connect the pump base to a new patch, fill the patch with at least 70 U of insulin, press the needle button with the safety lock still on, and tap **Start priming**. Priming takes about 3 minutes; do not tap Cancel.
 
-Follow [Medtrum: Activate a New Patch](../pumps/medtrum.md#activate-a-new-patch){: target="_blank" }. It starts with checking that the patch and pump base REF numbers match.
+For the full steps, see [Medtrum: How to Fill and Prime the Patch](../pumps/medtrum.md#how-to-fill-and-prime-the-patch){: target="_blank" }.
+
+### Patch Activation
+
+On the **Attach and Activate the Patch** screen: remove the safety lock, attach the patch to your body, press the needle button to insert the needle, and tap **Activate Patch**.
+
+For the full steps, see [Medtrum: How to Attach the Patch](../pumps/medtrum.md#how-to-attach-the-patch){: target="_blank" }.
 
 - - -
 

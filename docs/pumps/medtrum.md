@@ -57,13 +57,15 @@ The *Loop* app then takes you to the pump base settings to [activate a new patch
 
 The *Loop* app takes you through two screens:
 
-* **Fill and Prime the Patch**: tap **How to Fill and Prime the Patch** for the step-by-step guide, then tap **Start priming**
-* **Attach and Activate the Patch**: tap **How to Attach the Patch** for the step-by-step guide, then tap **Activate Patch**
+* **Fill and Prime the Patch**: follow the steps in [How to Fill and Prime the Patch](#how-to-fill-and-prime-the-patch), then tap **Start priming**
+    * In the *Loop* app, tap the **How to Fill and Prime the Patch** button on this screen to see the same step-by-step graphics
+* **Attach and Activate the Patch**: follow the steps in [How to Attach the Patch](#how-to-attach-the-patch), then tap **Activate Patch**
+    * In the *Loop* app, tap the **How to Attach the Patch** button on this screen to see the same step-by-step graphics
 
 ![overview of the Medtrum activation screens: pump base settings, fill and prime, attach and activate](../setup/img/medtrum-activation-flow.png){width="600"}
 {align="center"}
 
-!!! warning "Two Ways to Spoil the Activation"
+!!! warning "Important for a Successful Activation"
     * Connect the pump base to the patch **before** you put insulin in the patch
     * Do **not** tap Cancel while priming is running; priming takes about 3 minutes
 
