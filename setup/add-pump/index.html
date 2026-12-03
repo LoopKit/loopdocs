@@ -5622,12 +5622,12 @@ Do not use the patch if they do not match.</p>
 <li>Select <a href="#insulin-type">Insulin Type</a></li>
 <li>Check <a href="#patch-settings">Patch settings</a></li>
 <li>Enter your <a href="#check-pump-base-serial-number">pump base Serial Number</a></li>
-<li>Prime &amp; Activate patch. See <a href="#activation-flow">Activation flow patch</a><ol>
+<li>Fill, prime, attach and activate the patch. See <a href="#activation-flow">Activation flow</a><ol>
 <li>Note, make sure the pump base is connected to your patch before adding insulin</li>
 </ol>
 </li>
 </ol>
-<p><img align="center" alt="Full Medtrum flow" src="../img/medtrum-total.png" /></p>
+<p align="center"><img alt="the Medtrum setup screens: welcome, insulin type, patch settings, pump base settings, fill and prime, attach and activate" src="../img/medtrum-setup-flow.png" width="600" /></p>
 <h3 id="patch-settings">Patch settings<a class="headerlink" href="#patch-settings" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition info">
 <p class="admonition-title">Good to know</p>
@@ -5639,6 +5639,7 @@ Do not use the patch if they do not match.</p>
 <li><code>Alarm setting</code>: The Medtrum Nano has the ability to make a beep it there is an occlusion, patch fault, empty battery, etc. These alarms can also be silenced using this setting</li>
 <li><code>Patch lifetime</code>: Normally, the medtrum nano runs for 3 days and 8 hours. This ensures the funcioning of the patch. You can disable this limit with this setting to extend the lifetime of the patch untill an failure occures, like an occlusion, empty battery, etc</li>
 <li><code>Notification for expiration patch</code>: If the <code>Patch lifetime</code> setting is set to normal lifetime, you have the ability to update this setting. With this setting, you can control at what point you get a reminder notification for replacing the patch</li>
+<li><code>Notification for low reservoir</code>: You can choose to be notified when the insulin in the patch drops below a level you select (5 to 50 U, in steps of 5 U), or leave the notification disabled, which is the default</li>
 </ol>
 <h3 id="check-pump-base-serial-number">Check pump base serial number<a class="headerlink" href="#check-pump-base-serial-number" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>After checking the patch settings, you are prompted to enter the pump base serial number.
@@ -5647,6 +5648,11 @@ To see your serial number, grab your pump base and look at the bottom of the bas
 It should have a <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code and a small 8 character serial number.
 See image below:</p>
 <p align="center"><img alt="Medtrum SN example" src="../img/medtrum-sn.png" width="450" /></p>
+<p>You can type in the serial number, or, starting with v3.14.14, tap the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code button at the right of the Serial number field and scan the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code with the camera.</p>
+<ul>
+<li>The first time, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> asks to allow camera access; if you don't allow it, type the serial number in instead</li>
+<li>Make sure the serial number shown is correct before you continue</li>
+</ul>
 <h3 id="activation-flow">Activation flow<a class="headerlink" href="#activation-flow" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition warning">
 <p class="admonition-title">IMPORTANT</p>
@@ -5658,11 +5664,18 @@ This might corrupt the activation flow, so please be patience while the priming 
 <p>Connect your pump base to the patch before adding insulin to your patch.
 Otherwise, you might corrupt the activation flow.</p>
 </div>
-<p>After the serial number prompt, you need to setup the patch itself.
-Follow the visual guide in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app and press "Start priming" to start priming the cannula of the patch.
-It is important to not attach the patch on your body before the priming process completes.</p>
-<p>After priming, follow the rest of the visual guide in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.
-From here, you can attach the patch to your body and complete the activation process.</p>
+<p>After the serial number prompt, the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app takes you through filling, priming, attaching and activating the patch, as shown in the last two screens of the graphic in <a href="#add-medtrum-nano-pump">Add Medtrum Nano Pump</a>.</p>
+<ol>
+<li><strong>Fill and Prime the Patch</strong>: connect the pump base to a new patch, fill the patch with at least 70 U of insulin, press the needle button with the safety lock still on, and tap <strong>Start priming</strong><ul>
+<li>Tap <strong>How to Fill and Prime the Patch</strong> in the app for a step-by-step guide; it is also shown in <a href="../../pumps/medtrum/#how-to-fill-and-prime-the-patch" target="_blank">Medtrum: How to Fill and Prime the Patch</a></li>
+<li>Do not attach the patch to your body until priming completes; priming takes about 3 minutes</li>
+</ul>
+</li>
+<li><strong>Attach and Activate the Patch</strong>: remove the safety lock, attach the patch to your body, press the needle button to insert the needle, and tap <strong>Activate Patch</strong><ul>
+<li>Tap <strong>How to Attach the Patch</strong> in the app for a step-by-step guide; it is also shown in <a href="../../pumps/medtrum/#how-to-attach-the-patch" target="_blank">Medtrum: How to Attach the Patch</a></li>
+</ul>
+</li>
+</ol>
 <hr />
 <h2 id="medtronic-setup">Medtronic Setup<a class="headerlink" href="#medtronic-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>After you choose Medtronic as your pump, you must go through these steps:</p>

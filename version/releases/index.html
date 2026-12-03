@@ -3350,6 +3350,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loop-v31414" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loop v3.14.14
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#loop-v31413" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4974,6 +4985,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loop-v31414" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loop v3.14.14
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#loop-v31413" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5451,7 +5473,7 @@
 <p>For information about version 2 releases and compatibility between version 2 and 3, refer to <a href="../releases-version2/" target="_blank">Older Releases</a>.</p>
 <hr />
 <h2 id="current-release">Current Release<a class="headerlink" href="#current-release" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The current released version for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is v3.14.13 and is built from the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).</p>
+<p>The current released version for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is v3.14.14 and is built from the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).</p>
 <h3 id="what-version-do-i-have">What Version Do I Have?<a class="headerlink" href="#what-version-do-i-have" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Tap on the Settings icon at the toolbar of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app and look at the version information at upper left.</p>
 <p align="center"><img alt="Determine current app version on app settings screen" src="../img/app-version.png" width="400" /></p>
@@ -5463,15 +5485,200 @@
 <hr />
 <h2 id="loop-3-version-history"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr> Version History<a class="headerlink" href="#loop-3-version-history" title="Anchor link to this Header on this Page">&para;</a></h2>
 <hr />
+<h2 id="loop-v31414"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.14<a class="headerlink" href="#loop-v31414" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.14</a> was released on 03 December 2026.</p>
+<p>The release provides a number of fixes and improvements for some CGMs and pumps.</p>
+<h4 id="v31414-highlights">v3.14.14 Highlights<a class="headerlink" href="#v31414-highlights" title="Anchor link to this Header on this Page">&para;</a></h4>
+<p><strong>Dexcom G7 Users</strong></p>
+<ul>
+<li>Fewer missed readings, especially when the Dexcom app is also running</li>
+<li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> fills in readings missed during a gap</li>
+<li>More reliable reconnects to the sensor<ul>
+<li>Restores the improvement v3.14.13 reverted, without the missed readings</li>
+</ul>
+</li>
+<li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> no longer interferes when the Dexcom app pairs a new sensor</li>
+</ul>
+<p><strong>Dexcom G5 and G6 Users</strong></p>
+<ul>
+<li>A sensor problem mid-session shows "Temporary sensor issue" instead of "Sensor is warming up"</li>
+</ul>
+<p><strong>Libre 2 EU Users</strong></p>
+<ul>
+<li>Sensors with serial numbers starting with 303 pair instead of failing with "Wrong sensor type detected"</li>
+</ul>
+<p><strong>Eversense 365 Users</strong></p>
+<ul>
+<li>Transmitter alarms, such as Low Glucose, show the correct alert instead of "1 Weekly Calibration Phase"</li>
+</ul>
+<p><strong><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Users</strong></p>
+<ul>
+<li>Pod setup recovers if <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> loses communication with the Pod partway through<ul>
+<li>Fixes a rare case reported only once: <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> lost communication at one particular setup step, and the Pod delivered an extra insulin dose and then faulted</li>
+<li>Pod setup handles lost communication more robustly</li>
+</ul>
+</li>
+</ul>
+<p><strong>Medtrum Users</strong></p>
+<ul>
+<li>Insulin history keeps both boluses when <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> sends two at once, such as a remote bolus and an automatic bolus</li>
+<li>A more reliable connection to the pump base</li>
+<li>A suspended patch shows "Suspended" instead of "Patch Error"</li>
+<li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> rounds temp basal rates and boluses down, never up, to amounts the patch can deliver</li>
+<li>You can enter the pump base serial number by scanning its <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code</li>
+</ul>
+<p><strong>Medtronic Users</strong></p>
+<ul>
+<li>Without MySentry, the <abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr> battery level updates regularly<ul>
+<li>If you set a <abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr> battery alert level, you get the Low <abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr> Battery alert</li>
+</ul>
+</li>
+</ul>
+<p><strong>All Users</strong></p>
+<ul>
+<li>More reliable check of your phone's time against an internet time server<ul>
+<li>Fixes false warnings about your phone's time settings</li>
+<li>Fixes a background crash that could stop <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> readings until you opened the app</li>
+</ul>
+</li>
+<li>Updated translations for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> support screens, <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> and Medtrum</li>
+</ul>
+<details class="abstract">
+<summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.14 (click to open)</summary>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/pull/600">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 600</a> added the changes in v3.14.14 to <code>main</code>. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr></th>
+<th style="text-align: left;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/121">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 121</a></td>
+<td style="text-align: left;">Turn on the notifications that carry the reading before the Dexcom app finishes authenticating</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/122">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 122</a></td>
+<td style="text-align: left;">Read every backfill record</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/143">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 143</a></td>
+<td style="text-align: left;">Reconnect fixes from <code>next-dev</code>: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/146">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 146</a></td>
+<td style="text-align: left;">Stop identify links from making <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> pair with a new sensor: before <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> identifies the sensor, turn on control notifications only after authentication and connect to an unidentified sensor at most once every 5 minutes</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dexcom G5/G6</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/CGMBLEKit/pull/229">CGMBLEKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 229</a></td>
+<td style="text-align: left;">"Temporary sensor issue" for calibration state 18</td>
+</tr>
+<tr>
+<td style="text-align: left;">Libre 2 EU</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LibreTransmitter/pull/68">LibreTransmitter <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 68</a></td>
+<td style="text-align: left;">Pairing for sensors with 303 serial numbers</td>
+</tr>
+<tr>
+<td style="text-align: left;">Eversense 365</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/EversenseKit/pull/72">EversenseKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 72</a></td>
+<td style="text-align: left;">Report the actual alarm instead of weekly calibration</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/231">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 231</a></td>
+<td style="text-align: left;">Pod setup recovery after lost communication: skip the prime once it is done; the Pod took a resent prime as the 2.6 U insertion bolus, and a second resend faulted the Pod (049)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5</td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/229">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 229</a></td>
+<td style="text-align: left;">Reset fault decoding: show an invalid <code>$07ff</code> bolus not delivered value as 0 U instead of 51.15 U (bolus accounting was already correct); correct code comments on fault-time values</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/227">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 227</a></td>
+<td style="text-align: left;">Tests only</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/221">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 221</a></td>
+<td style="text-align: left;">Keep a delivered bolus when <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> sends a second bolus</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/206">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 206</a></td>
+<td style="text-align: left;">Connect rework</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/220">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 220</a></td>
+<td style="text-align: left;">Suspended status</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/222">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 222</a></td>
+<td style="text-align: left;">Round temp basal and bolus down to 0.05 U steps</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/223">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 223</a></td>
+<td style="text-align: left;">Base serial number <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> scan</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtronic</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/MinimedKit/pull/42">MinimedKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 42</a></td>
+<td style="text-align: left;">Read the <abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr> battery level on every pump data refresh without MySentry</td>
+</tr>
+<tr>
+<td style="text-align: left;">Time check</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/TrueTime.swift/pull/5">TrueTime <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 5</a></td>
+<td style="text-align: left;">NTP round-trip timeout: discard and retry a slow reply</td>
+</tr>
+<tr>
+<td style="text-align: left;">Time check</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/TrueTime.swift/pull/6">TrueTime <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 6</a></td>
+<td style="text-align: left;">Fix a background crash with no crash report</td>
+</tr>
+<tr>
+<td style="text-align: left;">Time check</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/TrueTime.swift/pull/4">TrueTime <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 4</a></td>
+<td style="text-align: left;"><abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> 15.0 deployment target</td>
+</tr>
+<tr>
+<td style="text-align: left;">Translations</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopSupport/pull/51">LoopSupport <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 51</a></td>
+<td style="text-align: left;">Updated translations</td>
+</tr>
+<tr>
+<td style="text-align: left;">Translations</td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/233">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 233</a></td>
+<td style="text-align: left;">Updated translations</td>
+</tr>
+<tr>
+<td style="text-align: left;">Translations</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/228">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 228</a></td>
+<td style="text-align: left;">Updated translations</td>
+</tr>
+</tbody>
+</table>
+</details>
+<hr />
 <h2 id="loop-v31413"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.13<a class="headerlink" href="#loop-v31413" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.13"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.13</a> was released on 13 November 2026.</p>
 <p>This is a <abbr title="An urgent fix that is applied to both the released and development branches at the same time">hotfix</abbr> release. It is identical to v3.14.12 except for the version number and the Dexcom G7 change below.</p>
 <h4 id="v31413-highlights">v3.14.13 Highlights<a class="headerlink" href="#v31413-highlights" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p><strong>Dexcom G7 Users</strong></p>
 <ul>
-<li>Reverted the v3.14.12 change that reconnects to the G7 with a start delay (<a href="https://github.com/LoopKit/G7SensorKit/pull/120">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 120</a>, reverting <a href="https://github.com/LoopKit/G7SensorKit/pull/109">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 109</a>)<ul>
+<li>Reverted the v3.14.12 change that reconnects to the G7 with a start delay<ul>
 <li>With the Dexcom app also running, v3.14.12 missed G7 readings in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>; one user saw 6 to 8 readings an hour instead of 12</li>
 <li>G7 reconnects now behave as they did in v3.14.11</li>
+<li>Improved G7 reconnects were added back in v3.14.14; see <a href="#v31414-highlights">v3.14.14 Highlights</a></li>
 </ul>
 </li>
 <li>If you use a G7 and updated to v3.14.12, please update to v3.14.13</li>
@@ -5480,6 +5687,26 @@
 <ul>
 <li>There is no functional change from v3.14.12; update when convenient</li>
 </ul>
+<details class="abstract">
+<summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.13 (click to open)</summary>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/pull/588">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 588</a> added the changes in v3.14.13 to <code>main</code>. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr></th>
+<th style="text-align: left;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/120">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 120</a></td>
+<td style="text-align: left;">Revert the reconnect with a start delay (<a href="https://github.com/LoopKit/G7SensorKit/pull/109">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 109</a>)</td>
+</tr>
+</tbody>
+</table>
+</details>
 <hr />
 <h2 id="loop-v31412"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.12<a class="headerlink" href="#loop-v31412" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.12"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.12</a> was released on 11 November 2026.</p>
@@ -5532,6 +5759,121 @@
 <li>Create Certificates now fails with a clear error when Fastlane Match cannot use the Distribution certificate in <abbr title="a private repository that is automatically created for you in your GitHub account, stores keys required to build with GitHub Build Actions.  There is no need for you to interact with this repository">Match-Secrets</abbr> and no automatic renewal will run; the error points to <a href="../../browser/bb-errors/#delete-match-secrets" target="_blank">Delete <code>Match-Secrets</code></a></li>
 <li>Fastlane update checks are skipped in all workflows to remove a confusing message from the logs</li>
 </ul>
+<details class="abstract">
+<summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.12 (click to open)</summary>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/pull/584">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 584</a> merged <code>dev</code> into <code>main</code> for v3.14.12. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr></th>
+<th style="text-align: left;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/Loop/pull/2627"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2627</a></td>
+<td style="text-align: left;">Status screen layout for the iPhone Duo inner display: <abbr title="Heads-Up Display at top of Loop main screen, phone in portrait mode">HUD</abbr> and status row no longer disappear after fold/unfold</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopKit/pull/690">LoopKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 690</a></td>
+<td style="text-align: left;">Refresh glucose rate formatting when display units change</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopKit/pull/670">LoopKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 670</a></td>
+<td style="text-align: left;">Read settings saved by <code>next-dev</code> builds with presets</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/214">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 214</a></td>
+<td style="text-align: left;">Fix a crash when a stale Pod connection finished after another had taken over</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/209">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 209</a></td>
+<td style="text-align: left;">Log each connect's setup and every failed exchange and disconnect</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></td>
+<td style="text-align: left;"><a href="https://github.com/loopandlearn/OmnipodKit/pull/211">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 211</a></td>
+<td style="text-align: left;">Record a bolus cut short by a Pod fault, so insulin on board counts only the insulin delivered</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/109">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 109</a></td>
+<td style="text-align: left;">Reconnect with a start delay (reverted in v3.14.13)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Eversense</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/EversenseKit/pull/71">EversenseKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 71</a></td>
+<td style="text-align: left;">Read glucose right after connecting, before the full sync</td>
+</tr>
+<tr>
+<td style="text-align: left;">Eversense</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/EversenseKit/pull/66">EversenseKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 66</a></td>
+<td style="text-align: left;">Send sensorStart for each new sensor</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/215">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 215</a></td>
+<td style="text-align: left;">Reconnect after a Bluetooth reset</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/214">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 214</a></td>
+<td style="text-align: left;">Keep unsaved patch settings on sync</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/207">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 207</a></td>
+<td style="text-align: left;">Base reset detection</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/211">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 211</a></td>
+<td style="text-align: left;">Patch change delivery state</td>
+</tr>
+<tr>
+<td style="text-align: left;">Medtrum</td>
+<td style="text-align: left;"><a href="https://github.com/jbr7rr/MedtrumKit/pull/208">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 208</a></td>
+<td style="text-align: left;">Updated instruction screens with "how to" buttons</td>
+</tr>
+<tr>
+<td style="text-align: left;">Submodules</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/580">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 580</a></td>
+<td style="text-align: left;">Bring the submodule PRs above into LoopWorkspace</td>
+</tr>
+<tr>
+<td style="text-align: left;">Translations</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/582">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 582</a></td>
+<td style="text-align: left;">Translations from lokalise, including updated Czech strings</td>
+</tr>
+<tr>
+<td style="text-align: left;">Browser Build</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/567">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 567</a></td>
+<td style="text-align: left;">Build with <abbr title="program used to build an app">Xcode</abbr> 27.1 in <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></td>
+</tr>
+<tr>
+<td style="text-align: left;">Browser Build</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/581">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 581</a></td>
+<td style="text-align: left;">Weekly schedule back in <code>4. Build Loop</code>; phase out <code>4. Build Loop Auto</code>; skip the <abbr title="used as part of the GitHub Build Action method that enables building Loop without a Mac computer or Xcode">fastlane</abbr> update check</td>
+</tr>
+<tr>
+<td style="text-align: left;">Browser Build</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/573">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 573</a></td>
+<td style="text-align: left;">Create Certificates fails with a clear message when Match rejects the stored certificate</td>
+</tr>
+<tr>
+<td style="text-align: left;">Version</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/578">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 578</a></td>
+<td style="text-align: left;">Bump version to 3.14.12</td>
+</tr>
+</tbody>
+</table>
+</details>
 <hr />
 <h2 id="loop-v31411"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.11<a class="headerlink" href="#loop-v31411" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.11"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.11</a> was released on 24 October 2026.</p>

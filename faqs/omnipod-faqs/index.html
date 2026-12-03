@@ -5075,7 +5075,7 @@
 </ul>
 <h2 id="table-of-omnipodkit-versions">Table of OmnipodKit Versions<a class="headerlink" href="#table-of-omnipodkit-versions" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>For details about the different Bluetooth connection methods nicknamed <em>keep-connected</em>, <em>ble-heartbeat</em> and <em>eager-connect</em>, please read <a href="#os-aid-omnipod-history"><abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> History</a>. </p>
-<p>The table below references which <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> version is associated with which Bluetooth connection method in OmnpodKit. The released <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> version, v3.14.11, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.</p>
+<p>The table below references which <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> version is associated with which Bluetooth connection method in OmnpodKit. The released <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> version, v3.14.14, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.</p>
 <table>
 <thead>
 <tr>
@@ -5087,15 +5087,21 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">v3.14.11</td>
+<td style="text-align: left;">v3.14.14</td>
 <td style="text-align: left;"><code>main</code><br>- current release</td>
-<td style="text-align: left;"><em>eager-connect</em><br>- multiple fixes<br>- iPhone 16/17e connect delay improved &amp; frequency of 203 reduced</td>
+<td style="text-align: left;"><em>eager-connect</em><br>- multiple fixes<br>- iPhone 16/17e connect delay improved &amp; frequency of 203 reduced<br>- Pod setup recovers after lost communication</td>
 <td style="text-align: left;">Classic, DASH, <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5</td>
 </tr>
 <tr>
 <td style="text-align: left;">v3.15.2</td>
 <td style="text-align: left;"><code>next-dev</code></td>
 <td style="text-align: left;"><em>eager-connect</em><br>- iPhone 16/17e connect delay improved &amp; frequency of 203 reduced</td>
+<td style="text-align: left;">Classic, DASH, <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5</td>
+</tr>
+<tr>
+<td style="text-align: left;">v3.14.13<br>v3.14.12<br>v3.14.11</td>
+<td style="text-align: left;">- previous releases</td>
+<td style="text-align: left;"><em>eager-connect</em><br>- multiple fixes<br>- iPhone 16/17e connect delay improved &amp; frequency of 203 reduced</td>
 <td style="text-align: left;">Classic, DASH, <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5</td>
 </tr>
 <tr>
@@ -5140,13 +5146,23 @@
 </li>
 </ul>
 </li>
-<li>
-<p>associated with v3.14.11</p>
-<ul>
+<li>associated with v3.14.11<ul>
 <li>Fixed a bug where iPhone 16/17e with Atlas Pods were kept connected in the backgroud, this fix reduces frequency for 203 for that combination</li>
 <li>Fixed a bug where an acknowledgement for an alert got lost, this fix means your Pod won't keep beeping from an alert</li>
 <li>Fixed a bug where it took a long time to offer to Discard a Pod the phone cannot reach, now it is 20 sec for most and less than a minute for iPhone 16/17e with Atlas Pods</li>
 <li>Pod Keep Alive was simplified and language updated</li>
+</ul>
+</li>
+<li>associated with v3.14.12<ul>
+<li>Fixed a crash that could happen when an old Pod connection finished after a new one had taken over</li>
+<li>When a Pod faults partway through a bolus, only the insulin that was delivered counts toward insulin on board</li>
+</ul>
+</li>
+<li>
+<p>associated with v3.14.14</p>
+<ul>
+<li>Pod setup recovers after lost communication: once the Pod has moved past priming, the prime is not sent again (<a href="https://github.com/loopandlearn/OmnipodKit/pull/231">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 231</a>)</li>
+<li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5: for some reset Pod faults, the Pod details show "Bolus Not Delivered" as 0 U instead of a false 51.15 U; insulin on board was already correct (<a href="https://github.com/loopandlearn/OmnipodKit/pull/229">OmnipodKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 229</a>)</li>
 </ul>
 </li>
 <li>
@@ -5334,7 +5350,7 @@ You may find the <abbr title="Insulet tubeless insulin pump; Loop supports Omnip
 </ul>
 <hr />
 <h2 id="is-there-an-increase-in-pod-failures-on-loop">Is there an increase in pod failures on <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>?<a class="headerlink" href="#is-there-an-increase-in-pod-failures-on-loop" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>This section used to be accurate. But there was an issue with some Atlas DASH pods. The statistics indicated a big increase in frequency of faults (Pods starting to scream). This has been resolved with the latest release, so update to v3.14.11 as soon as possible.</p>
+<p>This section used to be accurate. But there was an issue with some Atlas DASH pods. The statistics indicated a big increase in frequency of faults (Pods starting to scream). This was resolved in v3.14.11, so update to the latest release as soon as possible.</p>
 <p>See <a href="#increase-in-dash-faults">Increase in DASH Faults</a>.</p>
 <h3 id="bluetooth-communication-with-v3142-or-older-code">Bluetooth Communication with v3.14.2 or older code<a class="headerlink" href="#bluetooth-communication-with-v3142-or-older-code" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This section is only true for v3.14.2 or older code. With v3.14.3 and newer versions, a connect-on-demand method is used instead of keep-connected for Bluetooth communication.</p>
