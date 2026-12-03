@@ -97,7 +97,7 @@ This hotfix release fixes several CGMs and pumps.
     | Libre 2 EU | [LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68) | Pairing for sensors with 303 serial numbers |
     | Eversense 365 | [EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72) | Report the actual alarm instead of weekly calibration |
     | Omnipod | [OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231) | Pod setup recovery after lost communication: skip the prime once it is done; the Pod took a resent prime as the 2.6 U insertion bolus, and a second resend faulted the Pod (049) |
-    | Omnipod 5 | [OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229) | Reset fault decoding: bolus not delivered and fault description |
+    | Omnipod 5 | [OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229) | Reset fault decoding: show an invalid `$07ff` bolus not delivered value as 0 U instead of 51.15 U (bolus accounting was already correct); correct code comments on fault-time values |
     | Omnipod | [OmnipodKit PR 227](https://github.com/loopandlearn/OmnipodKit/pull/227) | Tests only |
     | Medtrum | [MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221) | Keep a delivered bolus when *Loop* sends a second bolus |
     | Medtrum | [MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206) | Connect rework |

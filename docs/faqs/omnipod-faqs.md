@@ -85,14 +85,14 @@ Recent changes to OmnipodKit `dev`. Please do not use OmnipodKit `main` branch.
 * associated with v3.14.11
     * Fixed a bug where iPhone 16/17e with Atlas Pods were kept connected in the backgroud, this fix reduces frequency for 203 for that combination
     * Fixed a bug where an acknowledgement for an alert got lost, this fix means your Pod won't keep beeping from an alert
+    * Fixed a bug where it took a long time to offer to Discard a Pod the phone cannot reach, now it is 20 sec for most and less than a minute for iPhone 16/17e with Atlas Pods
+    * Pod Keep Alive was simplified and language updated
 * associated with v3.14.12
     * Fixed a crash that could happen when an old Pod connection finished after a new one had taken over
     * When a Pod faults partway through a bolus, only the insulin that was delivered counts toward insulin on board
 * associated with v3.14.14
     * Pod setup recovers after lost communication: once the Pod has moved past priming, the prime is not sent again ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231))
-    * Omnipod 5: some reset Pod faults show the correct "bolus not delivered" amount and fault description ([OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229))
-    * Fixed a bug where it took a long time to offer to Discard a Pod the phone cannot reach, now it is 20 sec for most and less than a minute for iPhone 16/17e with Atlas Pods
-    * Pod Keep Alive was simplified and language updated
+    * Omnipod 5: for some reset Pod faults, the Pod details show "Bolus Not Delivered" as 0 U instead of a false 51.15 U; insulin on board was already correct ([OmnipodKit PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229))
 
 * be sure to check [GitHub](https://github.com/loopandlearn/OmnipodKit/branches)
 
