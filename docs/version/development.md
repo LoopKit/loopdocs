@@ -89,7 +89,7 @@ The table below lists active branches.
 
 | <div style="width:140px"> branch | version # | <div style="width:140px">last updated | comments |
 |:--|:--|:--|:--|
-| `main` | 3.14.14 | 02 Dec 2026 | [released code](releases.md#v31414-highlights){: target="_blank" } |
+| `main` | 3.14.14 | 03 Dec 2026 | [released code](releases.md#v31414-highlights){: target="_blank" } |
 | `dev` | 3.14.13 | expect `next-dev` to be merged here soon | [Status for `dev` Branch](#status-for-dev-branch) |
 | `next-dev` | 3.15.2 | subject to rapid change | [Status for `next-dev` Branch](#status-for-next-dev-branch)|
 | `feat/all-managers` | 3.14.14 | 1 Dec 2026| This branch matches the v3.14.14 release, which is not yet in `dev`<br>It also provides `DanaKit @ a162b22` support, which adds the Dana-i2<br>**Please read** [Status for Dana Support](#status-for-dana-support)<br>**Please read** [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
