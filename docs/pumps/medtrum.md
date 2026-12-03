@@ -1,265 +1,73 @@
-!!! warning "🚧 Documentation Under Construction 🚧"
-    
-    This page is under development. 
-    
-    The addition of the Medtrum Nano pump to iOS Open-Source Automated Insulin Delivery systems is new.
-    
-    Please review the [MedtrumKit Issues](https://github.com/jbr7rr/MedtrumKit/issues) page for open issues reported for the MedtrumKit Pump Manager. In a few cases, the documentation on this page may anticipate some of the fixes planned for those minor issues.
- 
 ## Medtrum Nano Pump
 
-The Medtrum Nano Pump support is included in both the `main` and `dev` branches as of version 3.14.2.
+The Medtrum Nano is a patch pump. It works with the *Loop* app v3.14.2 and newer.
 
-* The pump patch is designed to be changed every 3 days
-* The pump base is reusable - do not accidentally discard the base after removing the patch
-* Versions 200U (MD0201 & MD8201) and 300U (MD8301) are supported 
+* The **patch** holds the insulin and the needle; change it every 3 days
+* The **pump base** clips into the patch and is reusable; do not throw it away when you remove a patch
+* The 200 U (MD0201 and MD8201) and 300 U (MD8301) versions are supported
 
-- - -
+To add a Medtrum Nano to the *Loop* app for the first time, follow [Add Pump: Medtrum Nano Setup](../setup/add-pump.md#medtrum-nano-setup){: target="_blank" }. This page covers everything after that: changing patches, the Medtrum Nano screen, and alerts.
 
-## Medtrum Nano Screen
-
-The Medtrum Nano screen, shown in the graphic below, displays the patch status along with various options for adjusting settings.
-
-![consolidated view of the status and command screen for Metrum Nano pumps](img/medtrum-screen.svg){width="300"}
-{align="center"}
+!!! tip "MedtrumKit Issues"
+    Known issues with the Medtrum pump manager are listed on the [MedtrumKit Issues](https://github.com/jbr7rr/MedtrumKit/issues) page.
 
 ### Patch Life
 
-There is an 8-hour grace period following expiration.
+* The patch expires at 72 hours
+* After that, there is an 8-hour grace period; the patch stops delivering insulin at 80 hours
 
-* Normal Life
-    * Patch expires at 72 hours
-    * Patch stops delivery at 80 hours
-
-!!! important ""
-    The patch can be operated with the [Extended Lifetime Setting](#extended-lifetime-setting), but this is not recommended.
-
-### Patch Summary
-
-There is a summary of the patch status at the top of the screen.
-
-* Just below the graphic of a Nano pump is an "Expires in:" line showing a graphical representaion of how long the patch has been operating and includes a text string reporting duration until expiration
-    * The solid bar is proportional to patch hours from activation through expiration
-        * It is blue for at least the first 48 hours
-        * The line turns orange to warn the patch is within 24 hours of expiration
-        * When the patch expires, the line turns red and the text indicates how much time until No Delivery
-        * The warning orange and red lifecycle lines also appear in the [HUD Pump Status](../setup/displays.md#pump-status-icon){: target="_blank" } icon at the top of the *Loop* main screen
-* The left side of the next row reports the current (absolute) basal rate
-* The right side of the next row reports the reservoir level
-
-### Patch Alerts
-
-If [Patch Errors and Alerts](#patch-error-messages) occur, they will show up just below the Patch Summary.
-
-## Actions
-
-### Suspend Delivery
-
-Tapping on `Suspend Delivery` halts all insulin delivery from the patch for a duration of 2 hours. You can resume insulin delivery before that by tapping on resume delivery.
-
-* The user is alerted that pump is suspended by an icon on the OS-AID main screen header.
-* The patch itself might vibrate or beep every 15 minutes
-
-![pump status icon when suspended](../setup/img/pump-alert-suspended.svg){width="150"}
-{align="center"}
-
-* For the *Loop* app, the [HUD Status Row](../setup/displays.md#hud-status-row){: target="_blank" } message can be tapped to resume delivery.
-
-![status row message when pump is suspended](../setup/img/status-row-pump-suspended.svg){width="300"}
-{align="center"}
-
-#### No Manual Bolus While Patch is Suspended
-
-If you request a manual bolus with *Loop* while a patch is suspended, *Loop* will send a notification that Bolus Failed with instructions that Pump is Suspended, Resume Delivery.  In other words, you must resume delivery before you will be allowed to bolus with pods.
-
-### Stop Temp Basal
-
-If a temporary basal rate is currently active, the Stop Temp Basal button is provided to immediately cancel that temporary basal and restore scheduled basal delivery.
-
-The graphic below shows a nominal display with scheduled basal running on the left and temporary basal running on the right.
-
-![Medtrum Nano screen when connected](img/medtrum-connected.svg){width="600"}
-{align="center"}
-
-### Sync Patch Data
-
-If the last sync was in the far past, you can force an immediate sync by tapping on Sync patch data.
-
-!!! info "Items Updated by Sync"
-    * Patch state (active, reservoir empty, fault, etc)
-    * Patch datetime
-    * Reservoir levels
-    * Bolus/basal state
-    * Patch battery voltage
-    * Patch starttime
-
-
-### Disconnect or Reconnect
-
-The Nano pump is normally always connected to the phone with Bluetooth. The action button will show Disconnect and the Status will report Connected with a green dot. (See [Stop Temp Basal](#stop-temp-basal) for example screenshots.)
-
-If you wanted to disconnect Bluetooth, tap on Disconnect and the display modifies as shown below. The action button will show Reconnect and the Status will report Disconnected with a red dot.
-
-![Medtrum Nano screen when disconnected](img/medtrum-disconnected.svg){width="400"}
-{align="center"}
-
-If the phone and pump are within Bluetooth range, the app will reconnect them almost immediately.
-
-When the phone and pump are separated, the app will report Bluetooth is disconnected. It should reconnect promptly when the phone and pump are within range again. The Reconnect row allows you to hurry the process if desired.
-
-### Deactivate Patch
-
-The Deactivate Patch should only be tapped when you are ready to halt insulin permanently and remove the patch. Once you select this row, you are asked if you want to deactivate and then you must provide authentication to do so.
-
-Once the patch is deactivated, use the Medtrum-provided tool to retract the needle before removing the patch.  Remove the patch and then promptly remove the pump base (brain) from the patch and put it in a safe place. The easiest way to remove the base is to turn the patch upside down and gently press on the plastic tab to release the base.
-
-### Patch State
-
-The Patch State refers to the patch itself, whereas [Status](#status) refers to the Bluetooth status.
-
-The icon shown in the *Loop* main screen may not be as specific as the string in the Patch State row. So if you see Patch Error with the stop sign on the main screen, tap on the icon to determine the exact issue.
-
-* **Active** (normal operation)
-* **Fault**
-* **Occlusion**
-* **Battery Empty**
-* **Suspended** (usually a manual action)
-* **Suspended - Hourly max** (insulin delivered in the last hour exceeds patch setting)
-* **Suspended - Daily max** (insulin delivered since midnight exceeds patch setting)
-* **Expired**
-
-The Suspended states can be updated by resuming, or modifying the hourly or daily maximum values in [Patch Settings](#patch-settings) and then clearing the alert.
-
-
-### Status
-
-The Status row reports the Bluetooth status:
-
-* **Connected** (normal configuration)
-* **Disconnected** (out of Bluetooth range)
-* **Reconnecting...** (after tap on Reconnect)
+You can extend the patch life with the [Extended Lifetime Setting](#extended-lifetime-setting), but this is not recommended.
 
 - - -
 
-## Configuration
+## Change Patch
 
-The configuration section displays:
+Change the patch when it expires, when the reservoir runs low, or when the patch has an error that cannot be cleared.
 
-* [**Insulin Type**](#insulin-type) shows the Insulin Brand selected; be sure to modify this between patches if you change your insulin
-* [**Patch Settings**](#patch-settings) tap on this row to modify settings for the patch
+### Deactivate and Remove the Patch
 
+1. Open the [Medtrum Nano Screen](#medtrum-nano-screen) and tap **Deactivate Patch**
+1. Tap **Authenticate & deactivate patch** and authenticate with Face ID, Touch ID or your passcode
+    * You cannot deactivate while a bolus is in progress
+1. Tap **How to Remove the Patch** for the step-by-step guide:
+    * Retract the needle with the needle-eject tool
+    * Gently remove the entire patch from your body; use a medical adhesive remover or baby oil if needed
+    * Once the patch is off your skin, do not press the needle button again; doing so will result in injury
+    * Fold down and break the tab of the patch, then push the pump base up from the bottom to remove it
+    * Throw away the patch according to your local rules; keep the pump base
 
-### Insulin Type
+The *Loop* app then takes you to the pump base settings to [activate a new patch](#activate-a-new-patch).
 
-You selected [Insulin Type](../setup/add-pump.md#insulin-type){: target="_blank"} when connecting to this pump.
+!!! info "Force Remove"
+    If the *Loop* app cannot deactivate the patch, for example because it cannot reach the pump base, tap **Force remove** and confirm. Deactivate first when you can.
 
-Tap on this row if you switch to a different type of insulin.
+### Check the REF Numbers
 
-* The model used by *Loop* for all the rapid insulin brands are the same, but it's a good idea to record if you change brands - some people notice differences
-* If you switch between rapid and ultra-rapid insulin, you need to let *Loop* know so it will use the appropriate model
+!!! danger "Make Sure the Pump Base Matches the Patch"
+    Before you connect the pump base to a new patch, compare the REF on the patch with the REF on the pump base.
 
-### Patch Settings
+    * The first 3 digits must match
+    * The patch REF ends with 0; the pump base REF ends with 1
+    * Do not use the patch with that pump base if they do not match
 
-Typically the default Patch Settings are selected during onboarding of the Medtrum Nano pump. However, you can modify these setting during or between pods.
+    ![Medtrum REF](../setup/img/medtrum-ref.JPG){width="450"}
+    {align="center"}
 
-Any changes made to Patch Settings after onboarding requires authentication to be saved.
+### Activate a New Patch
 
-1. **Max hourly insulin** & **Max daily insulin**: Medtrum Nano does not work with max bolus and max basal settings, it uses max hourly & max daily insulin. Just like the names suggests, it controls the maximum amount of insulin per hour or per day (measured since midnight). 
-1. **Alarm setting**: The Medtrum Nano has the ability to make a beep if there is an occlusion, patch fault, empty battery, etc. These alarms can also be silenced using this setting.
-1. **Patch lifetime**: Normally, the Medtrum Nano runs for 3 days and 8 hours. This is recommended to ensures the functioning of the patch and cannula. You can disable this limit but it is not recommended.  See [Extended Lifetime Setting](#extended-lifetime-setting) for more information.
-1. **Notification for expiration**: If the **Patch lifetime** setting is set to normal lifetime, you have the ability to update this setting. You can control at what point the patch will alert you that patch is nearing expiration.
-1. **Notification for low reservoir**: You can select the reservoir level at which you want to be notified or disable the notification.
+The *Loop* app takes you through two screens:
 
-
-- - -
-
-## Information
-
-The next section on the Medtrum Nano screen reports information about the current patch and the previous patch:
-
-* **Cannula Age**: Time since the cannula was inserted (coming soon)
-* **Activation**: Time at which patch was Activated
-* **Expiration:** Time at which patch will Expire (8 hours before No Delivery time)
-* **No Delivery**: Time at which patch will stop delivering insulin
-    * If using extended life, please read [Extended Lifetime Setting](#extended-lifetime-setting)
-    * If a Patch Fault was detected, this will give the time at which the fault was detected
-* Access to [**Patch Details**](#patch-details)
-* Access to [**Previous Patch Details**](#previous-patch-details)
-
-#### Patch Details
-
-Some additional details for the most recent patch are provided by tapping on this row.
-
-Some items reported:
-
-* Pump base serial number
-* Pump base firmware version
-* Pump base model
-* Battery level (V)
-* Insulin used (U)
-
-#### Previous Patch Details
-
-When you tap on the `Previous Patch Details` row, summary information is displayed about the patch before the one currently in use.
-
-## Patch Time
-
-Click on [Time Zone](../setup/displays.md#time-zone){: target="_blank" } to understand how *Loop* treats "pump" time for pods.
-
-When the Pump time zone matches the phone time zone, the Pump Time is displayed with black font. 
-
-When the phone time zone and pump time zone do not match, there is a clock icon on the main screen in the Pump Status Icon of the HUD.
-
-* Tap on the Pump Status Icon in the HUD (top red rectangle in graphic below)
-* Information about Time Change is provided on the Nano screen
-* The Pump Time displays the clock icon and yellow font
-    * The `Sync to Current Time` row appears
-    * Tap on the `Sync to Current Time` row to choose whether to make Pump Time match Phone Time or not (bottom red rectangle in graphic below)
-
-🚧 TODO: The graphic below will be prepared later 🚧
-
-![graphic showing display when Medtrum Nano pump and phone time do not match](img/medtrum-timezone.svg){width="600"}
-{align="center"}
-
-### Other Time Changes
-
-What about other time changes?  Suppose the iOS -> General -> Time & Date is modified to manually change the time, but the time zone is not adjusted. (Sometimes this is done to defeat limits on games. **Do Not** do this on an OS-AID phone.  If you have an "old" glucose reading in the "future" - *Loop* will not predict correctly which may have dangerous consequences.) There will not be an obvious display in the main display or Nano screen (which keys off time zone) but you will get regular warnings that phone does not have automatic time set.
-
-> When automatic time is disabled on the iPhone settings, *Loop* will not automatically modify insulin delivery and the pump will revert to scheduled basal after the last temporary basal rate duration completes.
-
-The *Loop* app will display this warning modal screen if it detects a problem with the Phone time. It leaves it up the user to decide what action should be taken. To make this warning stop, go to iOS -> General -> Time & Date and enable Set Automatically. 
-
-![graphic warning user of a problem with the time on the phone](../setup/img/omnipod-time-change.svg){width="300"}
-{align="center"}
-
-- - -
-
-## Prepare Patch
-
-!!! danger "Attach Pump Base Before Filling the Pump Patch with Insulin"
-    Make sure the pump base matches the patch.
-
-    * Before connecting your pump base with your patch, always check the REF on your patch with the REF on your pump base
-    * The first 3 digits should always match, the patch always ends with 0, while the pump base always ends with 1
-    * Do not use the patch with that base if they do not match
-
-        ![Medtrum REF](../setup/img/medtrum-ref.JPG){width="450"}
-        {align="center"}
-
-
-### Activation flow
-
-!!! warning "IMPORTANT"
-    Connect your pump base to the patch before adding insulin to your patch.
-    Otherwise, you might corrupt the activation flow.
-
-After the [pump base serial number](../setup/add-pump.md#check-pump-base-serial-number){: target="_blank" } prompt, the *Loop* app takes you through two screens:
-
-* **Fill and Prime the Patch**: tap **How to Fill and Prime the Patch** for the step-by-step guide, then tap **Start priming**
-* **Attach and Activate the Patch**: tap **How to Attach the Patch** for the step-by-step guide, then tap **Activate Patch**
+* **Fill and Prime the Patch**: follow the steps in [How to Fill and Prime the Patch](#how-to-fill-and-prime-the-patch), then tap **Start priming**
+    * In the *Loop* app, tap the **How to Fill and Prime the Patch** button on this screen to see the same step-by-step graphics
+* **Attach and Activate the Patch**: follow the steps in [How to Attach the Patch](#how-to-attach-the-patch), then tap **Activate Patch**
+    * In the *Loop* app, tap the **How to Attach the Patch** button on this screen to see the same step-by-step graphics
 
 ![overview of the Medtrum activation screens: pump base settings, fill and prime, attach and activate](../setup/img/medtrum-activation-flow.png){width="600"}
 {align="center"}
+
+!!! warning "Important for a Successful Activation"
+    * Connect the pump base to the patch **before** you put insulin in the patch
+    * Do **not** tap Cancel while priming is running; priming takes about 3 minutes
 
 #### How to Fill and Prime the Patch
 
@@ -275,15 +83,11 @@ After the [pump base serial number](../setup/add-pump.md#check-pump-base-serial-
 1. **Fill patch**: Insert the needle straight into the fill port again and slowly fill the patch with insulin
     * At least 70 U is required to activate the patch
     * Do not inject air into the fill port; it may cause unintended or interrupted insulin delivery
-1. **Prime patch**: With the safety lock still on, press the needle button, then tap "Start priming"
+1. **Prime patch**: With the safety lock still on, press the needle button, then tap **Start priming**
     * Do not attach the patch to your body yet
-    * Priming takes about 3 minutes; keep your phone within about 30 cm (1 ft) of the pump
+    * Keep your phone within about 30 cm (1 ft) of the pump while it primes
 
 When the patch is filled, the Fill and Prime the Patch screen shows "Patch is filled and ready" with the reservoir amount, and the **Start priming** button is enabled.
-
-!!! warning "IMPORTANT"
-    While the priming is running, DO NOT USE THE CANCEL BUTTON.
-    This might corrupt the activation flow, so please be patient while the priming process is running.
 
 #### How to Attach the Patch
 
@@ -299,60 +103,199 @@ When priming is complete, the Attach and Activate the Patch screen opens.
 1. **Apply patch**: Peel off the adhesive liners
 1. **Apply patch**: Attach the patch to your skin
 1. **Apply patch**: Run your finger around the entire edge of the adhesive pad and press the patch in place for 5 to 10 seconds
-1. **Insert needle**: Press the needle button with one quick motion to insert the needle, then tap "Activate Patch"
+1. **Insert needle**: Press the needle button with one quick motion to insert the needle, then tap **Activate Patch**
 
-In a few seconds you will see the nominal [Medtrum Nano Screen](#medtrum-nano-screen).
+In a few seconds, the [Medtrum Nano Screen](#medtrum-nano-screen) opens.
 
 - - -
 
-## Patch Error Messages
+## Medtrum Nano Screen
 
-🚧 TODO: This section is under construction 🚧
+To open the Medtrum Nano screen, tap the pump icon in the [HUD](../setup/displays.md#pump-status-icon){: target="_blank" } at the top of the *Loop* main screen.
 
-Most Patch Error messages are for information and there is no action that can be taken other than to replace the patch. (This statement needs review)
+![consolidated view of the status and command screen for Metrum Nano pumps](img/medtrum-screen.svg){width="300"}
+{align="center"}
 
-There are two states that can be handled by taking the appropriate action.
+### Patch Summary
 
-### Alert: Suspended - Hourly Max
+The top of the screen summarizes the patch:
 
-The patch has an internal setting for the maximum amount of total insulin that can be delivered per hour. If this is exceeded then the patch indicates an alert and suspends insulin delivery.
+* **Expires in**: the time until the patch expires, with a bar for patch life
+    * The bar is blue for at least the first 48 hours
+    * It turns orange in the last 24 hours before expiration
+    * After expiration, it turns red and the text shows the time until the patch stops delivering insulin
+    * The orange and red warnings also show on the [Pump Status Icon](../setup/displays.md#pump-status-icon){: target="_blank" } in the HUD
+* **Basal rate**: the insulin rate being delivered now
+* **Insulin Remaining**: the reservoir level
 
-* Consider if there might be a cannula issue if your **Max hourly insulin** is reasonable and you do not think you should exceed that amount
-    * Remember to include scheduled basal rate, temporary basal rate and any boluses for that hour
-* Go to the [Patch Settings](#patch-settings)
-    * Examine the current value for **Max hourly insulin**
-    * You can modify that value to a larger amount and save it
-    * Once a larger amount is saved, you can then return to the Nano screen and clear the alert at the top of the screen
-    * Insulin Delivery should resume providing normal close-loop operation
+Notices and alerts show just below the Patch Summary:
 
+* After the patch expires: "Change your Patch now. Insulin delivery will stop in" the time left, "or when no more insulin remains"
+* Time Change Detected: see [Patch Time](#patch-time)
+* Alert: Hourly max insulin or Alert: Daily max insulin: see [Suspended - Hourly Max or Daily Max](#suspended-hourly-max-or-daily-max)
 
-### Alert: Suspended - Daily max
+### Actions
 
-The patch has an internal setting for the maximum amount of total insulin that can be delivered in a day. If this is exceeded then the patch indicates an alert and suspends insulin delivery. Note that the insulin delivery is calculated from midnight local time.
+#### Suspend Insulin Delivery
 
-* Consider if there might be a cannula issue if your **Max daily insulin** is reasonable and you do not think you should exceed that amount
-    * Remember to include scheduled basal rate, temporary basal rate and any boluses for that day
-* Go to the [Patch Settings](#patch-settings)
-    * Examine the current value for **Max daily insulin**
-    * You can modify that value to a larger amount and save it
-    * Once a larger amount is saved, you can then return to the Nano screen and clear the alert at the top of the screen
-    * Insulin Delivery should resume providing normal close-loop operation
+Tap **Suspend Insulin Delivery** and choose 30 minutes, 1 hour, 1.5 hours or 2 hours to stop all insulin delivery from the patch. To start delivery sooner, tap **Resume Insulin Delivery**.
+
+* The patch might vibrate or beep every 15 minutes while it is suspended
+* A suspended icon shows in the HUD
+
+    ![pump status icon when suspended](../setup/img/pump-alert-suspended.svg){width="150"}
+    {align="center"}
+
+* You can also tap the [HUD Status Row](../setup/displays.md#hud-status-row){: target="_blank" } message to resume delivery
+
+    ![status row message when pump is suspended](../setup/img/status-row-pump-suspended.svg){width="300"}
+    {align="center"}
+
+!!! info "No Bolus While Suspended"
+    If you try to bolus while the patch is suspended, the *Loop* app shows Bolus Failed with the message Pump is Suspended, Resume Delivery. Resume delivery before you bolus.
+
+#### Stop Temp Basal
+
+When a temporary basal rate is running, tap **Stop Temp Basal** to cancel it and go back to the scheduled basal rate.
+
+The graphic below shows scheduled basal running on the left and a temporary basal running on the right.
+
+![Medtrum Nano screen when connected](img/medtrum-connected.svg){width="600"}
+{align="center"}
+
+#### Manual Temp Basal
+
+Tap **Manual Temp Basal** to set a temporary basal rate yourself. Choose the rate and a duration from 30 minutes to 12 hours, in 30-minute steps. This row is hidden while a manual temp basal is running.
+
+While a manual temp basal is running:
+
+* The patch delivers the rate you chose for the duration you chose, with no automated adjustments
+* The Closed Loop symbol on the *Loop* main screen changes to the Open Loop symbol
+* The *Loop* app keeps reading glucose every 5 minutes and making predictions
+* To end it early, tap **Stop Temp Basal**
+
+This works the same way as a [Manual Temp Basal with Omnipod](omnipod.md#manual-temp-basal){: target="_blank" }.
+
+#### Sync Patch Data
+
+The Last Sync row shows when the *Loop* app last synced with the patch. Tap **Sync Patch Data** to sync now. A sync updates:
+
+* Patch state (active, reservoir empty, fault and so on)
+* Patch date and time
+* Reservoir level
+* Bolus and basal state
+* Patch battery voltage
+* Patch start time
+
+#### Disconnect or Reconnect
+
+The pump base normally stays connected to the phone with Bluetooth. The button shows **Disconnect**, and Status shows Connected with a green dot.
+
+If you tap **Disconnect**, the button changes to **Reconnect** and Status shows Disconnected with a red dot.
+
+![Medtrum Nano screen when disconnected](img/medtrum-disconnected.svg){width="400"}
+{align="center"}
+
+When the phone and pump are in Bluetooth range, they reconnect almost at once. If they are out of range, they reconnect when they are back in range; tap **Reconnect** to hurry this along.
+
+#### Deactivate Patch
+
+Only tap **Deactivate Patch** when you are ready to stop insulin delivery and remove the patch. See [Deactivate and Remove the Patch](#deactivate-and-remove-the-patch).
+
+### Patch State and Status
+
+* **Patch State** shows the state of the patch; see [Patch States and Alerts](#patch-states-and-alerts)
+* **Last Sync** shows when the *Loop* app last synced with the patch
+* **Status** shows the Bluetooth connection:
+    * **Connected**: normal
+    * **Disconnected**: out of Bluetooth range, or you tapped Disconnect
+    * **Reconnecting...**: after you tap Reconnect
+
+### Configuration
+
+* **Insulin Type**: the insulin brand you selected; tap to change it
+    * If you switch between rapid and ultra-rapid insulin, change this so the *Loop* app uses the right insulin model
+    * All rapid insulin brands use the same model, but it is still good to record a change of brand; some people notice a difference
+* **Patch Settings**: tap to change the [Patch Settings](#patch-settings)
+
+#### Patch Settings
+
+You choose these settings when you add the pump. You can change them at any time, with or without an active patch. Saving a change requires authentication.
+
+| Setting | What it does |
+|:--|:--|
+| **Max hourly insulin** | The most insulin the patch delivers in one hour, counting basal, temp basal and boluses; the Medtrum Nano uses this instead of maximum bolus and maximum basal settings |
+| **Max daily insulin** | The most insulin the patch delivers in one day, counted from midnight |
+| **Alarm setting** | Whether the patch beeps for an occlusion, patch fault, empty battery and so on, or is silent |
+| **Patch lifetime** | Normal lifetime (recommended): the patch stops delivering insulin at 80 hours; see [Extended Lifetime Setting](#extended-lifetime-setting) for the other choice |
+| **Notification for expiration** | With normal lifetime, when you are reminded that the patch is about to expire |
+| **Notification for low reservoir** | Off by default; or choose a level from 5 to 50 U, in steps of 5 U, to be notified when the reservoir drops below it |
+
+If the patch goes over Max hourly insulin or Max daily insulin, it suspends delivery. See [Suspended - Hourly Max or Daily Max](#suspended-hourly-max-or-daily-max).
+
+### Information
+
+* **Cannula Age**: the time since the needle was inserted
+* **Activation**: when the patch was activated
+* **Expiration**: when the patch expires, 8 hours before No Delivery
+* **No Delivery**: when the patch stops delivering insulin
+    * If a patch fault was detected, this shows when the fault was detected
+    * If you use extended lifetime, read [Extended Lifetime Setting](#extended-lifetime-setting)
+* **Patch Details**: tap to see the pump base serial number, firmware version and model, the battery level (V) and the insulin used (U)
+* **Previous Patch Details**: tap to see a summary of the patch before this one
+
+### Patch Time
+
+The *Loop* app compares the patch time zone with the phone time zone. See [Time Zone](../setup/displays.md#time-zone){: target="_blank" } for how the *Loop* app handles pump time.
+
+The Pump Time section shows the patch time and when it was last checked. When the patch time and phone time don't match:
+
+* A clock icon shows on the Pump Status Icon in the HUD
+* A Time Change Detected notice shows at the top of the Medtrum Nano screen
+* Scroll down to Pump Time and tap **Manually sync Pump time**, then tap **Yes, Sync to Current Time** to change the patch time to the phone time, or **No, Keep Pump As Is**
+
+- - -
+
+## Patch States and Alerts
+
+The Patch State row shows one of these states. The HUD icon may be less specific; for example, it may show a general error. Tap the icon to open the Medtrum Nano screen and see the exact state.
+
+| Patch State | What to do |
+|:--|:--|
+| **Active** | Nothing: normal operation |
+| **Suspended** | Usually you suspended delivery; tap **Resume Delivery** |
+| **Suspended - Hourly max** | See [Suspended - Hourly Max or Daily Max](#suspended-hourly-max-or-daily-max) |
+| **Suspended - Daily max** | See [Suspended - Hourly Max or Daily Max](#suspended-hourly-max-or-daily-max) |
+| **Expired** | [Change Patch](#change-patch) |
+| **Occlusion** | [Change Patch](#change-patch) |
+| **Fault** | [Change Patch](#change-patch) |
+| **Battery Empty** | [Change Patch](#change-patch) |
+
+### Suspended - Hourly Max or Daily Max
+
+The patch suspends delivery when the insulin it delivered goes over Max hourly insulin (in the last hour) or Max daily insulin (since midnight). Basal, temp basal and boluses all count.
+
+1. If your maximum is reasonable and you did not expect to go over it, check for a problem with the cannula
+1. Open [Patch Settings](#patch-settings) and look at **Max hourly insulin** or **Max daily insulin**
+1. If it is too low, increase it and save
+1. Go back to the Medtrum Nano screen and tap **Clear alert** on the Alert: Hourly max insulin or Alert: Daily max insulin message at the top
+1. Insulin delivery resumes, and the *Loop* app goes back to normal closed loop operation
 
 - - -
 
 ## Extended Lifetime Setting
 
-!!! warning "Extended Life"
-    The Medtrum Nano allows operation using Extended Life, although this is not recommended.
+!!! warning "Extended Lifetime Is Not Recommended"
+    The Medtrum Nano allows extended lifetime, but it is not recommended.
 
-    New firmware stictly limits delivery after 120 hours. After 120 hours, the patch will continue delivering scheduled basal rates until the batteries die. 
-    
-    The OS-AID pump manager assumes this 120-hour limit is enforced and provides suitable messages. Older Medtrum brains might allow full operation to continue. Please be exceedly cautious if you choose to extend your pump operation past the recommended 80 hours.
+    Newer pump base firmware strictly limits delivery after 120 hours: the patch keeps delivering scheduled basal until the battery dies, but may stop accepting boluses and temp basal rates. The *Loop* app assumes this 120-hour limit and shows messages for it.
 
+    Older pump bases might allow full operation to continue. Be extremely cautious if you use a patch past the recommended 80 hours.
 
-* Exended Life
-    * Patch expires at 112 hours (this is an OS-AID notation)
-    * Patch might stop accepting bolus or temporary basal rate commands at 120 hours
+With extended lifetime:
+
+* The patch expires at 112 hours; this time is set by the *Loop* app, not the patch
+* The patch might stop accepting boluses or temp basal rates at 120 hours
 
 ![extended life warning](img/medtrum-extended.svg){width="300"}
 {align="center"}
