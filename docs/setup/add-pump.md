@@ -153,94 +153,55 @@ At this point - you can pair your pod or hit `Cancel` (upper right of screen). Y
 
 ## Medtrum Nano Setup
 
+The Medtrum Nano works with the *Loop* app v3.14.2 and newer. Both the 200 U (MD0201 and MD8201) and 300 U (MD8301) versions are supported.
 
-### Medtrum is a New Pump Manager
+This section covers adding the pump the first time. For changing patches, the Medtrum Nano screen and alerts, see [Medtrum Pump](../pumps/medtrum.md){: target="_blank" }.
 
-**Medtrum is available in released code with v3.14.2 or newer.**
+### Before You Add Medtrum
 
-!!! important "Do not use the EasyPatch App when running an OS-AID"
-    The **Medtrum** pump can be controlled by the vendor's EasyPatch App or by the OS-AID app but not by both.
+!!! important "Do Not Use the EasyPatch App with the *Loop* App"
+    The Medtrum pump base can be controlled by the EasyPatch app or by the *Loop* app, but not both.
 
-    If you have EasyPatch on your phone - make sure you have forgotten the pump base serial number in the EasyPatch app before attempting to connect a Medtrum Patch to your OS-AID app using that same pump base.
+    If you used the pump base with EasyPatch, forget the pump base serial number in the EasyPatch app before you add it to the *Loop* app.
 
-### Confirm Patch and Pump Base are Compatible
-
-!!! info "All versions are supported!"
-    Both 200U (MD0201 & MD8201) and 300U (MD8301) version are supported with the correct version of the *Loop* app.
-
-!!! warning "Always check your REF's"
-    Before connecting your pump base with your patch, always check the REF on your patch with the REF on your pump base.
-    The first 3 digits should always match, the patch always ends with 0, while the pump base always ends with 1.
-    Do not use the patch if they do not match.
-
-    ![Medtrum REF](img/medtrum-ref.JPG){width="450"}
-    {align="center"}
+You can only add a pump when no pump is selected. If you already have a pump, first delete it as described in [Change Pump Type](#change-pump-type).
 
 ### Add Medtrum Nano Pump
 
+The *Loop* app takes you through these screens:
 
-!!! important ""
-    If you previously used the Medtrum EasyPatch app, be sure to disconnect the pump base from the EasyPatch app before adding it as your new pump
-
-You can only add the Medtrum patch pump when no pump is selected.
-
-If you already have a pump selected, you must first delete the pump as detailed in [Change Pump Type](#change-pump-type).
-
+1. Welcome
 1. Select [Insulin Type](#insulin-type)
-1. Check [Patch settings](#patch-settings)
-1. Enter your [pump base Serial Number](#check-pump-base-serial-number)
-1. Fill, prime, attach and activate the patch. See [Activation flow](#activation-flow)
-    1. Note, make sure the pump base is connected to your patch before adding insulin
+1. Check the [Patch Settings](#medtrum-patch-settings)
+1. Enter the [pump base serial number](#check-pump-base-serial-number)
+1. Fill and prime the patch, then attach and activate it; see [Activate Your First Patch](#activate-your-first-patch)
 
 ![the Medtrum setup screens: welcome, insulin type, patch settings, pump base settings, fill and prime, attach and activate](img/medtrum-setup-flow.png){width="600"}
 {align="center"}
 
-### Patch settings
+### Medtrum Patch Settings
 
-!!! info "Good to know"
-    All of these settings can be adjusted throughout the lifespan of the patch. You can safely update them after activating the patch
+The Patch Settings screen sets the maximum hourly and daily insulin, alarms, patch lifetime, and expiration and low reservoir notifications. You can change these at any time later.
 
-There are several settings you can setup while using Medtrum nano with the *Loop* app:
+For what each setting does, see [Medtrum: Patch Settings](../pumps/medtrum.md#patch-settings){: target="_blank" }.
 
-1. `Max hourly insulin` & `Max daily insulin`: Medtrum Nano does not work with max bolus and max basal settings, it uses max hourly & max daily insulin. Just like the names suggests, it controls the maximum amount of insulin per hour or per day. 
-1. `Alarm setting`: The Medtrum Nano has the ability to make a beep it there is an occlusion, patch fault, empty battery, etc. These alarms can also be silenced using this setting
-1. `Patch lifetime`: Normally, the medtrum nano runs for 3 days and 8 hours. This ensures the funcioning of the patch. You can disable this limit with this setting to extend the lifetime of the patch untill an failure occures, like an occlusion, empty battery, etc
-1. `Notification for expiration patch`: If the `Patch lifetime` setting is set to normal lifetime, you have the ability to update this setting. With this setting, you can control at what point you get a reminder notification for replacing the patch
-1. `Notification for low reservoir`: You can choose to be notified when the insulin in the patch drops below a level you select (5 to 50 U, in steps of 5 U), or leave the notification disabled, which is the default
+### Check Pump Base Serial Number
 
-### Check pump base serial number
-
-After checking the patch settings, you are prompted to enter the pump base serial number.
-This serial number is used by the *Loop* app to connect to the correct pump base.
-To see your serial number, grab your pump base and look at the bottom of the base.
-It should have a QR code and a small 8 character serial number.
-See image below:
+The *Loop* app uses the pump base serial number to connect to the right pump base. The serial number is on the bottom of the pump base, next to a QR code.
 
 ![Medtrum SN example](img/medtrum-sn.png){width="450"}
 {align="center"}
 
-You can type in the serial number, or, starting with v3.14.14, tap the QR code button at the right of the Serial number field and scan the QR code with the camera.
+Type the 8-character serial number, or, starting with v3.14.14, tap the QR code button at the right of the Serial number field and scan the QR code with the camera.
 
-* The first time, iOS asks to allow camera access; if you don't allow it, type the serial number in instead
+* The first time, iOS asks to allow camera access; if you don't allow it, type the serial number instead
 * Make sure the serial number shown is correct before you continue
 
-### Activation flow
+### Activate Your First Patch
 
-!!! warning "IMPORTANT"
-    While the priming is running, DO NOT USE THE CANCEL BUTTON.
-    This might corrupt the activation flow, so please be patience while the priming process is running.
+After the serial number, the *Loop* app takes you through the same two screens you use for every new patch: **Fill and Prime the Patch**, then **Attach and Activate the Patch**.
 
-!!! warning "IMPORTANT"
-    Connect your pump base to the patch before adding insulin to your patch.
-    Otherwise, you might corrupt the activation flow.
-
-After the serial number prompt, the *Loop* app takes you through filling, priming, attaching and activating the patch, as shown in the last two screens of the graphic in [Add Medtrum Nano Pump](#add-medtrum-nano-pump).
-
-1. **Fill and Prime the Patch**: connect the pump base to a new patch, fill the patch with at least 70 U of insulin, press the needle button with the safety lock still on, and tap **Start priming**
-    * Tap **How to Fill and Prime the Patch** in the app for a step-by-step guide; it is also shown in [Medtrum: How to Fill and Prime the Patch](../pumps/medtrum.md#how-to-fill-and-prime-the-patch){: target="_blank" }
-    * Do not attach the patch to your body until priming completes; priming takes about 3 minutes
-1. **Attach and Activate the Patch**: remove the safety lock, attach the patch to your body, press the needle button to insert the needle, and tap **Activate Patch**
-    * Tap **How to Attach the Patch** in the app for a step-by-step guide; it is also shown in [Medtrum: How to Attach the Patch](../pumps/medtrum.md#how-to-attach-the-patch){: target="_blank" }
+Follow [Medtrum: Activate a New Patch](../pumps/medtrum.md#activate-a-new-patch){: target="_blank" }. It starts with checking that the patch and pump base REF numbers match.
 
 - - -
 
