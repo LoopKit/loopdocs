@@ -33,7 +33,7 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 [*Loop* v3.14.14](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14) was released on 03 December 2026.
 
-This hotfix release fixes several CGMs and pumps.
+The release provides a number of fixes and improvements for some CGMs and pumps.
 
 #### v3.14.14 Highlights
 
