@@ -1146,21 +1146,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#medtrum-is-a-new-pump-manager" class="md-nav__link">
+  <a href="#before-you-add-medtrum" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Medtrum is a New Pump Manager
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#confirm-patch-and-pump-base-are-compatible" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Confirm Patch and Pump Base are Compatible
+        Before You Add Medtrum
       
     </span>
   </a>
@@ -1179,10 +1168,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#patch-settings" class="md-nav__link">
+  <a href="#medtrum-patch-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Patch settings
+        Medtrum Patch Settings
       
     </span>
   </a>
@@ -1193,7 +1182,7 @@
   <a href="#check-pump-base-serial-number" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check pump base serial number
+        Check Pump Base Serial Number
       
     </span>
   </a>
@@ -1201,10 +1190,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#activation-flow" class="md-nav__link">
+  <a href="#patch-priming" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Activation flow
+        Patch Priming
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch Activation
       
     </span>
   </a>
@@ -5024,21 +5024,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#medtrum-is-a-new-pump-manager" class="md-nav__link">
+  <a href="#before-you-add-medtrum" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Medtrum is a New Pump Manager
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#confirm-patch-and-pump-base-are-compatible" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Confirm Patch and Pump Base are Compatible
+        Before You Add Medtrum
       
     </span>
   </a>
@@ -5057,10 +5046,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#patch-settings" class="md-nav__link">
+  <a href="#medtrum-patch-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Patch settings
+        Medtrum Patch Settings
       
     </span>
   </a>
@@ -5071,7 +5060,7 @@
   <a href="#check-pump-base-serial-number" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check pump base serial number
+        Check Pump Base Serial Number
       
     </span>
   </a>
@@ -5079,10 +5068,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#activation-flow" class="md-nav__link">
+  <a href="#patch-priming" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Activation flow
+        Patch Priming
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch Activation
       
     </span>
   </a>
@@ -5593,89 +5593,53 @@
 <p>You may enjoy reading <a href="https://www.loopandlearn.org/sl-rufus/">Rufus the Bear</a>.</p>
 </div>
 <h2 id="medtrum-nano-setup">Medtrum Nano Setup<a class="headerlink" href="#medtrum-nano-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
-<h3 id="medtrum-is-a-new-pump-manager">Medtrum is a New Pump Manager<a class="headerlink" href="#medtrum-is-a-new-pump-manager" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p><strong>Medtrum is available in released code with v3.14.2 or newer.</strong></p>
+<p>The Medtrum Nano works with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app v3.14.2 and newer. Both the 200 U (MD0201 and MD8201) and 300 U (MD8301) versions are supported.</p>
+<p>This section covers adding the pump the first time. For changing patches, the Medtrum Nano screen and alerts, see <a href="../../pumps/medtrum/" target="_blank">Medtrum Pump</a>.</p>
+<h3 id="before-you-add-medtrum">Before You Add Medtrum<a class="headerlink" href="#before-you-add-medtrum" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition important">
-<p class="admonition-title">Do not use the EasyPatch App when running an <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr></p>
-<p>The <strong>Medtrum</strong> pump can be controlled by the vendor's EasyPatch App or by the <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> app but not by both.</p>
-<p>If you have EasyPatch on your phone - make sure you have forgotten the pump base serial number in the EasyPatch app before attempting to connect a Medtrum Patch to your <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> app using that same pump base.</p>
+<p class="admonition-title">Do Not Use the EasyPatch App with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App</p>
+<p>The Medtrum pump base can be controlled by the EasyPatch app or by the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, but not both.</p>
+<p>If you used the pump base with EasyPatch, forget the pump base serial number in the EasyPatch app before you add it to the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
 </div>
-<h3 id="confirm-patch-and-pump-base-are-compatible">Confirm Patch and Pump Base are Compatible<a class="headerlink" href="#confirm-patch-and-pump-base-are-compatible" title="Anchor link to this Header on this Page">&para;</a></h3>
-<div class="admonition info">
-<p class="admonition-title">All versions are supported!</p>
-<p>Both 200U (MD0201 &amp; MD8201) and 300U (MD8301) version are supported with the correct version of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">Always check your REF's</p>
-<p>Before connecting your pump base with your patch, always check the REF on your patch with the REF on your pump base.
-The first 3 digits should always match, the patch always ends with 0, while the pump base always ends with 1.
-Do not use the patch if they do not match.</p>
+<div class="admonition danger">
+<p class="admonition-title">Make Sure the Pump Base Matches the Patch</p>
+<p>Before you connect the pump base to a new patch, compare the REF on the patch with the REF on the pump base.</p>
+<ul>
+<li>The first 3 digits must match</li>
+<li>The patch REF ends with 0; the pump base REF ends with 1</li>
+<li>Do not use the patch with that pump base if they do not match</li>
+</ul>
 <p align="center"><img alt="Medtrum REF" src="../img/medtrum-ref.JPG" width="450" /></p>
 </div>
+<p>You can only add a pump when no pump is selected. If you already have a pump, first delete it as described in <a href="#change-pump-type">Change Pump Type</a>.</p>
 <h3 id="add-medtrum-nano-pump">Add Medtrum Nano Pump<a class="headerlink" href="#add-medtrum-nano-pump" title="Anchor link to this Header on this Page">&para;</a></h3>
-<div class="admonition important">
-<p>If you previously used the Medtrum EasyPatch app, be sure to disconnect the pump base from the EasyPatch app before adding it as your new pump</p>
-</div>
-<p>You can only add the Medtrum patch pump when no pump is selected.</p>
-<p>If you already have a pump selected, you must first delete the pump as detailed in <a href="#change-pump-type">Change Pump Type</a>.</p>
+<p>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app takes you through these screens:</p>
 <ol>
+<li>Welcome</li>
 <li>Select <a href="#insulin-type">Insulin Type</a></li>
-<li>Check <a href="#patch-settings">Patch settings</a></li>
-<li>Enter your <a href="#check-pump-base-serial-number">pump base Serial Number</a></li>
-<li>Fill, prime, attach and activate the patch. See <a href="#activation-flow">Activation flow</a><ol>
-<li>Note, make sure the pump base is connected to your patch before adding insulin</li>
-</ol>
-</li>
+<li>Check the <a href="#medtrum-patch-settings">Patch Settings</a></li>
+<li>Enter the <a href="#check-pump-base-serial-number">pump base serial number</a></li>
+<li>Fill and prime the patch; see <a href="#patch-priming">Patch Priming</a></li>
+<li>Attach and activate the patch; see <a href="#patch-activation">Patch Activation</a></li>
 </ol>
 <p align="center"><img alt="the Medtrum setup screens: welcome, insulin type, patch settings, pump base settings, fill and prime, attach and activate" src="../img/medtrum-setup-flow.png" width="600" /></p>
-<h3 id="patch-settings">Patch settings<a class="headerlink" href="#patch-settings" title="Anchor link to this Header on this Page">&para;</a></h3>
-<div class="admonition info">
-<p class="admonition-title">Good to know</p>
-<p>All of these settings can be adjusted throughout the lifespan of the patch. You can safely update them after activating the patch</p>
-</div>
-<p>There are several settings you can setup while using Medtrum nano with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app:</p>
-<ol>
-<li><code>Max hourly insulin</code> &amp; <code>Max daily insulin</code>: Medtrum Nano does not work with max bolus and max basal settings, it uses max hourly &amp; max daily insulin. Just like the names suggests, it controls the maximum amount of insulin per hour or per day. </li>
-<li><code>Alarm setting</code>: The Medtrum Nano has the ability to make a beep it there is an occlusion, patch fault, empty battery, etc. These alarms can also be silenced using this setting</li>
-<li><code>Patch lifetime</code>: Normally, the medtrum nano runs for 3 days and 8 hours. This ensures the funcioning of the patch. You can disable this limit with this setting to extend the lifetime of the patch untill an failure occures, like an occlusion, empty battery, etc</li>
-<li><code>Notification for expiration patch</code>: If the <code>Patch lifetime</code> setting is set to normal lifetime, you have the ability to update this setting. With this setting, you can control at what point you get a reminder notification for replacing the patch</li>
-<li><code>Notification for low reservoir</code>: You can choose to be notified when the insulin in the patch drops below a level you select (5 to 50 U, in steps of 5 U), or leave the notification disabled, which is the default</li>
-</ol>
-<h3 id="check-pump-base-serial-number">Check pump base serial number<a class="headerlink" href="#check-pump-base-serial-number" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>After checking the patch settings, you are prompted to enter the pump base serial number.
-This serial number is used by the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app to connect to the correct pump base.
-To see your serial number, grab your pump base and look at the bottom of the base.
-It should have a <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code and a small 8 character serial number.
-See image below:</p>
+<h3 id="medtrum-patch-settings">Medtrum Patch Settings<a class="headerlink" href="#medtrum-patch-settings" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>The Patch Settings screen sets the maximum hourly and daily insulin, alarms, patch lifetime, and expiration and low reservoir notifications. You can change these at any time later.</p>
+<p>For what each setting does, see <a href="../../pumps/medtrum/#patch-settings" target="_blank">Medtrum: Patch Settings</a>.</p>
+<h3 id="check-pump-base-serial-number">Check Pump Base Serial Number<a class="headerlink" href="#check-pump-base-serial-number" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app uses the pump base serial number to connect to the right pump base. The serial number is on the bottom of the pump base, next to a <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code.</p>
 <p align="center"><img alt="Medtrum SN example" src="../img/medtrum-sn.png" width="450" /></p>
-<p>You can type in the serial number, or, starting with v3.14.14, tap the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code button at the right of the Serial number field and scan the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code with the camera.</p>
+<p>Type the 8-character serial number, or, starting with v3.14.14, tap the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code button at the right of the Serial number field and scan the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code with the camera.</p>
 <ul>
-<li>The first time, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> asks to allow camera access; if you don't allow it, type the serial number in instead</li>
+<li>The first time, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> asks to allow camera access; if you don't allow it, type the serial number instead</li>
 <li>Make sure the serial number shown is correct before you continue</li>
 </ul>
-<h3 id="activation-flow">Activation flow<a class="headerlink" href="#activation-flow" title="Anchor link to this Header on this Page">&para;</a></h3>
-<div class="admonition warning">
-<p class="admonition-title">IMPORTANT</p>
-<p>While the priming is running, DO NOT USE THE CANCEL BUTTON.
-This might corrupt the activation flow, so please be patience while the priming process is running.</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">IMPORTANT</p>
-<p>Connect your pump base to the patch before adding insulin to your patch.
-Otherwise, you might corrupt the activation flow.</p>
-</div>
-<p>After the serial number prompt, the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app takes you through filling, priming, attaching and activating the patch, as shown in the last two screens of the graphic in <a href="#add-medtrum-nano-pump">Add Medtrum Nano Pump</a>.</p>
-<ol>
-<li><strong>Fill and Prime the Patch</strong>: connect the pump base to a new patch, fill the patch with at least 70 U of insulin, press the needle button with the safety lock still on, and tap <strong>Start priming</strong><ul>
-<li>Tap <strong>How to Fill and Prime the Patch</strong> in the app for a step-by-step guide; it is also shown in <a href="../../pumps/medtrum/#how-to-fill-and-prime-the-patch" target="_blank">Medtrum: How to Fill and Prime the Patch</a></li>
-<li>Do not attach the patch to your body until priming completes; priming takes about 3 minutes</li>
-</ul>
-</li>
-<li><strong>Attach and Activate the Patch</strong>: remove the safety lock, attach the patch to your body, press the needle button to insert the needle, and tap <strong>Activate Patch</strong><ul>
-<li>Tap <strong>How to Attach the Patch</strong> in the app for a step-by-step guide; it is also shown in <a href="../../pumps/medtrum/#how-to-attach-the-patch" target="_blank">Medtrum: How to Attach the Patch</a></li>
-</ul>
-</li>
-</ol>
+<h3 id="patch-priming">Patch Priming<a class="headerlink" href="#patch-priming" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>On the <strong>Fill and Prime the Patch</strong> screen: connect the pump base to a new patch, fill the patch with at least 70 U of insulin, press the needle button with the safety lock still on, and tap <strong>Start priming</strong>. Priming takes about 3 minutes; do not tap Cancel.</p>
+<p>For the full steps, see <a href="../../pumps/medtrum/#how-to-fill-and-prime-the-patch" target="_blank">Medtrum: How to Fill and Prime the Patch</a>.</p>
+<h3 id="patch-activation">Patch Activation<a class="headerlink" href="#patch-activation" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>On the <strong>Attach and Activate the Patch</strong> screen: remove the safety lock, attach the patch to your body, press the needle button to insert the needle, and tap <strong>Activate Patch</strong>.</p>
+<p>For the full steps, see <a href="../../pumps/medtrum/#how-to-attach-the-patch" target="_blank">Medtrum: How to Attach the Patch</a>.</p>
 <hr />
 <h2 id="medtronic-setup">Medtronic Setup<a class="headerlink" href="#medtronic-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>After you choose Medtronic as your pump, you must go through these steps:</p>
