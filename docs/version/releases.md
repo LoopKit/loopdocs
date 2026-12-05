@@ -8,7 +8,7 @@ For information about version 2 releases and compatibility between version 2 and
 
 ## Current Release
 
-The current released version for the *Loop* app is v3.14.14 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
+The current released version for the *Loop* app is v3.14.15 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
 
 ### What Version Do I Have?
 
@@ -29,6 +29,36 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 - - -
 
+## Loop v3.14.15
+
+[*Loop* v3.14.15](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.15) was released on 05 December 2026.
+
+This is a hotfix release. It is identical to v3.14.14 except for the version number and the Dexcom G7 change below.
+
+#### v3.14.15 Highlights
+
+**Dexcom G7 Users**
+
+* Fewer missed readings on some phones
+    * With v3.14.14, some phones missed G7 readings; one iPhone 17 missed 16% of its readings, compared with less than 1% on v3.14.13
+    * *Loop* again looks for the G7 2 seconds after each connection ends and reconnects right away, as it did in v3.14.13
+    * All the other G7 improvements from v3.14.14 are kept
+* If you use a G7 and updated to v3.14.14, please update to v3.14.15
+
+**All Other Users**
+
+* There is no functional change from v3.14.14; update when convenient
+
+??? abstract "PR included in v3.14.15 (click to open)"
+
+    [LoopWorkspace PR 607](https://github.com/LoopKit/LoopWorkspace/pull/607) added the changes in v3.14.15 to `main`. The table below lists the PRs it includes. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Dexcom G7 | [G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148) | Rescan 2 seconds after every link ends instead of reconnecting with a start delay (replaces the 30-second wait from [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143)) |
+
+- - -
+
 ## Loop v3.14.14
 
 [*Loop* v3.14.14](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14) was released on 03 December 2026.
@@ -43,6 +73,7 @@ The release provides a number of fixes and improvements for some CGMs and pumps.
 * *Loop* fills in readings missed during a gap
 * More reliable reconnects to the sensor
     * Restores the improvement v3.14.13 reverted, without the missed readings
+    * Some phones still missed readings, so v3.14.15 changed the reconnect timing back; see [v3.14.15 Highlights](#v31415-highlights)
 * *Loop* no longer interferes when the Dexcom app pairs a new sensor
 
 **Dexcom G5 and G6 Users**
@@ -91,7 +122,7 @@ The release provides a number of fixes and improvements for some CGMs and pumps.
     |:--|:--|:--|
     | Dexcom G7 | [G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121) | Turn on the notifications that carry the reading before the Dexcom app finishes authenticating |
     | Dexcom G7 | [G7SensorKit PR 122](https://github.com/LoopKit/G7SensorKit/pull/122) | Read every backfill record |
-    | Dexcom G7 | [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143) | Reconnect fixes from `next-dev`: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading |
+    | Dexcom G7 | [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143) | Reconnect fixes from `next-dev`: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading (the 30-second wait was replaced in v3.14.15) |
     | Dexcom G7 | [G7SensorKit PR 146](https://github.com/LoopKit/G7SensorKit/pull/146) | Stop identify links from making iOS pair with a new sensor: before *Loop* identifies the sensor, turn on control notifications only after authentication and connect to an unidentified sensor at most once every 5 minutes |
     | Dexcom G5/G6 | [CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229) | "Temporary sensor issue" for calibration state 18 |
     | Libre 2 EU | [LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68) | Pairing for sensors with 303 serial numbers |
@@ -128,6 +159,7 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
     * With the Dexcom app also running, v3.14.12 missed G7 readings in *Loop*; one user saw 6 to 8 readings an hour instead of 12
     * G7 reconnects now behave as they did in v3.14.11
     * Improved G7 reconnects were added back in v3.14.14; see [v3.14.14 Highlights](#v31414-highlights)
+    * The reconnect timing went back to the v3.14.13 behavior in v3.14.15; see [v3.14.15 Highlights](#v31415-highlights)
 * If you use a G7 and updated to v3.14.12, please update to v3.14.13
 
 **All Other Users**
