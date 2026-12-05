@@ -51,11 +51,11 @@ OmnipodKit provides support for Classic, DASH and Omnipod 5 Pods
 
 For details about the different Bluetooth connection methods nicknamed *keep-connected*, *ble-heartbeat* and *eager-connect*, please read [OS-AID Omnipod History](#os-aid-omnipod-history). 
 
-The table below references which *Loop* version is associated with which Bluetooth connection method in OmnpodKit. The released *Loop* version, v3.14.14, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.
+The table below references which *Loop* version is associated with which Bluetooth connection method in OmnpodKit. The released *Loop* version, v3.14.15, is recommended for the general user. Please update as soon as possible. The development branches are suitable only for expert testers.
 
 | Loop Version | Branch | OmnipodKit BLE Method<br>- status | Supports |
 |:--|:--|:--|:--|
-| v3.14.14 | `main`<br>- current release | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced<br>- Pod setup recovers after lost communication | Classic, DASH, Omnipod 5 |
+| v3.14.15<br>v3.14.14 | `main`<br>- current release | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced<br>- Pod setup recovers after lost communication | Classic, DASH, Omnipod 5 |
 | v3.15.2 | `next-dev` | *eager-connect*<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
 | v3.14.13<br>v3.14.12<br>v3.14.11 | - previous releases | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
 | v3.14.9<br>v3.14.8 | - previous releases| *eager-connect*<br>- iPhone 16/17e connect delay improved but frequency of 203 increased compared to v3.14.7<br>- very slow to offer to Discard pod<br>- issues fixed with v3.14.11, please update | Classic, DASH, Omnipod 5 |
