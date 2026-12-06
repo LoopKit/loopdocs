@@ -47,7 +47,7 @@ Loop can be connected to the following CGMs:
 
     To add a CGM, go to the Settings screen ⚙️, tap on `Add CGM`, and tap on your CGM.
 
-    ![graphic showing some of the CGMs available with Loop 3](img/setting-add-cgm.svg){width="500"}
+    ![Loop 3 Settings screen: tap Add CGM to choose CGM Simulator, Dexcom G5, Dexcom G6 / ONE, Dexcom G7 / ONE+, Dexcom Share, Eversense E3/365, FreeStyle Libre, FreeStyle Libre Demo or Nightscout Remote CGM](img/setting-add-cgm.svg){width="500"}
     {align="center"}
 
 === "Loop 4"

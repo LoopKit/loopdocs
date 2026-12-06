@@ -61,7 +61,7 @@ This release adds support for Dana pumps and includes a Dexcom G7 change. Otherw
     | Area | PR | Change |
     |:--|:--|:--|
     | Dexcom G7 | [G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148) | Rescan 2 seconds after every link ends and reconnect right away, as in v3.14.13 (replaces the 30-second start delay from [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))<br>With v3.14.14, one iPhone 17 missed 16% of its readings, compared with less than 1% on v3.14.13<br>All the other G7 improvements from v3.14.14 are kept |
-    | Dana | [DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72) | Save the pump state when a dose has no insulin type, so the pump is not lost after a restart |
+    | Dana | [DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72) | Save the pump state when a dose has no insulin type, so the pump status is not stale after a restart |
     | Dana | [DanaKit PR 73](https://github.com/bastiaanv/DanaKit/pull/73) | Deliver bolus progress updates on the main thread, fixing a crash during a bolus |
     | Dana | [DanaKit PR 74](https://github.com/bastiaanv/DanaKit/pull/74) | Send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests |
 

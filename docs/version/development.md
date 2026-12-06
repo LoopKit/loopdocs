@@ -234,7 +234,7 @@ Dana support was added to the released code, `main`, v3.14.15 or later.
 
 These fixes were added to Dana in the `feat/all-managers` branch and are included in the v3.14.15 release.
 
-* **Pump no longer lost after a restart**: the *Loop* app sometimes could not save the Dana pump's settings, so after a restart it asked you to add the pump again, or showed a suspended pump as not suspended ([DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72){: target="_blank" }, fixes [Issue 70](https://github.com/bastiaanv/DanaKit/issues/70){: target="_blank" })
+* **Pump status no longer stale**: the *Loop* app sometimes could not save the Dana pump's state, so after a restart it could show old pump status, such as a suspended pump as not suspended ([DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72){: target="_blank" }, fixes [Issue 70](https://github.com/bastiaanv/DanaKit/issues/70){: target="_blank" })
 * **No crash during bolus progress**: the *Loop* app could crash shortly after a bolus started while the bolus progress display was on screen ([DanaKit PR 73](https://github.com/bastiaanv/DanaKit/pull/73){: target="_blank" })
 * **Bolus and basal amounts sent exactly**: some amounts were sent to the pump 0.01 U low, for example a 1.15 U bolus was delivered as 1.14 U ([DanaKit PR 74](https://github.com/bastiaanv/DanaKit/pull/74){: target="_blank" })
 * **Disconnect alert**: the "Pump is disconnected" alert is now cleared correctly when the pump reconnects (PR 74)
