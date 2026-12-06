@@ -76,8 +76,8 @@ Loopers can choose from multiple pumps and a simulator:
 
     Tap on your Pump.
 
-    !!! abstract "Graphic needed"
-        A graphic of the *Loop* 4 pump chooser will be added here.
+    ![Loop 4 Settings screen: tap Add Pump to open the chooser with Omnipod, MiniMed, Medtrum Nano, Dana-i/RS, Tandem Mobi and Pump Simulator grouped by manufacturer](img/setting-add-pump-loop4.svg){width="500"}
+    {align="center"}
 
     Then continue with the appropriate section for your pump:
 
