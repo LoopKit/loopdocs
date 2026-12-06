@@ -281,7 +281,7 @@ One of the biggest things is that you can [Switch Pod Type](../pumps/omnipod.md#
 
 - - -
 
-## Older updates
+## Update History
 
 ### Detailed updates from v3.14.14 to v3.14.15
 

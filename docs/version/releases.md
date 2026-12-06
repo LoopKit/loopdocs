@@ -42,20 +42,17 @@ This release adds support for Dana pumps and includes a Dexcom G7 change. Otherw
 * Added support for Dana-i, Dana-i2 and DanaRS-v3 pumps
     * See [Dana Setup](../setup/add-pump.md#dana-setup){: target="_blank" } to add a Dana pump
 * If you were building the `feat/all-managers` branch for Dana, switch to `main`; your pump connection is kept
-* Please read [Dana Pump Behavior During a Bolus](../pumps/dana.md#dana-pump-behavior-during-a-bolus){: target="_blank" }
-    * If the phone loses contact with the pump, or the *Loop* app quits, during a bolus, you cannot cancel the bolus from the *Loop* app; cancel it on the pump
+* Includes several Dana fixes; for details, see [v3.14.15 PRs Included](#v31415-prs-included)
 
 **Dexcom G7 Users**
 
-* Fewer missed readings on some phones
-    * With v3.14.14, some phones missed G7 readings; one iPhone 17 missed 16% of its readings, compared with less than 1% on v3.14.13
-    * *Loop* again looks for the G7 2 seconds after each connection ends and reconnects right away, as it did in v3.14.13
-    * All the other G7 improvements from v3.14.14 are kept
-* If you use a G7 and updated to v3.14.14, please update to v3.14.15
+* Fixes missed G7 readings on some phones with v3.14.14; if you use a G7, please update to v3.14.15
 
 **All Other Users**
 
 * There is no functional change from v3.14.14; update when convenient
+
+#### v3.14.15 PRs Included
 
 ??? abstract "PRs included in v3.14.15 (click to open)"
 
@@ -63,7 +60,7 @@ This release adds support for Dana pumps and includes a Dexcom G7 change. Otherw
 
     | Area | PR | Change |
     |:--|:--|:--|
-    | Dexcom G7 | [G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148) | Rescan 2 seconds after every link ends instead of reconnecting with a start delay (replaces the 30-second wait from [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143)) |
+    | Dexcom G7 | [G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148) | Rescan 2 seconds after every link ends and reconnect right away, as in v3.14.13 (replaces the 30-second start delay from [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))<br>With v3.14.14, one iPhone 17 missed 16% of its readings, compared with less than 1% on v3.14.13<br>All the other G7 improvements from v3.14.14 are kept |
     | Dana | [DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72) | Save the pump state when a dose has no insulin type, so the pump is not lost after a restart |
     | Dana | [DanaKit PR 73](https://github.com/bastiaanv/DanaKit/pull/73) | Deliver bolus progress updates on the main thread, fixing a crash during a bolus |
     | Dana | [DanaKit PR 74](https://github.com/bastiaanv/DanaKit/pull/74) | Send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests |
@@ -125,6 +122,8 @@ The release provides a number of fixes and improvements for some CGMs and pumps.
     * Fixes a background crash that could stop CGM readings until you opened the app
 * Updated translations for *Loop* support screens, Omnipod and Medtrum
 
+#### v3.14.14 PRs Included
+
 ??? abstract "PR included in v3.14.14 (click to open)"
 
     [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600) added the changes in v3.14.14 to `main`. The table below lists the PRs it includes. Most users do not need this level of detail.
@@ -176,6 +175,8 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 **All Other Users**
 
 * There is no functional change from v3.14.12; update when convenient
+
+#### v3.14.13 PRs Included
 
 ??? abstract "PR included in v3.14.13 (click to open)"
 
@@ -237,6 +238,8 @@ This is a hotfix release. It is identical to v3.14.12 except for the version num
 * Create Certificates now fails with a clear error when Fastlane Match cannot use the Distribution certificate in Match-Secrets and no automatic renewal will run; the error points to [Delete `Match-Secrets`](../browser/bb-errors.md#delete-match-secrets){: target="_blank" }
 * Fastlane update checks are skipped in all workflows to remove a confusing message from the logs
 
+
+#### v3.14.12 PRs Included
 
 ??? abstract "PR included in v3.14.12 (click to open)"
 
