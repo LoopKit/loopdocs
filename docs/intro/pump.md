@@ -4,16 +4,16 @@
     - Omnipod users: Omnipod Pod Types of Omnipod 5, DASH and Eros (Classic) are compatible
     - Medtrum Nano users: both 200 U and 300 U patches are supported
     - Medtronic users: 10 minutes to put a battery in and look at model and firmware
-    - Dana users: you must be willing to build a feature branch and understand the known issues
+    - Dana users: the Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer
     - Tandem Mobi users: you must be willing to build a feature branch based on *Loop* 4 development code and follow the open beta on zulipchat
 
 !!! abstract "Summary"
     - If you use [Omnipod](#omnipod-pumps) - your pump is supported
     - If you use [Medtrum Nano](#medtrum-nano) - your pump is supported
+    - If you use [Dana](#sooil-dana-pumps) - check which kind
     - If you have a Medtronic pump, check the [Medtronic Pump Version](#check-medtronic-pump-version) list to ensure compatible model/firmware
     - For expert testers only, must build a special branch:
         - [Tandem Mobi](#tandem-mobi) - in open beta
-        - If you use [Dana](#sooil-dana-pumps) - check which kind
 
 !!! question "FAQs"
     - **"How can I find a compatible Medtronic pump?"** Refer to [Finding a Medtronic Pump](../faqs/loop-faqs.md#finding-a-medtronic-pump).
@@ -34,11 +34,11 @@ These types of pumps are compatible with the *Loop* app.
     * See caveat about [iPhone 16 and 17e](phone.md#compatible-device){: target="_blank" }
 * [Omnipod 5 Pods](#omnipod-5)
 * [Medtrum Touchcare Nano](#medtrum-nano) (v3.14.2 or newer)
+* [Dana-i / Dana-i2 / DanaRS-v3](#sooil-dana-pumps) (v3.14.15 or newer)
 * [Older Medtronic pumps](pump.md#check-medtronic-pump-version)
 
 Some pumps need a special branch. Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
 
-* [Dana-i / Dana-i2 / DanaRS-v3](#sooil-dana-pumps) (new pump manager, work in progress, included in `feat/all-managers` branch)
 * [Tandem Mobi](#tandem-mobi) (in open beta, work in progress)
 
 - - -
@@ -175,15 +175,18 @@ If you are in the position of being able to choose from different pump models, t
 
 ## Sooil Dana pumps
 
-!!! warning "You must build a feature branch to use Dana pumps"
-    Dana is supported in [`feat/all-managers` feature branch](../version/development.md#feature-branch-featall-managers){: target="_blank" }.
-    
-    * You must follow [zulipchat DanaKit topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260)
+Dana support was added to version 3.14.15.
+
+!!! info "Supported Dana pumps"
+    The Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer of the *Loop* app. DanaRS pumps need firmware v3 or newer.
 
     Read these pages in LoopDocs:
 
     * [Add a Dana Pump](../setup/add-pump.md#dana-setup){: target="_blank" }
     * [Dana Troubleshooting](../troubleshooting/dana-faq.md){: target="_blank" }
+    * [Dana Pump](../pumps/dana.md){: target="_blank" }, including what happens if the phone loses contact with the pump during a bolus
+
+    For questions, use the [zulipchat DanaKit topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260).
 
 **Every Dana pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Dana-i / Dana-i2 / DanaRS-v3 with the *Loop* app.**
 
@@ -196,7 +199,7 @@ The Dana-i was released in 2020 by the Korean pump manufacturer Sooil.
 
 ### Dana-i2
 
-The Dana-i2 is the newest Dana model from Sooil. Build the latest `feat/all-managers` to get it.
+The Dana-i2 is the newest Dana model from Sooil. It is supported with v3.14.15 or newer of the *Loop* app.
 
 ![Dana-i2](img/dana-i2.png){width="250"}
 {align="center"}

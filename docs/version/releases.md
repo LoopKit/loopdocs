@@ -33,9 +33,17 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 [*Loop* v3.14.15](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.15) was released on 05 December 2026.
 
-This is a hotfix release. It is identical to v3.14.14 except for the version number and the Dexcom G7 change below.
+This release adds support for Dana pumps and includes a Dexcom G7 change. Otherwise it is identical to v3.14.14.
 
 #### v3.14.15 Highlights
+
+**Dana Users**
+
+* Added support for Dana-i, Dana-i2 and DanaRS-v3 pumps
+    * See [Dana Setup](../setup/add-pump.md#dana-setup){: target="_blank" } to add a Dana pump
+* If you were building the `feat/all-managers` branch for Dana, switch to `main`; your pump connection is kept
+* Please read [Dana Pump Behavior During a Bolus](../pumps/dana.md#dana-pump-behavior-during-a-bolus){: target="_blank" }
+    * If the phone loses contact with the pump, or the *Loop* app quits, during a bolus, you cannot cancel the bolus from the *Loop* app; cancel it on the pump
 
 **Dexcom G7 Users**
 
@@ -49,13 +57,16 @@ This is a hotfix release. It is identical to v3.14.14 except for the version num
 
 * There is no functional change from v3.14.14; update when convenient
 
-??? abstract "PR included in v3.14.15 (click to open)"
+??? abstract "PRs included in v3.14.15 (click to open)"
 
     [LoopWorkspace PR 607](https://github.com/LoopKit/LoopWorkspace/pull/607) added the changes in v3.14.15 to `main`. The table below lists the PRs it includes. Most users do not need this level of detail.
 
     | Area | PR | Change |
     |:--|:--|:--|
     | Dexcom G7 | [G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148) | Rescan 2 seconds after every link ends instead of reconnecting with a start delay (replaces the 30-second wait from [G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143)) |
+    | Dana | [DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72) | Save the pump state when a dose has no insulin type, so the pump is not lost after a restart |
+    | Dana | [DanaKit PR 73](https://github.com/bastiaanv/DanaKit/pull/73) | Deliver bolus progress updates on the main thread, fixing a crash during a bolus |
+    | Dana | [DanaKit PR 74](https://github.com/bastiaanv/DanaKit/pull/74) | Send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests |
 
 - - -
 
