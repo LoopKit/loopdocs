@@ -1301,32 +1301,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#dana-is-a-new-pump-manager" class="md-nav__link">
+  <a href="#before-you-add-dana" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dana is a New Pump Manager
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#before-testing-dana" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Before Testing Dana
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#when-testing-dana" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        When Testing Dana
+        Before You Add Dana
       
     </span>
   </a>
@@ -5179,32 +5157,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#dana-is-a-new-pump-manager" class="md-nav__link">
+  <a href="#before-you-add-dana" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dana is a New Pump Manager
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#before-testing-dana" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Before Testing Dana
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#when-testing-dana" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        When Testing Dana
+        Before You Add Dana
       
     </span>
   </a>
@@ -5481,7 +5437,7 @@
 <li>Please refer to <a href="../../intro/pump/#check-medtronic-pump-version">Compatible Pump</a> for additional details</li>
 </ul>
 </li>
-<li><a href="#dana-setup">Dana</a> (<strong>work-in-progress; new pump manager, use with care</strong>)</li>
+<li><a href="#dana-setup">Dana</a> (available with v3.14.15 and newer)</li>
 <li>Insulin Pump Simulator</li>
 </ul>
 </div>
@@ -5534,10 +5490,6 @@
 <li><a href="#medtronic-setup">Medtronic Minimed Setup</a></li>
 <li><a href="#dana-setup">Dana Setup</a></li>
 </ul>
-<div class="admonition note">
-<p class="admonition-title">Feature Branch Pumps</p>
-<p>Dana only appears in the list of pumps if you built a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> that includes that pump manager.</p>
-</div>
 </div>
 <div class="tabbed-block">
 <div class="admonition warning">
@@ -5777,9 +5729,10 @@
 </ol>
 <p>The Medtronic status and commands available are shown in the <a href="../../pumps/medtronic/">Pump Settings</a> page.</p>
 <h2 id="dana-setup">Dana Setup<a class="headerlink" href="#dana-setup" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>The Dana pumps work with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.</p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>Dana is not available in the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4) at this time. This section applies to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 feature branches only.</p>
+<p>Dana is not available in the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4) at this time. This section applies to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3.</p>
 </div>
 <h3 id="check-dana-pump-version">Check Dana Pump Version<a class="headerlink" href="#check-dana-pump-version" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition info">
@@ -5792,21 +5745,20 @@
 To check your DanaRS version, please go to "Analyze" -&gt; "Model information". The version should be at least <code>xxx-3.0.0</code>.</p>
 <p align="center"><img alt="DanaRS-v3 version menu" src="../img/danars-v3-version.jpeg" width="450" /></p>
 </div>
-<h3 id="dana-is-a-new-pump-manager">Dana is a New Pump Manager<a class="headerlink" href="#dana-is-a-new-pump-manager" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p><strong>WARNING: Dana support in <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> is a work-in-progress.</strong></p>
-<h3 id="before-testing-dana">Before Testing Dana<a class="headerlink" href="#before-testing-dana" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>You must build a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> to get Dana support in <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></p>
+<h3 id="before-you-add-dana">Before You Add Dana<a class="headerlink" href="#before-you-add-dana" title="Anchor link to this Header on this Page">&para;</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">If the Phone Loses Contact During a Bolus</p>
+<p>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app stops following a Dana bolus if, while the bolus is being delivered:</p>
 <ul>
-<li>
-<p><code>feat/all-managers</code>.</p>
-</li>
-<li>
-<p>Please refer to information summarized at <a href="../../version/development/#status-for-dana-support" target="_blank">Status for Dana Support</a>.</p>
-</li>
+<li>the phone loses Bluetooth contact with the pump (for example, you walk away from your phone), or</li>
+<li>the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app quits for any reason: you close it, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> closes it, the app crashes, or the phone restarts</li>
 </ul>
-<h3 id="when-testing-dana">When Testing Dana<a class="headerlink" href="#when-testing-dana" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>When this happens, the bolus keeps going on the pump, but you cannot cancel it from the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. To stop it, cancel the bolus on the pump itself. The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app counts the full bolus in your <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr>. If you cancel on the pump, the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app keeps showing the full bolus amount until it reconciles with the pump, so wait for that to happen.</p>
+<p>Read <a href="../../pumps/dana/#dana-pump-behavior-during-a-bolus" target="_blank">Dana Pump Behavior During a Bolus</a> before you start.</p>
+</div>
 <ul>
-<li>Please do not use Dana with <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> unless you are willing to test and communicate with <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260">developers on zulipchat in this DanaKit channel</a></li>
+<li>For questions, use the <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260">zulipchat DanaKit topic</a></li>
+<li>For troubleshooting, see <a href="../../troubleshooting/dana-faq/" target="_blank">Dana Troubleshooting</a></li>
 </ul>
 <h3 id="add-dana-pump">Add Dana Pump<a class="headerlink" href="#add-dana-pump" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>You can only add the Dana when no pump is selected. If you already have a pump selected, you must first delete the pump as detailed in <a href="#change-pump-type">Change Pump Type</a>.</p>

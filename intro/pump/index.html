@@ -4855,7 +4855,7 @@
 <li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> users: <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Pod Types of <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5, DASH and Eros (Classic) are compatible</li>
 <li>Medtrum Nano users: both 200 U and 300 U patches are supported</li>
 <li>Medtronic users: 10 minutes to put a battery in and look at model and firmware</li>
-<li>Dana users: you must be willing to build a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> and understand the known issues</li>
+<li>Dana users: the Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer</li>
 <li>Tandem Mobi users: you must be willing to build a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> based on <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 development code and follow the open beta on zulipchat</li>
 </ul>
 </div>
@@ -4864,10 +4864,10 @@
 <ul>
 <li>If you use <a href="#omnipod-pumps"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></a> - your pump is supported</li>
 <li>If you use <a href="#medtrum-nano">Medtrum Nano</a> - your pump is supported</li>
+<li>If you use <a href="#sooil-dana-pumps">Dana</a> - check which kind</li>
 <li>If you have a Medtronic pump, check the <a href="#check-medtronic-pump-version">Medtronic Pump Version</a> list to ensure compatible model/firmware</li>
 <li>For expert testers only, must build a special <abbr title="version of code within a single repository or workspace repository">branch</abbr>:<ul>
 <li><a href="#tandem-mobi">Tandem Mobi</a> - in open beta</li>
-<li>If you use <a href="#sooil-dana-pumps">Dana</a> - check which kind</li>
 </ul>
 </li>
 </ul>
@@ -4896,11 +4896,11 @@
 </li>
 <li><a href="#omnipod-5"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5 Pods</a></li>
 <li><a href="#medtrum-nano">Medtrum Touchcare Nano</a> (v3.14.2 or newer)</li>
+<li><a href="#sooil-dana-pumps">Dana-i / Dana-i2 / DanaRS-v3</a> (v3.14.15 or newer)</li>
 <li><a href="./#check-medtronic-pump-version">Older Medtronic pumps</a></li>
 </ul>
 <p>Some pumps need a special <abbr title="version of code within a single repository or workspace repository">branch</abbr>. Only test them if you are willing to update often, pay close attention and go back to open loop when needed.</p>
 <ul>
-<li><a href="#sooil-dana-pumps">Dana-i / Dana-i2 / DanaRS-v3</a> (new pump manager, work in progress, included in <code>feat/all-managers</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>)</li>
 <li><a href="#tandem-mobi">Tandem Mobi</a> (in open beta, work in progress)</li>
 </ul>
 <hr />
@@ -5029,24 +5029,24 @@ It uses a steel cannula, instead of the Teflon cannula of the Omnipods, with a v
 </li>
 </ul>
 <h2 id="sooil-dana-pumps">Sooil Dana pumps<a class="headerlink" href="#sooil-dana-pumps" title="Anchor link to this Header on this Page">&para;</a></h2>
-<div class="admonition warning">
-<p class="admonition-title">You must build a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> to use Dana pumps</p>
-<p>Dana is supported in <a href="../../version/development/#feature-branch-featall-managers" target="_blank"><code>feat/all-managers</code> feature <abbr title="version of code within a single repository or workspace repository">branch</abbr></a>.</p>
-<ul>
-<li>You must follow <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260">zulipchat DanaKit topic</a></li>
-</ul>
+<p>Dana support was added to version 3.14.15.</p>
+<div class="admonition info">
+<p class="admonition-title">Supported Dana pumps</p>
+<p>The Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. DanaRS pumps need firmware v3 or newer.</p>
 <p>Read these pages in LoopDocs:</p>
 <ul>
 <li><a href="../../setup/add-pump/#dana-setup" target="_blank">Add a Dana Pump</a></li>
 <li><a href="../../troubleshooting/dana-faq/" target="_blank">Dana Troubleshooting</a></li>
+<li><a href="../../pumps/dana/" target="_blank">Dana Pump</a>, including what happens if the phone loses contact with the pump during a bolus</li>
 </ul>
+<p>For questions, use the <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260">zulipchat DanaKit topic</a>.</p>
 </div>
 <p><strong>Every Dana pump has built-in <abbr title="Bluetooth low energy, used for communication by phones, CGM and some pumps">BLE</abbr> communications. Therefore, no <abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr>-compatible device is needed to use Dana-i / Dana-i2 / DanaRS-v3 with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</strong></p>
 <h3 id="dana-i">Dana-i<a class="headerlink" href="#dana-i" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>The Dana-i was released in 2020 by the Korean pump manufacturer Sooil.</p>
 <p align="center"><img alt="Dana-i" src="../img/dana-i.png" width="250" /></p>
 <h3 id="dana-i2">Dana-i2<a class="headerlink" href="#dana-i2" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>The Dana-i2 is the newest Dana model from Sooil. Build the latest <code>feat/all-managers</code> to get it.</p>
+<p>The Dana-i2 is the newest Dana model from Sooil. It is supported with v3.14.15 or newer of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
 <p align="center"><img alt="Dana-i2" src="../img/dana-i2.png" width="250" /></p>
 <h3 id="danars">DanaRS<a class="headerlink" href="#danars" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>DanaRS pumps with firmware version v1 are not supported. Only firmware version v3 and newer are supported with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.

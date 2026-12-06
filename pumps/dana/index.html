@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#testing-dana-with-the-loop-app" class="md-skip">
+        <a href="#dana-with-the-loop-app" class="md-skip">
           Skip to content
         </a>
       
@@ -1236,10 +1236,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#testing-dana-with-the-loop-app" class="md-nav__link">
+  <a href="#dana-with-the-loop-app" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Testing Dana with the Loop App
+        Dana with the Loop App
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dana-pump-behavior-during-a-bolus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dana Pump Behavior During a Bolus
       
     </span>
   </a>
@@ -4409,10 +4420,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#testing-dana-with-the-loop-app" class="md-nav__link">
+  <a href="#dana-with-the-loop-app" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Testing Dana with the Loop App
+        Dana with the Loop App
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dana-pump-behavior-during-a-bolus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dana Pump Behavior During a Bolus
       
     </span>
   </a>
@@ -4442,35 +4464,39 @@
 <p class="admonition-title">🚧 Documentation Under Construction 🚧</p>
 <p>This page is under development. </p>
 <p>The addition of the Dana-i, Dana-i2 and DanaRS-v3 pumps to <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> Open-Source Automated Insulin Delivery systems is new.</p>
-<p>Please review the <a href="https://github.com/bastiaanv/DanaKit/issues">DanaKit Issues</a> page for open issues reported for the DanaKit Pump Manager.</p>
 </div>
-<div class="admonition important">
-<p class="admonition-title">Important</p>
-<p>This <abbr title="On GitHub - a formal method to report a problem, either code behavior or documentation">Issue</abbr> is very important:</p>
+<h2 id="dana-with-the-loop-app">Dana with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App<a class="headerlink" href="#dana-with-the-loop-app" title="Anchor link to this Header on this Page">&para;</a></h2>
 <ul>
-<li><a href="https://github.com/bastiaanv/DanaKit/issues/34">When Bluetooth communication is interrupted during a bolus, cannot cancel, bolus finalized while in progress</a><ul>
-<li>This issue prevents you from cancelling a bolus from inside the <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> app if Bluetooth communication with the pump is lost during a bolus</li>
-</ul>
-</li>
-</ul>
-</div>
-<h3 id="testing-dana-with-the-loop-app">Testing Dana with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App<a class="headerlink" href="#testing-dana-with-the-loop-app" title="Anchor link to this Header on this Page">&para;</a></h3>
-<ul>
-<li>
-<p>The <abbr title="version of code within a single repository or workspace repository">branch</abbr> needed to get Dana in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> is: <code>feat/all-managers</code></p>
-<ul>
-<li>This <abbr title="version of code within a single repository or workspace repository">branch</abbr> is subject to rapid updates</li>
-</ul>
-</li>
-<li>
-<p>Please refer to the <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop-dev.20Status/with/515372445">zulipchat <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>-dev development channel</a> before building this <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
-</li>
+<li>Dana is supported in the released <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, v3.14.15 or newer</li>
+<li>For questions, use the <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260">zulipchat DanaKit topic</a></li>
 </ul>
 <p>Most of the information needed for the Dana pump can be found here:</p>
 <ul>
 <li><a href="../../setup/add-pump/#dana-setup" target="_blank">How to add a Dana Pump</a></li>
 <li><a href="../../troubleshooting/dana-faq/" target="_blank">Dana Troubleshooting</a></li>
 </ul>
+<h2 id="dana-pump-behavior-during-a-bolus">Dana Pump Behavior During a Bolus<a class="headerlink" href="#dana-pump-behavior-during-a-bolus" title="Anchor link to this Header on this Page">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Bolus Progress Stops if the Phone Loses Contact with the Pump</p>
+<p>The Dana pump stays in constant Bluetooth contact with your phone. If that contact is broken while a bolus is being delivered, the bolus keeps going on the pump, but the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app can no longer follow it.</p>
+<p>This happens if:</p>
+<ul>
+<li>your phone and pump move out of Bluetooth range during a bolus (for example, you walk away from your phone), or</li>
+<li>the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app quits for any reason during a bolus: you close it, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> closes it, the app crashes, or the phone restarts</li>
+</ul>
+<p>What you see:</p>
+<ul>
+<li>The bolus progress display disappears and does not come back. The pump will not talk to the phone again until it finishes the bolus.</li>
+<li>You cannot cancel that bolus from the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</li>
+<li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app counts the full bolus you asked for in your insulin on board (<abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr>). This is the safer direction: the app assumes you got all of it.</li>
+</ul>
+<p>What to do:</p>
+<ul>
+<li><strong>If you need to stop the bolus, cancel it on the pump itself.</strong></li>
+<li>If you cancel on the pump, the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app keeps showing the full bolus amount until it reconciles with the pump, so wait for that to happen. The pump's own history shows how much was actually delivered.</li>
+</ul>
+<p>This is how the Dana pump works, so it cannot be fixed in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. For details, see <a href="https://github.com/bastiaanv/DanaKit/issues/34" target="_blank">DanaKit <abbr title="On GitHub - a formal method to report a problem, either code behavior or documentation">Issue</abbr> 34</a>, now closed.</p>
+</div>
 
 
 

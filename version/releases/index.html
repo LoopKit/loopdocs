@@ -3350,6 +3350,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loop-v31415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loop v3.14.15
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#loop-v31414" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4985,6 +4996,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loop-v31415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loop v3.14.15
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#loop-v31414" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5473,7 +5495,7 @@
 <p>For information about version 2 releases and compatibility between version 2 and 3, refer to <a href="../releases-version2/" target="_blank">Older Releases</a>.</p>
 <hr />
 <h2 id="current-release">Current Release<a class="headerlink" href="#current-release" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The current released version for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is v3.14.14 and is built from the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).</p>
+<p>The current released version for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is v3.14.15 and is built from the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).</p>
 <h3 id="what-version-do-i-have">What Version Do I Have?<a class="headerlink" href="#what-version-do-i-have" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Tap on the Settings icon at the toolbar of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app and look at the version information at upper left.</p>
 <p align="center"><img alt="Determine current app version on app settings screen" src="../img/app-version.png" width="400" /></p>
@@ -5485,6 +5507,64 @@
 <hr />
 <h2 id="loop-3-version-history"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr> Version History<a class="headerlink" href="#loop-3-version-history" title="Anchor link to this Header on this Page">&para;</a></h2>
 <hr />
+<h2 id="loop-v31415"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.15<a class="headerlink" href="#loop-v31415" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.15"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.15</a> was released on 05 December 2026.</p>
+<p>This release adds support for Dana pumps and includes a Dexcom G7 change. Otherwise it is identical to v3.14.14.</p>
+<h4 id="v31415-highlights">v3.14.15 Highlights<a class="headerlink" href="#v31415-highlights" title="Anchor link to this Header on this Page">&para;</a></h4>
+<p><strong>Dana Users</strong></p>
+<ul>
+<li>Added support for Dana-i, Dana-i2 and DanaRS-v3 pumps<ul>
+<li>See <a href="../../setup/add-pump/#dana-setup" target="_blank">Dana Setup</a> to add a Dana pump</li>
+</ul>
+</li>
+<li>If you were building the <code>feat/all-managers</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> for Dana, switch to <code>main</code>; your pump connection is kept</li>
+<li>Includes several Dana fixes; for details, see <a href="#v31415-prs-included">v3.14.15 PRs Included</a></li>
+</ul>
+<p><strong>Dexcom G7 Users</strong></p>
+<ul>
+<li>Fixes missed G7 readings on some phones with v3.14.14; if you use a G7, please update to v3.14.15</li>
+</ul>
+<p><strong>All Other Users</strong></p>
+<ul>
+<li>There is no functional change from v3.14.14; update when convenient</li>
+</ul>
+<h4 id="v31415-prs-included">v3.14.15 PRs Included<a class="headerlink" href="#v31415-prs-included" title="Anchor link to this Header on this Page">&para;</a></h4>
+<details class="abstract">
+<summary>PRs included in v3.14.15 (click to open)</summary>
+<p><a href="https://github.com/LoopKit/LoopWorkspace/pull/607">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 607</a> added the changes in v3.14.15 to <code>main</code>. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr></th>
+<th style="text-align: left;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Dexcom G7</td>
+<td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/148">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 148</a></td>
+<td style="text-align: left;">Rescan 2 seconds after every link ends and reconnect right away, as in v3.14.13 (replaces the 30-second start delay from <a href="https://github.com/LoopKit/G7SensorKit/pull/143">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 143</a>)<br>With v3.14.14, one iPhone 17 missed 16% of its readings, compared with less than 1% on v3.14.13<br>All the other G7 improvements from v3.14.14 are kept</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dana</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/DanaKit/pull/72">DanaKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 72</a></td>
+<td style="text-align: left;">Save the pump state when a dose has no insulin type, so the pump is not lost after a restart</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dana</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/DanaKit/pull/73">DanaKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 73</a></td>
+<td style="text-align: left;">Deliver bolus progress updates on the main thread, fixing a crash during a bolus</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dana</td>
+<td style="text-align: left;"><a href="https://github.com/bastiaanv/DanaKit/pull/74">DanaKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 74</a></td>
+<td style="text-align: left;">Send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests</td>
+</tr>
+</tbody>
+</table>
+</details>
+<hr />
 <h2 id="loop-v31414"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.14<a class="headerlink" href="#loop-v31414" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.14"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.14</a> was released on 03 December 2026.</p>
 <p>The release provides a number of fixes and improvements for some CGMs and pumps.</p>
@@ -5495,6 +5575,7 @@
 <li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> fills in readings missed during a gap</li>
 <li>More reliable reconnects to the sensor<ul>
 <li>Restores the improvement v3.14.13 reverted, without the missed readings</li>
+<li>Some phones still missed readings, so v3.14.15 changed the reconnect timing back; see <a href="#v31415-highlights">v3.14.15 Highlights</a></li>
 </ul>
 </li>
 <li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> no longer interferes when the Dexcom app pairs a new sensor</li>
@@ -5543,6 +5624,7 @@
 </li>
 <li>Updated translations for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> support screens, <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> and Medtrum</li>
 </ul>
+<h4 id="v31414-prs-included">v3.14.14 PRs Included<a class="headerlink" href="#v31414-prs-included" title="Anchor link to this Header on this Page">&para;</a></h4>
 <details class="abstract">
 <summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.14 (click to open)</summary>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/pull/600">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 600</a> added the changes in v3.14.14 to <code>main</code>. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
@@ -5568,7 +5650,7 @@
 <tr>
 <td style="text-align: left;">Dexcom G7</td>
 <td style="text-align: left;"><a href="https://github.com/LoopKit/G7SensorKit/pull/143">G7SensorKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 143</a></td>
-<td style="text-align: left;">Reconnect fixes from <code>next-dev</code>: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading</td>
+<td style="text-align: left;">Reconnect fixes from <code>next-dev</code>: connect when the Dexcom app connects; wait 30 seconds to reconnect only after a link that delivered a reading (the 30-second wait was replaced in v3.14.15)</td>
 </tr>
 <tr>
 <td style="text-align: left;">Dexcom G7</td>
@@ -5679,6 +5761,7 @@
 <li>With the Dexcom app also running, v3.14.12 missed G7 readings in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>; one user saw 6 to 8 readings an hour instead of 12</li>
 <li>G7 reconnects now behave as they did in v3.14.11</li>
 <li>Improved G7 reconnects were added back in v3.14.14; see <a href="#v31414-highlights">v3.14.14 Highlights</a></li>
+<li>The reconnect timing went back to the v3.14.13 behavior in v3.14.15; see <a href="#v31415-highlights">v3.14.15 Highlights</a></li>
 </ul>
 </li>
 <li>If you use a G7 and updated to v3.14.12, please update to v3.14.13</li>
@@ -5687,6 +5770,7 @@
 <ul>
 <li>There is no functional change from v3.14.12; update when convenient</li>
 </ul>
+<h4 id="v31413-prs-included">v3.14.13 PRs Included<a class="headerlink" href="#v31413-prs-included" title="Anchor link to this Header on this Page">&para;</a></h4>
 <details class="abstract">
 <summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.13 (click to open)</summary>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/pull/588">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 588</a> added the changes in v3.14.13 to <code>main</code>. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
@@ -5759,6 +5843,7 @@
 <li>Create Certificates now fails with a clear error when Fastlane Match cannot use the Distribution certificate in <abbr title="a private repository that is automatically created for you in your GitHub account, stores keys required to build with GitHub Build Actions.  There is no need for you to interact with this repository">Match-Secrets</abbr> and no automatic renewal will run; the error points to <a href="../../browser/bb-errors/#delete-match-secrets" target="_blank">Delete <code>Match-Secrets</code></a></li>
 <li>Fastlane update checks are skipped in all workflows to remove a confusing message from the logs</li>
 </ul>
+<h4 id="v31412-prs-included">v3.14.12 PRs Included<a class="headerlink" href="#v31412-prs-included" title="Anchor link to this Header on this Page">&para;</a></h4>
 <details class="abstract">
 <summary><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> included in v3.14.12 (click to open)</summary>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/pull/584">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 584</a> merged <code>dev</code> into <code>main</code> for v3.14.12. The table below lists the PRs it includes. Most users do not need this level of detail.</p>
