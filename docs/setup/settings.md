@@ -157,8 +157,8 @@ The information about the pump section is detailed on several different pages. F
 * [Add or Modify Pump](add-pump.md)
 * [Omnipod or Omnipod DASH](../pumps/omnipod.md) Status and Commands
 * [Medtronic](../pumps/medtronic.md) Status and Commands
-* [Medtrum Pumps](../pumps/medtrum.md) requires `dev` branch
-* [Dana Pumps](../pumps/dana.md) requires a feature branch: [Status for Dana Support](../version/development.md#status-for-dana-support){: target="_blank" }:
+* [Medtrum Pumps](../pumps/medtrum.md) (v3.14.2 or newer)
+* [Dana Pumps](../pumps/dana.md) (v3.14.15 or newer)
 
 ### [CGM Settings](add-cgm.md)
 

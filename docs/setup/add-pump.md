@@ -22,7 +22,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Minimed](#medtronic-setup)
         * Note: only some Medtronic Minimed pumps are compatible
         * Please refer to [Compatible Pump](../intro/pump.md#check-medtronic-pump-version) for additional details
-    * [Dana](#dana-setup) (**work-in-progress; new pump manager, use with care**)
+    * [Dana](#dana-setup) (available with v3.14.15 and newer)
     * Insulin Pump Simulator
 
 === "Loop 4"
@@ -67,9 +67,6 @@ Loopers can choose from multiple pumps and a simulator:
     * [Medtrum Nano Setup](#medtrum-nano-setup)
     * [Medtronic Minimed Setup](#medtronic-setup)
     * [Dana Setup](#dana-setup)
-
-    !!! note "Feature Branch Pumps"
-        Dana only appears in the list of pumps if you built a feature branch that includes that pump manager.
 
 === "Loop 4"
 
@@ -350,8 +347,10 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
 
 ## Dana Setup
 
+The Dana pumps work with the *Loop* app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.
+
 !!! note "*Loop* 4"
-    Dana is not available in the `next-dev` branch (*Loop* 4) at this time. This section applies to *Loop* 3 feature branches only.
+    Dana is not available in the `next-dev` branch (*Loop* 4) at this time. This section applies to *Loop* 3.
 
 ### Check Dana Pump Version
 
@@ -365,22 +364,20 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
     ![DanaRS-v3 version menu](img/danars-v3-version.jpeg){width="450"}
     {align="center"}
 
-### Dana is a New Pump Manager
+### Before You Add Dana
 
-**WARNING: Dana support in Loop is a work-in-progress.**
+!!! warning "If the Phone Loses Contact During a Bolus"
+    The *Loop* app stops following a Dana bolus if, while the bolus is being delivered:
 
-### Before Testing Dana
+    * the phone loses Bluetooth contact with the pump (for example, you walk away from your phone), or
+    * the *Loop* app quits for any reason: you close it, iOS closes it, the app crashes, or the phone restarts
 
-You must build a feature branch to get Dana support in Loop
+    When this happens, the bolus keeps going on the pump, but you cannot cancel it from the *Loop* app. To stop it, cancel the bolus on the pump itself. The *Loop* app counts the full bolus in your IOB. If you cancel on the pump, the *Loop* app keeps showing the full bolus amount until it reconciles with the pump, so wait for that to happen.
 
-* `feat/all-managers`.
+    Read [Dana Pump Behavior During a Bolus](../pumps/dana.md#dana-pump-behavior-during-a-bolus){: target="_blank" } before you start.
 
-* Please refer to information summarized at [Status for Dana Support](../version/development.md#status-for-dana-support){: target="_blank" }.
-
-
-### When Testing Dana
-
-* Please do not use Dana with Loop unless you are willing to test and communicate with [developers on zulipchat in this DanaKit channel](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260)
+* For questions, use the [zulipchat DanaKit topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/DanaKit.20Troubleshooting/with/547829260)
+* For troubleshooting, see [Dana Troubleshooting](../troubleshooting/dana-faq.md){: target="_blank" }
 
 ### Add Dana Pump
 
