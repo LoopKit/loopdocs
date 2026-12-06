@@ -58,7 +58,7 @@ Loopers can choose from multiple pumps and a simulator:
 
     Tap on your Pump.
 
-    ![graphic showing the pumps available with Loop 3](img/setting-add-pump.svg){width="500"}
+    ![Loop 3 Settings screen: tap Add Pump to choose Medtrum Nano, Omnipod, Dana-i/RS, Minimed or Pump Simulator](img/setting-add-pump.svg){width="500"}
     {align="center"}
 
     Then continue with the appropriate section for your pump:
