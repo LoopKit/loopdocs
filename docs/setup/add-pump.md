@@ -27,7 +27,7 @@ Loopers can choose from multiple pumps and a simulator:
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     * [Omnipod](#omnipod-setup)
         * Omnipod Classic (Eros)
@@ -38,8 +38,9 @@ Loopers can choose from multiple pumps and a simulator:
         * Note: only some Medtronic Minimed pumps are compatible
         * Please refer to [Compatible Pump](../intro/pump.md#check-medtronic-pump-version) for additional details
     * [Tandem Mobi](#tandem-mobi-setup) (**open beta; new pump manager, requires the `feat/tandem-next-dev` branch, use with care**)
+        * Coming soon to the `dev` branch
+    * [Dana](#dana-setup) (added to `dev` on 06 December 2026)
     * Insulin Pump Simulator
-    * Dana is not available for *Loop* 4 at this time
 
 !!! info "Omnipod Terms"
     The Loop app and LoopDocs use these terms. For any supported Pod Type, select `Omnipod` when choosing your pump.
@@ -70,7 +71,7 @@ Loopers can choose from multiple pumps and a simulator:
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     Tap on Add Pump in the Settings screen. A full-screen chooser opens with the pumps grouped by manufacturer. Each one shows an icon and a list of the supported models.
 
@@ -84,10 +85,13 @@ Loopers can choose from multiple pumps and a simulator:
     * [Omnipod Setup](#omnipod-setup)
     * [Medtrum Nano Setup](#medtrum-nano-setup)
     * [Medtronic Minimed Setup](#medtronic-setup)
+    * [Dana Setup](#dana-setup)
     * [Tandem Mobi Setup](#tandem-mobi-setup)
 
-    !!! note "Feature Branch Pumps"
+    !!! note "Tandem Mobi Coming Soon to `dev`"
         Tandem Mobi only appears in the list of pumps if you built the `feat/tandem-next-dev` branch.
+
+        Tandem Mobi is coming to the `dev` branch soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }).
 
 
 ## Omnipod Setup
@@ -350,7 +354,7 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
 The Dana pumps work with the *Loop* app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.
 
 !!! note "*Loop* 4"
-    Dana is not available in the `next-dev` branch (*Loop* 4) at this time. This section applies to *Loop* 3.
+    Dana was added to the `dev` branch (*Loop* 4) on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
 
 ### Check Dana Pump Version
 
@@ -501,12 +505,13 @@ You must build a feature branch to get Tandem Mobi support in Loop:
 * `feat/tandem-next-dev`
 * Please refer to [How to Build Feature Branches](../version/development.md#how-to-build-feature-branches){: target="_blank" }
 
-!!! warning "This Branch is Based on `next-dev`"
-    The `feat/tandem-next-dev` branch is built on `next-dev`, which is development code for *Loop* 4. It includes changes beyond Tandem support.
+!!! warning "This Branch is *Loop* 4 Development Code"
+    The `feat/tandem-next-dev` branch is development code for *Loop* 4. It includes changes beyond Tandem support.
 
-    * Read [Status for `next-dev` Branch](../version/development.md#status-for-next-dev-branch){: target="_blank" } before you build
-    * You can return to released code (v3.14.12 or newer) after using `next-dev` without deleting the app
+    * Read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" } before you build
+    * You can return to released code (v3.14.12 or newer) without deleting the app
     * However, TandemKit is only in the `feat/tandem-next-dev` branch: if you build any other branch, *Loop* cannot control your Mobi pump
+    * Tandem Mobi support is coming to the `dev` branch soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); keep building `feat/tandem-next-dev` until it is announced in zulipchat
 
 ### When Testing Tandem Mobi
 

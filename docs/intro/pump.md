@@ -178,7 +178,7 @@ If you are in the position of being able to choose from different pump models, t
 Dana support was added to version 3.14.15.
 
 !!! info "Supported Dana pumps"
-    The Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer of the *Loop* app. DanaRS pumps need firmware v3 or newer.
+    The Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer of the *Loop* app, and in the `dev` branch (*Loop* 4). DanaRS pumps need firmware v3 or newer.
 
     Read these pages in LoopDocs:
 
@@ -224,7 +224,8 @@ DanaRS pumps with firmware version v1 are not supported. Only firmware version v
     Read these pages in LoopDocs:
 
     * [Add a Tandem Mobi Pump](../setup/add-pump.md#tandem-mobi-setup){: target="_blank" }
-    * [Status for `next-dev` Branch](../version/development.md#status-for-next-dev-branch){: target="_blank" }: the `feat/tandem-next-dev` branch is *Loop* 4 development code
+    * [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }: the `feat/tandem-next-dev` branch is *Loop* 4 development code
+    * Tandem Mobi support is coming to the `dev` branch soon
 
 !!! warning "Reminder and Disclaimer"
     The use of the Tandem Mobi with the *Loop* app is not supported by Tandem Diabetes Care. Do not call Tandem asking for help with your *Loop* app build, setup, or operation. The Tandem Mobi pump manager, TandemKit, is open-source code that is not affiliated with Tandem.

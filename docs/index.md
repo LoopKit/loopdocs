@@ -58,7 +58,7 @@ Read this site before you start, and come back to it often. Expect to test and a
 Once you use the app, follow at least one support group for important updates.
 
 !!! info "Coming Next: *Loop* 4"
-    The next major version of the *Loop* app is being tested in the `next-dev` branch. Where the steps differ, some pages show *Loop* 3 and *Loop* 4 tabs. See [Status for `next-dev` Branch](version/development.md#status-for-next-dev-branch).
+    The next major version of the *Loop* app is being tested in the `dev` branch. Where the steps differ, some pages show *Loop* 3 and *Loop* 4 tabs. See [Status for `dev` Branch](version/development.md#status-for-dev-branch).
 
 ## Important Disclaimer
 

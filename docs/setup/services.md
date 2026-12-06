@@ -100,7 +100,7 @@ When you add the *Tidepool* Service, the *Loop* app uploads everything still sto
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     The *Loop* app stores 90 days of data, so your first upload covers up to 90 days.
 

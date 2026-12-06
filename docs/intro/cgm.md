@@ -13,9 +13,9 @@
         * The *Anubis* Transmitters for the *Dexcom* G6 family are supported
     - *Dexcom* G7 or ONE+ CGM systems
         * *Dexcom* ONE+ (based off G7 sensor) is available in some countries
-        * The *Stelo* variant is supported with `next-dev` branch
+        * The *Stelo* variant is supported with the `dev` branch (*Loop* 4)
     - Some *Libre* sensors
-        * The *Libre 3 / 3 Plus* are supported with `next-dev` branch
+        * The *Libre 3 / 3 Plus* are supported with the `dev` branch (*Loop* 4)
     - Eversense E3 and 365 sensors
 
 !!! question "FAQs"
@@ -64,7 +64,7 @@ With Loop 3.4 and newer versions, some *Libre* CGM are supported.
 * *Libre* 1 are supported but must use a third-party transmitters (miaomiao and bubble transmitters are supported)
 * European *Libre* 2 and 2 Plus can be used directly or with optional transmitter
 * American (Canada, US, South American) *Libre* 2 is not supported within the *Loop* app
-* *Libre* 3/3 Plus is not supported by the released *Loop* app; support is available in [next-dev branch](../version/development.md#status-for-next-dev-branch){: target="_blank"} for experienced users
+* *Libre* 3/3 Plus is not supported by the released *Loop* app; support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
 * See also [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }
 
 ## *Eversense* E3 and 365 CGM

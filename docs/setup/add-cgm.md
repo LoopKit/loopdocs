@@ -17,7 +17,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G7 or ONE+](#dexcom-g7-or-one)
         * [Libre](#libre) **(v3.4 or newer)**
             * Only some Libre sensors are supported; some have encryption that blocks use with open-source apps
-            * Coming soon *Libre* 3/3 Plus support is available in [next-dev branch](../version/development.md#status-for-next-dev-branch){: target="_blank"} for experienced users
+            * Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
         * [Eversense E3/365](#eversense-e3365) **v3.14.2 or newer**
     * CGMs that require active internet (WiFi or Cell)
         * [*Dexcom Share*](#dexcom-share-as-a-cgm)
@@ -26,7 +26,7 @@ Loop can be connected to the following CGMs:
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     * CGMs that reside on the same phone (internet not required)
         * [Dexcom G5](#dexcom-g5-g6-one)
@@ -52,7 +52,7 @@ Loop can be connected to the following CGMs:
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     To add a CGM, go to the Settings screen ⚙️ and tap on `Add CGM`. A full-screen chooser opens with the CGMs grouped by manufacturer. Each one shows an icon and a list of the supported models. Tap on your CGM.
 
@@ -163,7 +163,7 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 
 === "Loop 4"
 
-    --8<-- "includes/next-dev-note.md"
+    --8<-- "includes/loop4-dev-note.md"
 
     *Loop* 4 supports the *Dexcom* G7, ONE+ and *Stelo* sensors. You can use them in either of two ways:
 
@@ -186,9 +186,9 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 * Libre 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
 * European Libre 2/2+ can be used directly or via transmitter
 * American Libre 2 is not supported
-* Libre 3/3 Plus is not supported by the released version of *Loop*, but is being tested in a special branch (next-dev)
+* Libre 3/3 Plus is not supported by the released version of *Loop*, but is being tested in the `dev` branch (*Loop* 4)
 
-> Coming soon *Libre* 3/3 Plus support is available in [next-dev branch](../version/development.md#status-for-next-dev-branch){: target="_blank"} for experienced users
+> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
 
 !!! tip "Connecting to Libre"
     The first reading for a new sensor will often take 2-4 minutes. This is due to some technicalities on how the Libre sensor announces its presence via Bluetooth.
