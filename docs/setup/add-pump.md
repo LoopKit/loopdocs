@@ -88,7 +88,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Tandem Mobi Setup](#tandem-mobi-setup)
 
     !!! note "Tandem Mobi Open Beta"
-        Tandem Mobi support in the `dev` branch is an open beta ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }). Read [Tandem Mobi Setup](#tandem-mobi-setup) before you add it.
+        Tandem Mobi support in the `dev` branch is an open beta. Read [Tandem Mobi Setup](#tandem-mobi-setup) before you add it.
 
 
 ## Omnipod Setup
@@ -351,7 +351,7 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
 The Dana pumps work with the *Loop* app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.
 
 !!! note "*Loop* 4"
-    Dana is supported in the `dev` branch ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
+    Dana is supported in the `dev` branch. The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
 
 ### Check Dana Pump Version
 

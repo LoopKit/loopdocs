@@ -85,7 +85,7 @@ The table below lists active branches.
 
 #### Tandem Mobi Open Beta
 
-Tandem Mobi support is in open beta in the `dev` branch. It was added on 06 December 2026 with [LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }.
+Tandem Mobi support is in open beta in the `dev` branch.
 
 * Build the `dev` branch; see [Build with Browser: `dev`](../browser/build-dev-browser.md){: target="_blank" } or [Build with Mac: `dev`](../build/build-dev-mac.md){: target="_blank" }
 * Read [Status for `dev` Branch](#status-for-dev-branch) before you build: `dev` is *Loop* 4 development code with changes beyond Tandem support
@@ -122,7 +122,7 @@ For Mac Xcode build, you can use the [regular build script](../build/build-app.m
 Please see [`Loop` Version Numbering](releases.md#loop-version-numbering) for the current method for version numbering for the `main` and `dev` branches.
 
 * *Loop* 3 releases in `main` continue with 3.14.x
-* The `dev` branch for *Loop* 4 starts at v3.17.0 ([LoopWorkspace PR 613](https://github.com/LoopKit/LoopWorkspace/pull/613){: target="_blank" })
+* The `dev` branch for *Loop* 4 starts at v3.17.0
     * This keeps the convention: release versions are even and development versions are odd
     * Versions 3.15.x were used by `next-dev` and *SportMode* test builds; skipping them makes issue reports from `dev` easy to tell apart
 * The build number is 59
@@ -135,14 +135,14 @@ Please see [`Loop` Version Numbering](releases.md#loop-version-numbering) for th
 
 <a id="status-for-next-dev-branch"></a>
 
-The `dev` branch is development code for *Loop* 4. Until 06 December 2026, it was called `next-dev`. Then it was renamed to `dev` ([LoopWorkspace PR 612](https://github.com/LoopKit/LoopWorkspace/pull/612){: target="_blank" }) and the version was bumped to 3.17.0 (59) ([LoopWorkspace PR 613](https://github.com/LoopKit/LoopWorkspace/pull/613){: target="_blank" }). The old `dev` branch is archived as `dev-3.14`.
+The `dev` branch is development code for *Loop* 4. Until 06 December 2026, it was called `next-dev`. Then it was renamed to `dev` and the version was bumped to 3.17.0 (59). The old `dev` branch is archived as `dev-3.14`.
 
 !!! warning "`dev` is Now Quite Different from `main`"
     If you built `dev` to test *Loop* 3 updates, the next time you build `dev` you get *Loop* 4 development code.
 
     * If you don't want to test *Loop* 4 yet, switch to the `main` branch
-    * Dana is in `dev`, added on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" })
-    * Tandem Mobi (open beta) is in `dev`, added on 06 December 2026 ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); testers building `feat/tandem-next-dev` should switch to `dev`
+    * Dana is in `dev`
+    * Tandem Mobi (open beta) is in `dev`; testers building `feat/tandem-next-dev` should switch to `dev`
     * The Medtrum fixes from the v3.14.13 and v3.14.14 releases are not in `dev` yet: connect rework, patch change handling, dose floor and QR scan of the base serial number
     * The build number is now 59, so the watch app updates for testers coming from builds that showed build 58
 
@@ -160,7 +160,6 @@ The document linked above does not include more recent updates which you find di
     * Your glucose, carbs, insulin and dosing history are kept
         * Only details added by *Loop* 4, such as when each reading was received, are dropped
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
-    * For details, see [LoopWorkspace PR 565](https://github.com/LoopKit/LoopWorkspace/pull/565)
 
 Please follow along in [zulipchat: Loop next-dev Status](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20next-dev.20Status/with/600761707) 
 
@@ -223,7 +222,7 @@ Eversense support was added to the released code, `main`, v3.14.2 or later.
 
 Dana support was added to the released code, `main`, v3.14.15 or later.
 
-* Dana is also in the `dev` branch, added on 06 December 2026 with [LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }
+* Dana is also in the `dev` branch
 
 * If you were building the `feat/all-managers` branch for Dana, switch to `main`; your pump connection is kept
 * For how the pump behaves during a bolus, see [Dana Pump Behavior During a Bolus](../pumps/dana.md#dana-pump-behavior-during-a-bolus){: target="_blank" }
@@ -232,11 +231,11 @@ Dana support was added to the released code, `main`, v3.14.15 or later.
 
 These fixes were added to Dana in the `feat/all-managers` branch and are included in the v3.14.15 release.
 
-* **Pump status no longer stale**: the *Loop* app sometimes could not save the Dana pump's state, so after a restart it could show old pump status, such as a suspended pump as not suspended ([DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72){: target="_blank" }, fixes [Issue 70](https://github.com/bastiaanv/DanaKit/issues/70){: target="_blank" })
-* **No crash during bolus progress**: the *Loop* app could crash shortly after a bolus started while the bolus progress display was on screen ([DanaKit PR 73](https://github.com/bastiaanv/DanaKit/pull/73){: target="_blank" })
-* **Bolus and basal amounts sent exactly**: some amounts were sent to the pump 0.01 U low, for example a 1.15 U bolus was delivered as 1.14 U ([DanaKit PR 74](https://github.com/bastiaanv/DanaKit/pull/74){: target="_blank" })
-* **Disconnect alert**: the "Pump is disconnected" alert is now cleared correctly when the pump reconnects (PR 74)
-* **Overlapping Bluetooth requests**: a second request while one is in progress no longer overwrites the first one's response (PR 74)
+* **Pump status no longer stale**: the *Loop* app sometimes could not save the Dana pump's state, so after a restart it could show old pump status, such as a suspended pump as not suspended
+* **No crash during bolus progress**: the *Loop* app could crash shortly after a bolus started while the bolus progress display was on screen
+* **Bolus and basal amounts sent exactly**: some amounts were sent to the pump 0.01 U low, for example a 1.15 U bolus was delivered as 1.14 U
+* **Disconnect alert**: the "Pump is disconnected" alert is now cleared correctly when the pump reconnects
+* **Overlapping Bluetooth requests**: a second request while one is in progress no longer overwrites the first one's response
 
 - - -
 
