@@ -5459,11 +5459,8 @@
 <li>Please refer to <a href="../../intro/pump/#check-medtronic-pump-version">Compatible Pump</a> for additional details</li>
 </ul>
 </li>
-<li><a href="#tandem-mobi-setup">Tandem Mobi</a> (<strong>open beta; new pump manager, requires the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, use with care</strong>)<ul>
-<li>Coming soon to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
-</ul>
-</li>
-<li><a href="#dana-setup">Dana</a> (added to <code>dev</code> on 06 December 2026)</li>
+<li><a href="#dana-setup">Dana</a></li>
+<li><a href="#tandem-mobi-setup">Tandem Mobi</a> (open beta)</li>
 <li>Insulin Pump Simulator</li>
 </ul>
 </div>
@@ -5511,9 +5508,8 @@
 <li><a href="#tandem-mobi-setup">Tandem Mobi Setup</a></li>
 </ul>
 <div class="admonition note">
-<p class="admonition-title">Tandem Mobi Coming Soon to <code>dev</code></p>
-<p>Tandem Mobi only appears in the list of pumps if you built the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
-<p>Tandem Mobi is coming to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> soon (<a href="https://github.com/LoopKit/LoopWorkspace/pull/615" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 615</a>).</p>
+<p class="admonition-title">Tandem Mobi Open Beta</p>
+<p>Tandem Mobi support in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is an open beta. Read <a href="#tandem-mobi-setup">Tandem Mobi Setup</a> before you add it.</p>
 </div>
 </div>
 </div>
@@ -5734,7 +5730,7 @@
 <p>The Dana pumps work with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.</p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>Dana was added to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> on 06 December 2026 (<a href="https://github.com/LoopKit/LoopWorkspace/pull/614" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 614</a>). The setup steps in this section apply to both <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 and <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. In <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4, Dana is listed under SOOIL in the pump chooser.</p>
+<p>Dana is supported in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. The setup steps in this section apply to both <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 and <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. In <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4, Dana is listed under SOOIL in the pump chooser.</p>
 </div>
 <h3 id="check-dana-pump-version">Check Dana Pump Version<a class="headerlink" href="#check-dana-pump-version" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition info">
@@ -5843,19 +5839,17 @@ Without a heartbeat, the <em><abbr title="With a capital L, Loop is one of sever
 <p><strong>WARNING: Tandem Mobi support in <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> is in open beta and is a work-in-progress.</strong></p>
 <p>The Tandem Mobi pump manager is called TandemKit. It is not affiliated with or supported by Tandem Diabetes Care.</p>
 <h3 id="before-testing-tandem-mobi">Before Testing Tandem Mobi<a class="headerlink" href="#before-testing-tandem-mobi" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>You must build a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> to get Tandem Mobi support in <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>:</p>
-<ul>
-<li><code>feat/tandem-next-dev</code></li>
-<li>Please refer to <a href="../../version/development/#how-to-build-feature-branches" target="_blank">How to Build Feature Branches</a></li>
-</ul>
+<p>You must build the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> to get Tandem Mobi support in <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>. See <a href="../../browser/build-dev-browser/" target="_blank">Build with Browser: <code>dev</code></a> or <a href="../../build/build-dev-mac/" target="_blank">Build with Mac: <code>dev</code></a>.</p>
 <div class="admonition warning">
-<p class="admonition-title">This Branch is <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 Development Code</p>
-<p>The <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is development code for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. It includes changes beyond Tandem support.</p>
+<p class="admonition-title">The <code>dev</code> Branch is <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 Development Code</p>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is development code for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. It includes changes beyond Tandem support.</p>
 <ul>
 <li>Read <a href="../../version/development/#status-for-dev-branch" target="_blank">Status for <code>dev</code> Branch</a> before you build</li>
-<li>You can return to released code (v3.14.12 or newer) without deleting the app</li>
-<li>However, TandemKit is only in the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>: if you build any other <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> cannot control your Mobi pump</li>
-<li>Tandem Mobi support is coming to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> soon (<a href="https://github.com/LoopKit/LoopWorkspace/pull/615" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 615</a>); keep building <code>feat/tandem-next-dev</code> until it is announced in zulipchat</li>
+<li>TandemKit is only in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>: if you build <code>main</code>, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> cannot control your Mobi pump</li>
+<li>If you were building <code>feat/tandem-next-dev</code>, switch to <code>dev</code>: the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is no longer updated<ul>
+<li>Build <code>dev</code> over your existing app; your Tandem Mobi connection and configuration are kept</li>
+</ul>
+</li>
 </ul>
 </div>
 <h3 id="when-testing-tandem-mobi">When Testing Tandem Mobi<a class="headerlink" href="#when-testing-tandem-mobi" title="Anchor link to this Header on this Page">&para;</a></h3>
