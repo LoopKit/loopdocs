@@ -46,7 +46,11 @@ Your `LoopWorkspace fork` is at `https://github.com/username/LoopWorkspace` wher
 
 If you're building `dev`, you can skip ahead to [Add `Branch`](#add-branch).  If you're building a feature branch, copy the branch name into your paste buffer to minimize typographical errors.
 
-Tandem Mobi support (open beta) is in the `dev` branch, so no feature branch is needed for it.
+The box below shows a placeholder name. Use the feature branch name announced in zulipchat or listed in the [Table of Active Branches](../version/development.md#table-of-active-branches){: target="_blank" }.
+
+``` { .bash .copy title="Example Feature Branch Name" }
+feat/example-branch
+```
 
 ### Add `Branch`
 
