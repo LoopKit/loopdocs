@@ -80,7 +80,7 @@ The table below lists active branches.
 |:--|:--|:--|:--|
 | `main` | 3.14.15 | 05 Dec 2026 | [released code](releases.md#v31415-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
 | `dev` | 3.17.0 | 06 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Includes Tandem Mobi support (open beta)<br>[Status for `dev` Branch](#status-for-dev-branch) |
-| ~~`feat/all-managers`~~ | - | no longer maintained | **Use `main` instead**<br>Dana, Medtrum and Eversense are in the released code, see [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
+| ~~`feat/all-managers`~~ | - | no longer maintained | **Use `main` instead**<br>Dana, Medtrum and Eversense are in the released code<br>Build `main` over your existing app; your pump and CGM connections are kept |
 | ~~`feat/tandem-next-dev`~~ | - | no longer maintained | **Use `dev` instead**<br>Tandem Mobi (open beta) is in `dev`, see [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
 
 #### Tandem Mobi Open Beta
@@ -236,14 +236,6 @@ These fixes were added to Dana in the `feat/all-managers` branch and are include
 * **Bolus and basal amounts sent exactly**: some amounts were sent to the pump 0.01 U low, for example a 1.15 U bolus was delivered as 1.14 U
 * **Disconnect alert**: the "Pump is disconnected" alert is now cleared correctly when the pump reconnects
 * **Overlapping Bluetooth requests**: a second request while one is in progress no longer overwrites the first one's response
-
-- - -
-
-### Feature Branch: feat/all-managers
-
-The `feat/all-managers` branch was used to test new pump and CGM managers before they were released. Medtrum and Eversense were released in v3.14.2, and Dana in v3.14.15.
-
-If you build `feat/all-managers`, switch to the `main` branch. You can build `main` over your existing app; your pump and CGM connections are kept.
 
 ## OmnipodKit Information
 
