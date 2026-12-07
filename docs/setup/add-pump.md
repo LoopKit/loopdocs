@@ -37,8 +37,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Minimed](#medtronic-setup)
         * Note: only some Medtronic Minimed pumps are compatible
         * Please refer to [Compatible Pump](../intro/pump.md#check-medtronic-pump-version) for additional details
-    * [Tandem Mobi](#tandem-mobi-setup) (**open beta; new pump manager, requires the `feat/tandem-next-dev` branch, use with care**)
-        * Coming soon to the `dev` branch
+    * [Tandem Mobi](#tandem-mobi-setup) (**open beta; new pump manager, use with care**)
     * [Dana](#dana-setup) (added to `dev` on 06 December 2026)
     * Insulin Pump Simulator
 
@@ -88,10 +87,8 @@ Loopers can choose from multiple pumps and a simulator:
     * [Dana Setup](#dana-setup)
     * [Tandem Mobi Setup](#tandem-mobi-setup)
 
-    !!! note "Tandem Mobi Coming Soon to `dev`"
-        Tandem Mobi only appears in the list of pumps if you built the `feat/tandem-next-dev` branch.
-
-        Tandem Mobi is coming to the `dev` branch soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }).
+    !!! note "Tandem Mobi Open Beta"
+        Tandem Mobi was added to the `dev` branch on 06 December 2026 ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }). Read [Tandem Mobi Setup](#tandem-mobi-setup) before you add it.
 
 
 ## Omnipod Setup
@@ -500,18 +497,19 @@ The Tandem Mobi pump manager is called TandemKit. It is not affiliated with or s
 
 ### Before Testing Tandem Mobi
 
-You must build a feature branch to get Tandem Mobi support in Loop:
+You must build the `dev` branch to get Tandem Mobi support in Loop:
 
-* `feat/tandem-next-dev`
+* `dev`
 * Please refer to [How to Build Feature Branches](../version/development.md#how-to-build-feature-branches){: target="_blank" }
 
-!!! warning "This Branch is *Loop* 4 Development Code"
-    The `feat/tandem-next-dev` branch is development code for *Loop* 4. It includes changes beyond Tandem support.
+!!! warning "The `dev` Branch is *Loop* 4 Development Code"
+    The `dev` branch is development code for *Loop* 4. It includes changes beyond Tandem support.
 
     * Read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" } before you build
     * You can return to released code (v3.14.12 or newer) without deleting the app
-    * However, TandemKit is only in the `feat/tandem-next-dev` branch: if you build any other branch, *Loop* cannot control your Mobi pump
-    * Tandem Mobi support is coming to the `dev` branch soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); keep building `feat/tandem-next-dev` until it is announced in zulipchat
+    * However, TandemKit is only in the `dev` branch: if you build `main`, *Loop* cannot control your Mobi pump
+    * If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
+        * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
 
 ### When Testing Tandem Mobi
 

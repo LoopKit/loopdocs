@@ -79,30 +79,20 @@ The table below lists active branches.
 | <div style="width:140px"> branch | version # | <div style="width:140px">last updated | comments |
 |:--|:--|:--|:--|
 | `main` | 3.14.15 | 05 Dec 2026 | [released code](releases.md#v31415-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
-| `dev` | 3.17.0 | 06 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Tandem Mobi is coming to `dev` soon<br>[Status for `dev` Branch](#status-for-dev-branch) |
+| `dev` | 3.17.0 | 06 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Includes Tandem Mobi support (open beta)<br>[Status for `dev` Branch](#status-for-dev-branch) |
 | `feat/all-managers` | 3.14.15 | 05 Dec 2026| Same as the v3.14.15 release, which now includes Dana support<br>Dana users can switch to `main`, see [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
-| `feat/tandem-next-dev` | 3.15.2 | subject to rapid change | Tandem Mobi open beta<br>Must have a Tandem Mobi<br>Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737)<br>**Please read** [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
+| `feat/tandem-next-dev` | 3.15.2 | 21 Nov 2026 | No longer updated: Tandem Mobi is now in `dev`<br>Switch to `dev`, see [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
 
 #### Tandem Mobi Open Beta
 
-Tandem Mobi support is in open beta in the `feat/tandem-next-dev` branch.
+Tandem Mobi support is in open beta in the `dev` branch. It was added on 06 December 2026 with [LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }.
 
-* Add the `feat/tandem-next-dev` branch to your fork and build it; see [How to Build Feature Branches](#how-to-build-feature-branches)
-* Read [Status for `dev` Branch](#status-for-dev-branch) before you build: this branch is *Loop* 4 development code with changes beyond Tandem support
-* Tandem Mobi support is coming to the `dev` branch soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); until then, keep using `feat/tandem-next-dev`
+* Build the `dev` branch; see [How to Build Feature Branches](#how-to-build-feature-branches)
+* Read [Status for `dev` Branch](#status-for-dev-branch) before you build: `dev` is *Loop* 4 development code with changes beyond Tandem support
+* If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
+    * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
 * Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737) on zulipchat for updates
 * To add the pump, see [Tandem Mobi Setup](../setup/add-pump.md#tandem-mobi-setup)
-
-#### Tandem Closed Beta Moved to Open Beta
-
-!!! warning "Tandem Closed Beta Testers: Switch Branches"
-    The Tandem Mobi closed beta is now an open beta in the `feat/tandem-next-dev` branch of *Loop*.
-
-    What to do:
-
-    * Add the `feat/tandem-next-dev` branch to your fork and build it; see [How to Build Feature Branches](#how-to-build-feature-branches)
-    * Read [Tandem Mobi Open Beta](#tandem-mobi-open-beta) for details
-    * Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737) on zulipchat for updates
 
 ??? question "What is SHA? (Click to Open/Close)"
     SHA-1 means Secure Hash Algorithm 1. This is used to generate an alphanumeric code to identify which version of a repository is used. 
@@ -152,7 +142,7 @@ The `dev` branch is development code for *Loop* 4. Until 06 December 2026, it wa
 
     * If you don't want to test *Loop* 4 yet, switch to the `main` branch
     * Dana is in `dev`, added on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" })
-    * Tandem Mobi is not in `dev` yet; it is coming soon ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); Tandem Mobi testers should keep building `feat/tandem-next-dev`
+    * Tandem Mobi (open beta) is in `dev`, added on 06 December 2026 ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }); testers building `feat/tandem-next-dev` should switch to `dev`
     * The Medtrum fixes from the v3.14.13 and v3.14.14 releases are not in `dev` yet: connect rework, patch change handling, dose floor and QR scan of the base serial number
     * The build number is now 59, so the watch app updates for testers coming from builds that showed build 58
 
@@ -166,7 +156,7 @@ The document linked above does not include more recent updates which you find di
     You can go back from `dev` to `main` by building over your existing app. You do not need to delete the app.
 
     * Your pump connection is kept, including your current Omnipod Pod or Medtrum Patch
-        * Exception: Tandem Mobi is only supported in the `feat/tandem-next-dev` branch; if you build any other branch, *Loop* cannot control your Mobi pump
+        * Exception: Tandem Mobi is only supported in the `dev` branch; if you build `main`, *Loop* cannot control your Mobi pump
     * Your glucose, carbs, insulin and dosing history are kept
         * Only details added by *Loop* 4, such as when each reading was received, are dropped
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
@@ -305,6 +295,7 @@ On 06 December 2026, the `next-dev` branch was renamed to `dev` and the old `dev
     | 06 Dec 2026 | [612](https://github.com/LoopKit/LoopWorkspace/pull/612) | Point branch references at `dev` after the rename |
     | 06 Dec 2026 | [613](https://github.com/LoopKit/LoopWorkspace/pull/613) | Bump version to 3.17.0 (59)<br>Update LoopKit: swipe to dismiss settings cards, picker values fit their width ([LoopKit PR 712](https://github.com/LoopKit/LoopKit/pull/712), [PR 713](https://github.com/LoopKit/LoopKit/pull/713))<br>Update GlookoService: sign in to accounts with two-step verification |
     | 06 Dec 2026 | [614](https://github.com/LoopKit/LoopWorkspace/pull/614) | Bring `dev` up to date with the v3.14.15 release and add Dana support<br>Add the DanaKit submodule on its `loop-dev` branch, which builds with *Loop* 4 and includes the fix for overlapping Bluetooth requests ([DanaKit PR 63](https://github.com/bastiaanv/DanaKit/pull/63))<br>Add DanaKit tests and translation scripts |
+    | 06 Dec 2026 | [615](https://github.com/LoopKit/LoopWorkspace/pull/615) | Add the TandemKit submodule for Tandem Mobi support (open beta), on its `loop-dev` branch, which builds with *Loop* 4<br>Add TandemKit tests and translation scripts |
 
 ### Detailed updates from v3.14.14 to v3.14.15
 
