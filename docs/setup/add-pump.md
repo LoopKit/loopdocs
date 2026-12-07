@@ -14,7 +14,7 @@ Loopers can choose from multiple pumps and a simulator:
 
 === "Loop 3"
 
-    * [Omnipod](#omnipod-setup) (v3.14.11 or newer, v3.14.2 through .7 displayed "All Omnipod Types")
+    * [Omnipod](#omnipod-setup)
         * Omnipod Classic (Eros)
         * Omnipod DASH
         * Omnipod 5 (v3.14.7 or newer)

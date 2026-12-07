@@ -1086,7 +1086,10 @@ We are bringing in input from Tidepool that brings a whole new set of enhancemen
 
 The existing version of Loop will continue to be updated, but it will all be in the 3.14.n series.
 
-We started out with main and dev at the same number, e.g., 3.14.0. When changes are incorporated into dev via a formal pull request, dev will be bumped up in the last position, e.g., to 3.14.1, then 3.14.2, etc to indicate updates brought into dev. When a given version of dev needs to be released, the main branch will be updated to the same code and version number as the dev branch.
+* *Loop* 3 updates are made to `main` as releases, and each release bumps the last number, e.g., 3.14.14, then 3.14.15
+* *Loop* 4 development is in the `dev` branch
+* Release versions are even and development versions are odd
+* See [Version Number Plan](development.md#version-number-plan) for the reasons behind these numbers
 
 ### Older Version Numbering
 

@@ -62,10 +62,6 @@ The `dev` branch is subject to frequent updates. Follow along in zulipchat for i
 
 In addition to the main and dev branches, which are tightly controlled and only updated through a formal pull request and approval process, there are also some feature branches. These branches are subject to more frequent updates, so users testing these branches should follow along in zulipchat for information.
 
-* Starting with `dev` branch at v3.14.10, we stopped using the `update_dev_to_M.m.#` interim branches
-    * Users have been forced to acknowledge they are on a `dev` branch for a while now
-    * Updates will be merged directly into `dev` and the version will be bumped one more time before releasing `dev` to `main`
-* The branches starting with `feat/` have one or more special features, like support for new pumps or CGM; they are kept up to date with changes in the `dev` branch
 * The `dev` branch is development code for *Loop* 4; *Loop* 3 updates are made to `main` as releases
 
 The graphic below shows the `main` and `dev` branches along with some feature branches. This is a snapshot in time. Always check [Table of Active Branches](#table-of-active-branches).
@@ -136,9 +132,12 @@ For Mac Xcode build, you can use the [regular build script](../build/build-app.m
 Please see [`Loop` Version Numbering](releases.md#loop-version-numbering) for the current method for version numbering for the `main` and `dev` branches.
 
 * *Loop* 3 releases in `main` continue with 3.14.x
-* The `dev` branch for *Loop* 4 starts at v3.17.0: release versions are even and development versions are odd
-    * Versions 3.15.x were used by `next-dev` test builds
-    * Version 3.16 is kept free in case a release is needed before *Loop* 4.0
+* The `dev` branch for *Loop* 4 starts at v3.17.0 ([LoopWorkspace PR 613](https://github.com/LoopKit/LoopWorkspace/pull/613){: target="_blank" })
+    * This keeps the convention: release versions are even and development versions are odd
+    * Versions 3.15.x were used by `next-dev` and *SportMode* test builds; skipping them makes issue reports from `dev` easy to tell apart
+* The build number is 59
+    * Every branch reported build 58 from September 2026 until this change
+    * watchOS does not replace a watch app that has the same build number, so testers coming from those builds kept their old watch app
 
 - - -
 
