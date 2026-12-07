@@ -497,10 +497,7 @@ The Tandem Mobi pump manager is called TandemKit. It is not affiliated with or s
 
 ### Before Testing Tandem Mobi
 
-You must build the `dev` branch to get Tandem Mobi support in Loop:
-
-* `dev`
-* Please refer to [How to Build Feature Branches](../version/development.md#how-to-build-feature-branches){: target="_blank" }
+You must build the `dev` branch to get Tandem Mobi support in Loop. See [Build with Browser: `dev`](../browser/build-dev-browser.md){: target="_blank" } or [Build with Mac: `dev`](../build/build-dev-mac.md){: target="_blank" }.
 
 !!! warning "The `dev` Branch is *Loop* 4 Development Code"
     The `dev` branch is development code for *Loop* 4. It includes changes beyond Tandem support.
