@@ -5,14 +5,14 @@
     - Medtrum Nano users: both 200 U and 300 U patches are supported
     - Medtronic users: 10 minutes to put a battery in and look at model and firmware
     - Dana users: the Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer
-    - Tandem Mobi users: you must be willing to build a feature branch based on *Loop* 4 development code and follow the open beta on zulipchat
+    - Tandem Mobi users: you must be willing to build the `dev` branch (*Loop* 4 development code) and follow the open beta on zulipchat
 
 !!! abstract "Summary"
     - If you use [Omnipod](#omnipod-pumps) - your pump is supported
     - If you use [Medtrum Nano](#medtrum-nano) - your pump is supported
     - If you use [Dana](#sooil-dana-pumps) - check which kind
     - If you have a Medtronic pump, check the [Medtronic Pump Version](#check-medtronic-pump-version) list to ensure compatible model/firmware
-    - For expert testers only, must build a special branch:
+    - For expert testers only, must build the `dev` branch:
         - [Tandem Mobi](#tandem-mobi) - in open beta
 
 !!! question "FAQs"
@@ -37,7 +37,7 @@ These types of pumps are compatible with the *Loop* app.
 * [Dana-i / Dana-i2 / DanaRS-v3](#sooil-dana-pumps) (v3.14.15 or newer)
 * [Older Medtronic pumps](pump.md#check-medtronic-pump-version)
 
-Some pumps need a special branch. Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
+Some pumps need the `dev` branch (*Loop* 4 development code). Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
 
 * [Tandem Mobi](#tandem-mobi) (in open beta, work in progress)
 
@@ -216,16 +216,15 @@ DanaRS pumps with firmware version v1 are not supported. Only firmware version v
 ## Tandem Mobi
 
 
-!!! warning "You must build a feature branch to use Tandem Mobi"
-    Tandem Mobi is in open beta. Use the [`feat/tandem-next-dev` feature branch](../version/development.md#tandem-mobi-open-beta){: target="_blank" }.
+!!! warning "You must build the `dev` branch to use Tandem Mobi"
+    Tandem Mobi is in open beta. Use the [`dev` branch](../version/development.md#status-for-tandem-mobi-support){: target="_blank" }.
     
     * You must follow [zulipchat Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737)
 
     Read these pages in LoopDocs:
 
     * [Add a Tandem Mobi Pump](../setup/add-pump.md#tandem-mobi-setup){: target="_blank" }
-    * [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }: the `feat/tandem-next-dev` branch is *Loop* 4 development code
-    * Tandem Mobi support is coming to the `dev` branch soon
+    * [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }: the `dev` branch is *Loop* 4 development code
 
 !!! warning "Reminder and Disclaimer"
     The use of the Tandem Mobi with the *Loop* app is not supported by Tandem Diabetes Care. Do not call Tandem asking for help with your *Loop* app build, setup, or operation. The Tandem Mobi pump manager, TandemKit, is open-source code that is not affiliated with Tandem.
