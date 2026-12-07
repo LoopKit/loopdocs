@@ -5421,11 +5421,11 @@
 <p>To change the pump connected to <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> go to <a href="#change-pump-type">Change Pump Type</a>.</p>
 </div>
 <p>Loopers can choose from multiple pumps and a simulator:</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_1_2"><abbr title="the next major version of the Loop app, being tested in the next-dev branch">Loop 4</abbr></label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_1_2"><abbr title="the next major version of the Loop app, being tested in the dev branch">Loop 4</abbr></label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <ul>
-<li><a href="#omnipod-setup"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></a> (v3.14.11 or newer, v3.14.2 through .7 displayed "All <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Types")<ul>
+<li><a href="#omnipod-setup"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></a><ul>
 <li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Classic (Eros)</li>
 <li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> DASH</li>
 <li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5 (v3.14.7 or newer)</li>
@@ -5443,8 +5443,8 @@
 </div>
 <div class="tabbed-block">
 <div class="admonition warning">
-<p class="admonition-title">In the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></p>
-<p>The <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> will become <a href="../../version/development/#status-for-next-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>. Details of this development <abbr title="version of code within a single repository or workspace repository">branch</abbr> may change before release.</p>
+<p class="admonition-title">In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></p>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> will become <a href="../../version/development/#status-for-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>. Details of this development <abbr title="version of code within a single repository or workspace repository">branch</abbr> may change before release.</p>
 </div>
 <ul>
 <li><a href="#omnipod-setup"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr></a><ul>
@@ -5459,9 +5459,12 @@
 <li>Please refer to <a href="../../intro/pump/#check-medtronic-pump-version">Compatible Pump</a> for additional details</li>
 </ul>
 </li>
-<li><a href="#tandem-mobi-setup">Tandem Mobi</a> (<strong>open beta; new pump manager, requires the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, use with care</strong>)</li>
+<li><a href="#tandem-mobi-setup">Tandem Mobi</a> (<strong>open beta; new pump manager, requires the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, use with care</strong>)<ul>
+<li>Coming soon to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
+</ul>
+</li>
+<li><a href="#dana-setup">Dana</a> (added to <code>dev</code> on 06 December 2026)</li>
 <li>Insulin Pump Simulator</li>
-<li>Dana is not available for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 at this time</li>
 </ul>
 </div>
 </div>
@@ -5477,7 +5480,7 @@
 </div>
 <hr />
 <h2 id="add-pump">Add Pump<a class="headerlink" href="#add-pump" title="Anchor link to this Header on this Page">&para;</a></h2>
-<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_2_2"><abbr title="the next major version of the Loop app, being tested in the next-dev branch">Loop 4</abbr></label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_2_2"><abbr title="the next major version of the Loop app, being tested in the dev branch">Loop 4</abbr></label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <p>Tap on Add Pump in the Settings screen to see pump options (shown in the graphic below).</p>
@@ -5493,25 +5496,24 @@
 </div>
 <div class="tabbed-block">
 <div class="admonition warning">
-<p class="admonition-title">In the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></p>
-<p>The <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> will become <a href="../../version/development/#status-for-next-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>. Details of this development <abbr title="version of code within a single repository or workspace repository">branch</abbr> may change before release.</p>
+<p class="admonition-title">In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></p>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> will become <a href="../../version/development/#status-for-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>. Details of this development <abbr title="version of code within a single repository or workspace repository">branch</abbr> may change before release.</p>
 </div>
 <p>Tap on Add Pump in the Settings screen. A full-screen chooser opens with the pumps grouped by manufacturer. Each one shows an icon and a list of the supported models.</p>
 <p>Tap on your Pump.</p>
-<div class="admonition abstract">
-<p class="admonition-title">Graphic needed</p>
-<p>A graphic of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 pump chooser will be added here.</p>
-</div>
+<p align="center"><img alt="Loop 4 Settings screen: tap Add Pump to open the chooser with Omnipod, MiniMed, Medtrum Nano, Dana-i/RS, Tandem Mobi and Pump Simulator grouped by manufacturer" src="../img/setting-add-pump-loop4.svg" width="500" /></p>
 <p>Then continue with the appropriate section for your pump:</p>
 <ul>
 <li><a href="#omnipod-setup"><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Setup</a></li>
 <li><a href="#medtrum-nano-setup">Medtrum Nano Setup</a></li>
 <li><a href="#medtronic-setup">Medtronic Minimed Setup</a></li>
+<li><a href="#dana-setup">Dana Setup</a></li>
 <li><a href="#tandem-mobi-setup">Tandem Mobi Setup</a></li>
 </ul>
 <div class="admonition note">
-<p class="admonition-title">Feature Branch Pumps</p>
+<p class="admonition-title">Tandem Mobi Coming Soon to <code>dev</code></p>
 <p>Tandem Mobi only appears in the list of pumps if you built the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
+<p>Tandem Mobi is coming to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> soon (<a href="https://github.com/LoopKit/LoopWorkspace/pull/615" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 615</a>).</p>
 </div>
 </div>
 </div>
@@ -5732,7 +5734,7 @@
 <p>The Dana pumps work with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.</p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>Dana is not available in the <code>next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4) at this time. This section applies to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3.</p>
+<p>Dana was added to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> on 06 December 2026 (<a href="https://github.com/LoopKit/LoopWorkspace/pull/614" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 614</a>). The setup steps in this section apply to both <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 and <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. In <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4, Dana is listed under SOOIL in the pump chooser.</p>
 </div>
 <h3 id="check-dana-pump-version">Check Dana Pump Version<a class="headerlink" href="#check-dana-pump-version" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition info">
@@ -5847,12 +5849,13 @@ Without a heartbeat, the <em><abbr title="With a capital L, Loop is one of sever
 <li>Please refer to <a href="../../version/development/#how-to-build-feature-branches" target="_blank">How to Build Feature Branches</a></li>
 </ul>
 <div class="admonition warning">
-<p class="admonition-title">This Branch is Based on <code>next-dev</code></p>
-<p>The <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is built on <code>next-dev</code>, which is development code for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. It includes changes beyond Tandem support.</p>
+<p class="admonition-title">This Branch is <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 Development Code</p>
+<p>The <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is development code for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. It includes changes beyond Tandem support.</p>
 <ul>
-<li>Read <a href="../../version/development/#status-for-next-dev-branch" target="_blank">Status for <code>next-dev</code> Branch</a> before you build</li>
-<li>You can return to released code (v3.14.12 or newer) after using <code>next-dev</code> without deleting the app</li>
+<li>Read <a href="../../version/development/#status-for-dev-branch" target="_blank">Status for <code>dev</code> Branch</a> before you build</li>
+<li>You can return to released code (v3.14.12 or newer) without deleting the app</li>
 <li>However, TandemKit is only in the <code>feat/tandem-next-dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>: if you build any other <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> cannot control your Mobi pump</li>
+<li>Tandem Mobi support is coming to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> soon (<a href="https://github.com/LoopKit/LoopWorkspace/pull/615" target="_blank">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 615</a>); keep building <code>feat/tandem-next-dev</code> until it is announced in zulipchat</li>
 </ul>
 </div>
 <h3 id="when-testing-tandem-mobi">When Testing Tandem Mobi<a class="headerlink" href="#when-testing-tandem-mobi" title="Anchor link to this Header on this Page">&para;</a></h3>

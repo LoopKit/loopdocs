@@ -6116,6 +6116,8 @@
 </ul>
 <h4 id="details-from-v3142-to-v3147">Details from v3.14.2 to v3.14.7<a class="headerlink" href="#details-from-v3142-to-v3147" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p>The detailed list of updates from v3.14.2 to v3.14.7 are found in the table of PRs below. Most users do not need this level of detail.</p>
+<details class="abstract">
+<summary>PRs from v3.14.2 to v3.14.7 (click to open)</summary>
 <table>
 <thead>
 <tr>
@@ -6146,6 +6148,7 @@
 </tr>
 </tbody>
 </table>
+</details>
 <hr />
 <h2 id="loop-v3142"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> v3.14.2<a class="headerlink" href="#loop-v3142" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><a href="https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.2"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> v3.14.2</a> was released on 6 June 2026.</p>
@@ -6509,6 +6512,8 @@
 </ul>
 <h5 id="feature-updates">Feature Updates<a class="headerlink" href="#feature-updates" title="Anchor link to this Header on this Page">&para;</a></h5>
 <p>These are changes in response to feature requests (<code>Loop Issues</code>) that were implemented in the noted submodule. The LoopWorkspace respository was subsequently updated to include the feature.</p>
+<details class="abstract">
+<summary>Feature updates in v3.6.x (click to open)</summary>
 <table>
 <thead>
 <tr>
@@ -6529,8 +6534,11 @@
 </tr>
 </tbody>
 </table>
+</details>
 <h5 id="bug-fixes">Bug Fixes<a class="headerlink" href="#bug-fixes" title="Anchor link to this Header on this Page">&para;</a></h5>
 <p>These are fixes in response to specific bug reports (<code>Loop Issues</code>) that were implemented in the noted submodule. The LoopWorkspace respository was subsequently updated to include the bug fix.</p>
+<details class="abstract">
+<summary>Bug fixes in v3.6.x (click to open)</summary>
 <table>
 <thead>
 <tr>
@@ -6573,6 +6581,7 @@
 </tr>
 </tbody>
 </table>
+</details>
 <h5 id="omnible-and-omnikit-updates">OmniBLE and OmniKit Updates<a class="headerlink" href="#omnible-and-omnikit-updates" title="Anchor link to this Header on this Page">&para;</a></h5>
 <p>Updates were made to the <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> pump <abbr title="for Loop, submodules are repositories defined in the Workspace repository that are required to build the app">submodules</abbr>: OmniBLE and OmniKit. Unless otherwise noted, the following functional updates were made to both <abbr title="for Loop, submodules are repositories defined in the Workspace repository that are required to build the app">submodules</abbr> with the <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> numbers included in parentheses:</p>
 <ul>
@@ -6835,9 +6844,14 @@
 <h2 id="loop-version-numbering"><code>Loop</code> Version Numbering<a class="headerlink" href="#loop-version-numbering" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>With the release of version 3.14.0, the numbering is changing again.</p>
 <h3 id="loop-3-versus-loop-4"><code>Loop</code> 3 versus <code>Loop</code> 4<a class="headerlink" href="#loop-3-versus-loop-4" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>We are bringing in input from Tidepool that brings a whole new set of enhancements. This will eventually be released as version 4.0.0, but while we are testing in a <abbr title="version of code within a single repository or workspace repository">branch</abbr> called <code>next-dev</code>, it will be version 3.15.n.</p>
+<p>We are bringing in input from Tidepool that brings a whole new set of enhancements. This will eventually be released as version 4.0.0. While it is tested in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, it uses version 3.17.n. Before 06 December 2026, the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> was called <code>next-dev</code> and used version 3.15.n.</p>
 <p>The existing version of <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> will continue to be updated, but it will all be in the 3.14.n series.</p>
-<p>We started out with main and dev at the same number, e.g., 3.14.0. When changes are incorporated into dev via a formal pull request, dev will be bumped up in the last position, e.g., to 3.14.1, then 3.14.2, etc to indicate updates brought into dev. When a given version of dev needs to be released, the main <abbr title="version of code within a single repository or workspace repository">branch</abbr> will be updated to the same code and version number as the dev <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
+<ul>
+<li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 updates are made to <code>main</code> as releases, and each release bumps the last number, e.g., 3.14.14, then 3.14.15</li>
+<li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 development is in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
+<li>Release versions are even and development versions are odd</li>
+<li>See <a href="../development/#version-number-plan">Version Number Plan</a> for the reasons behind these numbers</li>
+</ul>
 <h3 id="older-version-numbering">Older Version Numbering<a class="headerlink" href="#older-version-numbering" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>With the release of <code>Loop 3</code>, there was a new pattern for identifying the releases as distinct from the development work. This pattern was revised again starting with <code>Loop v3.6</code>.</p>
 <p>Each release uses 3 numbers: Major.Minor.Update</p>
