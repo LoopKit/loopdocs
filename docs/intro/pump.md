@@ -12,7 +12,7 @@
     - If you use [Medtrum Nano](#medtrum-nano) - your pump is supported
     - If you use [Dana](#sooil-dana-pumps) - check which kind
     - If you have a Medtronic pump, check the [Medtronic Pump Version](#check-medtronic-pump-version) list to ensure compatible model/firmware
-    - For expert testers only, must build a special branch:
+    - For expert testers only, must build the `dev` branch:
         - [Tandem Mobi](#tandem-mobi) - in open beta
 
 !!! question "FAQs"
@@ -37,7 +37,7 @@ These types of pumps are compatible with the *Loop* app.
 * [Dana-i / Dana-i2 / DanaRS-v3](#sooil-dana-pumps) (v3.14.15 or newer)
 * [Older Medtronic pumps](pump.md#check-medtronic-pump-version)
 
-Some pumps need a special branch. Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
+Some pumps need the `dev` branch (*Loop* 4 development code). Only test them if you are willing to update often, pay close attention and go back to open loop when needed.
 
 * [Tandem Mobi](#tandem-mobi) (in open beta, work in progress)
 
