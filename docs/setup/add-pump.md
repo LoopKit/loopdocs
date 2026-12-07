@@ -503,8 +503,7 @@ You must build the `dev` branch to get Tandem Mobi support in Loop. See [Build w
     The `dev` branch is development code for *Loop* 4. It includes changes beyond Tandem support.
 
     * Read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" } before you build
-    * You can return to released code (v3.14.12 or newer) without deleting the app
-    * However, TandemKit is only in the `dev` branch: if you build `main`, *Loop* cannot control your Mobi pump
+    * TandemKit is only in the `dev` branch: if you build `main`, *Loop* cannot control your Mobi pump
     * If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
         * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
 
