@@ -25,7 +25,7 @@ The current released version of the *Loop* app is always in the `main` branch of
     * The traditional OS-AID process of community volunteers providing updates continued throughout
 * In 2026, volunteers are once-again bringing in upgrades from *Tidepool* open-source code, laying the foundation for what will be *Loop* 4.
     * The `dev` branch is awesome, but still being tested, see [Status for `dev` Branch](#status-for-dev-branch)
-    * If you are interested, follow along in [zulipchat: Loop next-dev Status](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20next-dev.20Status/with/600761707)
+    * If you are interested, follow along in [zulipchat: Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663)
 
 ### Development Branches and Breaking Changes
 
@@ -81,18 +81,7 @@ The table below lists active branches.
 | `main` | 3.14.15 | 05 Dec 2026 | [released code](releases.md#v31415-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
 | `dev` | 3.17.0 | 06 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Includes Tandem Mobi support (open beta)<br>[Status for `dev` Branch](#status-for-dev-branch) |
 | ~~`feat/all-managers`~~ | - | no longer maintained | **Use `main` instead**<br>Dana, Medtrum and Eversense are in the released code<br>Build `main` over your existing app; your pump and CGM connections are kept |
-| ~~`feat/tandem-next-dev`~~ | - | no longer maintained | **Use `dev` instead**<br>Tandem Mobi (open beta) is in `dev`, see [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
-
-#### Tandem Mobi Open Beta
-
-Tandem Mobi support is in open beta in the `dev` branch.
-
-* Build the `dev` branch; see [Build with Browser: `dev`](../browser/build-dev-browser.md){: target="_blank" } or [Build with Mac: `dev`](../build/build-dev-mac.md){: target="_blank" }
-* Read [Status for `dev` Branch](#status-for-dev-branch) before you build: `dev` is *Loop* 4 development code with changes beyond Tandem support
-* If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
-    * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
-* Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737) on zulipchat for updates
-* To add the pump, see [Tandem Mobi Setup](../setup/add-pump.md#tandem-mobi-setup)
+| ~~`feat/tandem-next-dev`~~ | - | no longer maintained | **Use `dev` instead**<br>Tandem Mobi (open beta) is in `dev`, see [Status for Tandem Mobi Support](#status-for-tandem-mobi-support) |
 
 ??? question "What is SHA? (Click to Open/Close)"
     SHA-1 means Secure Hash Algorithm 1. This is used to generate an alphanumeric code to identify which version of a repository is used. 
@@ -141,16 +130,16 @@ The `dev` branch is development code for *Loop* 4. Until 06 December 2026, it wa
     If you built `dev` to test *Loop* 3 updates, the next time you build `dev` you get *Loop* 4 development code.
 
     * If you don't want to test *Loop* 4 yet, switch to the `main` branch
-    * Dana is in `dev`
-    * Tandem Mobi (open beta) is in `dev`; testers building `feat/tandem-next-dev` should switch to `dev`
-    * The Medtrum fixes from the v3.14.13 and v3.14.14 releases are not in `dev` yet: connect rework, patch change handling, dose floor and QR scan of the base serial number
+    * **Tandem Mobi testers: switch to `dev` now**; the `feat/tandem-next-dev` branch is no longer maintained
+        * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
+    * The Medtrum fixes from the v3.14.12 and v3.14.14 releases are not in `dev` yet, including the connect rework, patch change handling, dose floor and QR scan of the base serial number
     * The build number is now 59, so the watch app updates for testers coming from builds that showed build 58
 
 The `dev` branch brings in updates from the open-source part of *Tidepool Loop* 2.0, along with features added by the *Loop* community. The document linked below gives an overview of what is new.
 
 * [*Loop* DIY: What's new](https://github.com/LoopKit/LoopWorkspace/blob/dev/docs/loop-diy-whats-new.md)
 
-The document linked above does not include more recent updates which you find discussed in zulipchat and highlighted below. But the document does provides a solid basis for understanding the new features.
+The document linked above does not include more recent updates which you find discussed in zulipchat and highlighted below. But the document does provide a solid basis for understanding the new features.
 
 !!! tip "Returning to Released Code"
     You can go back from `dev` to `main` by building over your existing app. You do not need to delete the app.
@@ -161,7 +150,7 @@ The document linked above does not include more recent updates which you find di
         * Only details added by *Loop* 4, such as when each reading was received, are dropped
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
 
-Please follow along in [zulipchat: Loop next-dev Status](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20next-dev.20Status/with/600761707) 
+Please follow along in [zulipchat: Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663) 
 
 #### Preset Behavior in *Loop* 4
 
@@ -229,13 +218,28 @@ Dana support was added to the released code, `main`, v3.14.15 or later.
 
 #### Recent Fixes for Dana
 
-These fixes were added to Dana in the `feat/all-managers` branch and are included in the v3.14.15 release.
+These fixes are included in the v3.14.15 release (`main`) and in the `dev` branch.
 
 * **Pump status no longer stale**: the *Loop* app sometimes could not save the Dana pump's state, so after a restart it could show old pump status, such as a suspended pump as not suspended
 * **No crash during bolus progress**: the *Loop* app could crash shortly after a bolus started while the bolus progress display was on screen
 * **Bolus and basal amounts sent exactly**: some amounts were sent to the pump 0.01 U low, for example a 1.15 U bolus was delivered as 1.14 U
 * **Disconnect alert**: the "Pump is disconnected" alert is now cleared correctly when the pump reconnects
 * **Overlapping Bluetooth requests**: a second request while one is in progress no longer overwrites the first one's response
+
+- - -
+
+### Status for Tandem Mobi Support
+
+<a id="tandem-mobi-open-beta"></a>
+
+Tandem Mobi support is in open beta in the `dev` branch.
+
+* Build the `dev` branch; see [Build with Browser: `dev`](../browser/build-dev-browser.md){: target="_blank" } or [Build with Mac: `dev`](../build/build-dev-mac.md){: target="_blank" }
+* Read [Status for `dev` Branch](#status-for-dev-branch) before you build: `dev` is *Loop* 4 development code with changes beyond Tandem support
+* If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
+    * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
+* Follow the [Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737) on zulipchat for updates
+* To add the pump, see [Tandem Mobi Setup](../setup/add-pump.md#tandem-mobi-setup)
 
 ## OmnipodKit Information
 

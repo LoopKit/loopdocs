@@ -217,7 +217,7 @@ DanaRS pumps with firmware version v1 are not supported. Only firmware version v
 
 
 !!! warning "You must build the `dev` branch to use Tandem Mobi"
-    Tandem Mobi is in open beta. Use the [`dev` branch](../version/development.md#tandem-mobi-open-beta){: target="_blank" }.
+    Tandem Mobi is in open beta. Use the [`dev` branch](../version/development.md#status-for-tandem-mobi-support){: target="_blank" }.
     
     * You must follow [zulipchat Tandem Mobi Open Beta topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/640908737)
 
