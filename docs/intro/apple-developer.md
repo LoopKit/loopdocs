@@ -5,12 +5,8 @@
     - up to 2 days to wait for confirmation email that enrollment has been activated
 
 !!! abstract "Summary"
-     
-    There are two options: Paid ($99/year) or Free (re-build weekly, Xcode only)
-    
-    - Paid Developer Account: Go to the [Apple Developer website](https://developer.apple.com/programs/enroll/) to enroll in an individual account.
-    - Free: No action required at this time.
-        * Free requires the [Build with *Mac*](../build/overview.md){: target="_blank" } method
+    - Enroll in a paid individual account ($99 per year) at the [Apple Developer website](https://developer.apple.com/programs/enroll/)
+    - A free account only works with [Build with *Mac*](../build/overview.md){: target="_blank" } and must be rebuilt every 7 days; see [Free Developer Account](#free-developer-account)
 
 !!! question "FAQs"
     - **"Can I use someone else's Apple Developer account?"** See this [Answer](../faqs/loop-faqs.md#can-i-use-someone-elses-apple-developer-account){: target="_blank" }.
@@ -32,43 +28,39 @@ The Apple ID is DIFFERENT than the Apple Developer ID.
 
 ## Developer Account
 
-To build the Loop app on a phone, you must use an Apple developer account associated with an adult (minimum age of 18). This Apple developer account is tied to the email address associated with your Apple ID. You can build apps on phones for everyone in your family with a single Apple Developer Account tied to the Apple ID of an adult.
+To build the *Loop* app on a phone, you need an *Apple* Developer account that belongs to an adult (18 or older). It is tied to the email address of that adult's Apple ID. One account can build the *Loop* app for everyone in your family.
 
-You have two options for an individual account: free or paid.
+## Paid Developer Account
 
-### Free Developer Account
+Most people use a paid account:
 
-If you decide to use a **FREE** developer account, here's what you need to know:
+1. It costs $99 per year and renews automatically each year. You can change that in your developer account settings.
+1. One account can build the *Loop* app on many phones, for everyone in your household.
+1. With [Build with Browser](../browser/bb-overview.md), a paid account is required, and you [update the app](../browser/bb-update.md) at least every 90 days.
+1. With [Build with *Mac*](../build/overview.md), you build at least once a year.
 
-1. You must use the [Build with *Mac*](../build/overview.md) method to build Loop.
-2. Loop apps signed with a free developer account will expire after 7 days.  On the 7th day, your Loop app will simply turn white when you open it and then immediately close. To rebuild the Loop app, you will have to find a computer and rebuild the app onto your iPhone again. You cannot rebuild the app on day 5 (when it is convenient, for example), hoping to reset the 7-day clock.  The app will still expire on the 7th day from when it was first signed and created.
-3. If you decide to switch to a paid account after trying out the free account, you will need to rebuild your Loop app to sign it with the new paid account. Furthermore, switching from a [Free to a Paid](../build/build-free-loop.md#switching-from-free-to-paid-memberships) account requires entering all the settings again (and starting a fresh pod).
-4. You will have to do an extra step during the build process to remove Siri and Apple Push capabilities to build with free accounts. Because free accounts do not have access to Apple Push notifications, you will also not be able to use [Remote Commands](../nightscout/remote-overview.md){: target="_blank" } through Nightscout.
+### Enroll
 
-### Paid Developer Account
-
-If you decide to use a **PAID** developer account, here's what you need to know:
-
-1. The paid developer account is $99 per year. The default setting is to auto-renew annually. You can change that selection in your developer account settings at any time.
-2. If your household has multiple Loop users, only one developer account is needed.  That one developer account can be used to build Loop on multiple phones.
-3. If you use the Browser Build method
-    * You must [Update with Browser](../browser/bb-update.md) the build once every 90 days
-    * You must have a Paid Developer account
-4. If you use the Build with *Mac* method
-    * If you have a paid developer account, you must build at least once a year
-    * If you have a free account, you must build every 7 days
-
-## Enrolling
-
-To enroll in an individual paid Paid account, go to the Apple's Developer Program website [Apple Developer website](https://developer.apple.com/programs/enroll/).
+To enroll in a paid individual account, go to the [Apple Developer website](https://developer.apple.com/programs/enroll/).
 
 Use the credit card already linked to the Apple ID you use for the developer account. A different card can cause delays.
 
-If you choose to use the free account, you don't have to do anything on that website. You'll just wait for the instructions on the Xcode Settings page and get your free account then.
-
-## Next Steps: 
+### Next Steps
 
 Read the next two pages. You will be reminded again when you set up your app.
 
 * [Test Settings](test-settings.md)
 * [Loop Data](loop-data.md)
+
+## Free Developer Account
+
+A free account can make sense if you have a *Mac*, want to build for free, and want to try the *Loop* app with the [Simulator](../version/simulator.md){: target="_blank" } before you pay for an account.
+
+Know the limits before you choose it:
+
+1. It only works with [Build with *Mac*](../build/overview.md).
+1. The app expires 7 days after you build it. On day 7, it opens to a white screen and closes, and you must rebuild it from your *Mac*. Rebuilding early does not reset the 7-day clock.
+1. Free accounts cannot use Apple Push notifications, so you cannot send [Remote Commands](../nightscout/remote-overview.md){: target="_blank" } through *Nightscout*. The build steps include an extra step to remove Siri and Apple Push.
+1. When you switch to a paid account, you must rebuild the app, [enter all your settings again](../build/build-free-loop.md#switching-from-free-to-paid-memberships), and add your pump and CGM again. With Omnipod or Medtrum, that means starting a new Pod or patch pump.
+
+With a free account, you don't enroll on the *Apple* Developer website. You set up the free account when you get to the [Xcode Settings](../build/xcode-settings.md) page.

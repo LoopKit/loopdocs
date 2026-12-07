@@ -1,81 +1,56 @@
 ## Overview
 
-!!! info "Time Estimate"
-    - 5 minutes, to check your device and *iOS*
-    - 20 minutes, if need to update your compatible device to a new *iOS*
-    - 10 minutes, if you need to order a [Compatible Device](#compatible-device) 
-    - 0 minutes, if you own an Android and will not use *Apple* products; check out [AndroidAPS Documention](https://androidaps.readthedocs.io/en/latest/)
-
 !!! abstract "Summary"
     - Check your iPhone against the [Compatible Device](#compatible-device) list
-        * For all devices, the newest *iOS* is strongly recommended
+        * Update to the newest *iOS* your phone supports
     - Make sure the phone has good battery life
     - Turn off automatic updates
 
 !!! question "FAQs"
-    - **"Can I use an android?"** No. Check out [AndroidAPS Documention](https://androidaps.readthedocs.io/en/latest/).
-    - **"Can I use an iPad?"** No. Older iPads do not support *Apple Health* which is required for the *Loop* app. It may be possible with newer iPads and newer *iOS*, but this has not been tested.
-    - **"Does my iPhone need a cell plan?"** No. The *Loop* app works using communication on your phone with your CGM and your pump; no internet connection required. However, if access to *Dexcom Follow* or <code>Nightscout</code> monitoring of the *Loop* app is a priority, then a cell plan may be desired.
-    - **What watches work with the *Loop* app?** Only *Apple* watches work with the *Loop* app. With *iOS 17*, some of the older *Apple* watch series are no longer compatible. See: [Watch Hardware and OS Requirements](../operation/features/watch.md#watch-hardware-and-os-requirements)
+    - **"Can I use an Android phone?"** No. See the [AndroidAPS documentation](https://androidaps.readthedocs.io/en/latest/).
+    - **"Can I use an iPad?"** It has not been tested. The *Loop* app is designed and tested for the iPhone.
+    - **"Does my iPhone need a cell plan?"** No. The *Loop* app talks to your CGM and pump directly, without the internet. A cell plan helps if others follow you with *Dexcom Follow* or <code>Nightscout</code> when you are away from Wi-Fi.
+    - **"What watches work with the *Loop* app?"** The *Loop* app works with *Apple Watch*; see [Watch Hardware and OS Requirements](../operation/features/watch.md#watch-hardware-and-os-requirements). Support for some *Garmin* and *Pebble* watches is being developed; it is not in the released app.
 
 ## Which Devices Are Compatible?
 
-The *Loop* app requires an *Apple* device and uses the *Apple Health* app to store and retrieve your blood glucose and insulin data and to store your carbohydrate records. Older iPads do not support *Apple Health* which used to be required, and is still strongly recommended, for the *Loop* app. It may be possible to run Loop with newer iPads and newer *iOS*, but this has not been tested.
+The *Loop* app runs on an iPhone. By default, it saves your glucose, insulin and carbohydrate records to the *Apple Health* app. It also keeps its own records: 7 days in *Loop* 3 and 90 days in *Loop* 4.
 
-You need a minimum version of the mobile operating software, called the *iOS*, to be installed on your iPhone. It is **strongly advised your phone hardware support and be updated to the most recent iOS**. This is for security and feature compatibility for *Loop* and companion apps.
+Keep your iPhone on the newest *iOS* it supports. Newer *iOS* versions have security fixes, and the *Loop* app, CGM apps and companion apps need them.
 
-!!! Danger "Update Older Phones!"
-    Some CGM vendors are limiting which iOS versions, and therefore which phones, are supported by their apps.
-
-    The Compatible Device list in LoopDocs is updated to reflect that. Devices that cannot be updated to the latest iOS version are treated as incompatible.
+!!! warning "Check Your CGM App's Phone Requirements"
+    Your CGM maker decides which phones and *iOS* versions its app supports, and those lists change over time. Before you buy a phone or update *iOS*, check your CGM maker's compatibility list. A phone on the list below may not work with your CGM app.
 
 ### Compatible Device
 
-All the devices listed below are currently compatible with Loop. They are separated by the available *iOS* for the phone. 
+These iPhones are compatible with the *Loop* app. Use the latest release of the *Loop* app.
 
-These phones require *iOS* 27. Recommend you use `Loop version 3.14.11` or newer.
+| iPhone | *iOS* |
+|---|---|
+| iPhone 18, all variants | 27 |
+| iPhone 17, all variants (including 17e) | 26, 27 |
+| iPhone 16, all variants | 18, 26, 27 |
+| iPhone 11, 12, 13, 14 and 15, all variants | 18, 26, 27 |
+| iPhone SE (2nd generation, 2020, or newer) | 18, 26, 27 |
 
-- iPhone 18, all variants
-    * Note we only assume this is true - there have been no complaints
-
-These phones require *iOS* 26 and support *iOS* 27
-
-- iPhone 17, all variants
-    - iPhone 17e works with v3.14.11 or newer
-    - Older versions of the Loop app did not work as well with some DASH pods with iPhone 17e
-    * See [Keep Alive: Atlas or InPlay DASH pod](../faqs/omnipod-faqs.md#keep-alive-atlas-or-inplay-dash-pods){: target="_blank" } warning
-
-These phones require *iOS* 18 and are compatible with *iOS* 26 and 27. Recommend you use `Loop version 3.14.11` or newer.
-
-- iPhone 16, all variants
-    - iPhone 16 models work with v3.14.11 or newer
-    - Older versions of the Loop app did not work well with some DASH pods with iPhone 16
-    * See [Keep Alive: Atlas or InPlay DASH pod](../faqs/omnipod-faqs.md#keep-alive-atlas-or-inplay-dash-pods){: target="_blank" } warning
-
-These phones are compatible with *iOS* 17, 18, 26 and 27. The latest release of the *Loop* app requires a minimum of *iOS* 17.6, but since all these phones support newer *iOS*, go ahead and update to at least *iOS 26*.
-
-- iPhone 15, all variants
-- iPhone 14, all variants
-- iPhone 13, all variants
-- iPhone 12, all variants
-- iPhone 11, all variants
-- iPhone SE (3rd generation or later model; 2022 first release)
-- iPhone SE (2nd generation; 2020 first release)
+!!! note "iPhone 16 and iPhone 17e with Omnipod DASH"
+    Older versions of the *Loop* app had trouble with some DASH pods on the iPhone 16 and iPhone 17e. The latest release works well. See [Keep Alive: Atlas or InPlay DASH pod](../faqs/omnipod-faqs.md#keep-alive-atlas-or-inplay-dash-pods){: target="_blank" }.
 
 ### Not Supported
 
-**The phone models listed below are no longer supported.**
+**These phone models are no longer supported:**
 
+- iPhone XS and XR, all variants
 - iPhone X, all variants
-- iPhone 8, all variants
+- iPhone 8 and older
 
 ## Find Your *iOS*
 
-Your *iOS* version can be found under the phone Settings -> General -> About display on the `iOS Version` line as shown below.
+To find your *iOS* version, go to Settings, General, About and look at the `iOS Version` line.
 
 ![phone current iOS display](img/ios.svg){width="300"}
 
-Do not use any of the beta *iOS* versions. (If you are uncertain what that means, then you are not using one.)
+Do not use a beta *iOS* version. (If you are not sure what that means, you are not using one.)
 
 ### Developer Mode - *Mac* Build Only
 
@@ -83,13 +58,13 @@ If you build with *Xcode* on a *Mac*, the phone (and watch) must have Developer 
 
 ## Battery Health
 
-Make sure the battery on your phone is solid. Your phone will become a critical health device - you want it to keep working.
+Make sure your phone's battery is in good health. Your phone becomes a critical health device, and it needs to keep working.
 
 * Make sure a charger and cord are in your diabetes supplies
 * Consider buying a battery pack, keep it charged, and add it to your travel bag
 
 !!! tip "Low Power Mode"
-    With newer *iOS*, some people have reported the *Loop* app continues working in the background (phone locked) even in [Low Power Mode](https://support.apple.com/en-us/HT205234). Others have reported they still get red loops. You can experiment to determine if your phone/iOS/app is able to maintain green loops in low-power mode. Otherwise, the best practice is to avoid Low Power Mode.
+    Some people report that the *Loop* app keeps working with the phone locked in [Low Power Mode](https://support.apple.com/en-us/HT205234); others get red loops. Test it on your phone if you want to use it. Otherwise, avoid Low Power Mode.
 
 ## Use Automatic Time
 
@@ -99,32 +74,29 @@ Read [The *Loop* Phone Must be on Automatic Time](../faqs/time-faqs.md#the-loop-
 
 ## Turn Off Automatic Updates
 
-*Apple* provides updates regularly to the *iOS*.  Often, these updates include critical security patches in addition to improved new features.
+*Apple* releases *iOS* updates often. Many include important security fixes.
 
 **Install each *iOS* update soon after the all-clear is given for using it with the *Loop* app.**
 
-If a limitation on your *Mac* prevents you from updating your phone to the latest *iOS*, switch to using [Build with Browser](../browser/bb-overview.md).
+If your *Mac* cannot build for the latest *iOS*, switch to [Build with Browser](../browser/bb-overview.md).
 
-!!! Important "Update While Awake and Aware"
-    The suggestion is to turn off automatic install of updates so you can be awake and aware when you do an iOS update. Otherwise, it happens in the middle of the night.
+!!! important "Update While Awake and Aware"
+    Turn off automatic install of updates, so an update does not happen in the middle of the night. Update when you are awake and can check the *Loop* app afterward.
 
-    For major updates, for example iOS 18 to iOS 26, we suggest you hold off until the initial bugs get worked out. In other words when iOS 26.1 was released, the OK was given for everyone to update to iOS 26. Often, that includes an update to the Loop app to accommodate changes in the phone operating system.
-
-    For minor updates, for example iOS 26.1 to iOS 26.2, update at your earliest convenience.
+    * **Major updates**, for example *iOS* 26 to *iOS* 27: wait for the all-clear. It usually comes after the first bug-fix release, such as *iOS* 27.1, and may need a new version of the *Loop* app.
+    * **Minor updates**, for example *iOS* 27.1 to *iOS* 27.2: update at your earliest convenience.
 
 ### Why Turn off Automatic Updates?
 
-* Once you accept an *iOS* phone update, you cannot go backwards
-    * Some *iOS* updates require updates to *Xcode* and *macOS* before people can build the *Loop* app on that device again
-    * It is rare, but *iOS* updates have caused the *Loop* app to stop working until other updates were made and the *Loop* app was rebuilt on that phone
-* Turn off automatic updates so you can choose when to update your phone and avoid being caught without your *Loop* app
-* Google the instructions for your device:
-    1. Configure your phone to automatically download the updates
-    1. Choose to install the updates manually
+* Once you install an *iOS* update, you cannot go back
+    * Some *iOS* updates require updates to *Xcode* and *macOS* before you can build the *Loop* app with a *Mac* again
+    * Rarely, an *iOS* update has stopped the *Loop* app from working until it was updated and rebuilt
+* With automatic updates off, you choose when to update and are not caught without your *Loop* app
+* Search the internet for the steps for your phone:
+    1. Let your phone download updates automatically
+    1. Choose to install updates manually
 
-When *iOS* updates are released, the [_<span translate="no">Loop and Learn</span>_ Version Updates](https://www.loopandlearn.org/version-updates) page is typically updated faster than LoopDocs. Check to see if a new update is causing an issue with the *Loop* app or your CGM before accepting the update from *Apple*.
-
-Within a few days, the "All-Clear" or (very rare) the "WAIT there is a problem" message will be posted.
+When an *iOS* update comes out, check the [_<span translate="no">Loop and Learn</span>_ Version Updates](https://www.loopandlearn.org/version-updates) page before you install it. It is usually updated faster than *LoopDocs*. Within a few days, it posts the all-clear or, rarely, a warning to wait.
 
 ## Next Step: Compatible Pump
 

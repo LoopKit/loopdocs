@@ -71,7 +71,7 @@
 *[LoopFollow]: An app you can build to provide extra alarms and views of important information - can use Dexcom Share or `Nightscout` to include `Loop` information
 *[Match-Secrets]: a private repository that is automatically created for you in your GitHub account, stores keys required to build with GitHub Build Actions.  There is no need for you to interact with this repository
 *[MTB]: Manual Temp Basal: user initiated temporary basal, Omnipod Common feature
-*[MDT]: common abbreviation for Medtronic pumps
+*[MDT]: common abbreviation for older Medtronic MiniMed pumps
 *[modal]: message or alert appearing in front of app that must be acknowledged to return to app
 *[Modules]: the Loop code uses a number of modules to handle different components of the entire app
 *[Monterey]: operating system for Mac, macOS 12.x

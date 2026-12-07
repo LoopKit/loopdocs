@@ -1,7 +1,5 @@
 ## Set Up Overview
 
-!!! success "Congratulations on Installing Loop!"
-
 The first time you open the *Loop* app on your phone, it takes you through the Onboarding process. Review this page before using your app.
 
 !!! tip "Suggestion"
@@ -27,6 +25,9 @@ The first time you open the *Loop* app on your phone, it takes you through the O
 * Learn to use Loop starting with the [Open Loop](../operation/loop/open-loop.md) page
 * Once you are comfortable with manually controlling Loop and have settings that work with the algorithm, move on to the [Closed Loop](../operation/loop/close-loop.md) page
 * Make [suggestions](../faqs/improve-loopdocs.md) if you think parts of LoopDocs could be clarified, especially from the viewpoint of a brand-new Looper
+
+!!! tip "Practice First"
+    You can add a simulated CGM and pump to try the *Loop* app before you add your real devices, or while you wait for them. Simulators stop working when the phone is locked or the app is in the background. See [Simulator](../version/simulator.md){: target="_blank" }.
 
 ### Experienced Loopers
 
@@ -67,7 +68,7 @@ Please be informed so you can Loop safely.
 Consult with your health care professional regarding your diabetes management.
 
 !!! warning "Open Source"
-    * The Loop app is an open source project used by many, but it is not approved for therapy by any government organization.
+    * The *Loop* app is an open-source project used by many and supported by the diabetes community. Open-source automated insulin delivery is recognized by an [international consensus statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC8720075/) for health care professionals and by the [American Diabetes Association Standards of Care](https://doi.org/10.2337/dc26-S007), which advise health care professionals to support people who choose these systems and to help tune their settings.
     * **You take full responsibility for building and running this system and do so at your own risk.**
 
 ## Protect that App

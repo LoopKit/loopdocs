@@ -2,7 +2,7 @@
 
 !!! info "Time Estimate"
     - 2 hours to read the [Set Up](../setup/overview.md){: target="_blank" }, [Operate](../operation/loop/open-loop.md){: target="_blank" } and [FAQs](../faqs/safety-faqs.md){: target="_blank" } tabs and [LoopTips](https://loopkit.github.io/looptips/)
-    - 1-3 days to test your settings
+    - A few days to test your settings
         * You can test after you build the *Loop* app, as long as you stay in [`Open Loop`](../operation/loop/open-loop.md)
 
 !!! abstract "Summary"
@@ -11,7 +11,7 @@
     - Accurate settings are vital for success
 
 !!! question "FAQs"
-    - **"My endo chose my settings. Do I still need to test them?"** Yes. Settings that work for traditional pump therapy may not be best for the *Loop* app. Even a couple of days of testing makes a big difference.
+    - **"My endo chose my settings. Do I still need to test them?"** Yes. Settings that work for traditional pump therapy may not be best for the *Loop* app. Even a couple of days of testing makes a big difference. Clinical guidelines, such as the [ADA Standards of Care](https://doi.org/10.2337/dc26-S007), advise health care professionals to help tune these settings, so share your *Loop* data with your endo.
     - **"I have great control. Why test?"** Great control often comes from many small corrections, and those can hide settings that need to change. If you memorize your meal doses, you may not know your real CR or ISF.
     - **"I can't basal test my 2-year-old. What can I do?"** Talk with your endo, watch for patterns and do your best. Once you know the *Loop* app, you can fine-tune settings while staying in closed loop, as long as they are close.
 

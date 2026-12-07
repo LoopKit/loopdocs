@@ -1,4 +1,16 @@
-## Two Ways to Build the App
+## Common Requirements
+
+These are the items you must have to use the *Loop* app:
+
+1. [Compatible iPhone](phone.md)
+1. [Compatible Pump](pump.md)
+1. [Compatible CGM](cgm.md)
+
+Most pumps talk to the iPhone directly with Bluetooth. Only older *Medtronic MiniMed* pumps and Omnipod Eros pods also need a [RileyLink Compatible Device](rileylink.md).
+
+## Getting Ready to Build
+
+### Two Ways to Build the App
 
 You get the same app either way:
 
@@ -18,20 +30,17 @@ You get the same app either way:
     * If you use one anyway, first read&nbsp;_<span translate="no">LoopDocs</span>_, learn how to set up and operate the app, and ask which features of the open-source app their version leaves out
     * **These steps are important for your safety**
 
-## Common Requirements
+### *Apple* Developer Membership Required to Build
 
-You need these whichever way you build:
+* Build with Browser needs a paid account
+* Build with *Mac* can use a free account, but you must rebuild every 7 days
+* Details: [Apple Developer Program](apple-developer.md)
 
-1. [Compatible iPhone](phone.md)
-1. [Compatible Pump](pump.md)
-1. [Compatible CGM](cgm.md)
-1. [RileyLink Compatible Device](rileylink.md)
-    * Not needed with Omnipod 5, Omnipod DASH, Medtrum, Dana or Tandem Mobi
-    * Required for Medtronic and Omnipod Eros
-1. [Apple Developer Membership](apple-developer.md)
-    * Building for a child? Read [Loopers Need Their Own Apple ID](apple-developer.md#loopers-need-their-own-apple-id)
-    * Build with Browser needs a paid account
-    * Build with *Mac* can use a free account, but you must rebuild every 7 days
+!!! warning "Apple ID and Apple Developer ID Are Different"
+    * The **Apple ID** on the *Loop* phone belongs to the person who uses the *Loop* app. Each Looper needs their own, so their *Apple Health* data is never mixed with anyone else's.
+    * The **Apple Developer** membership belongs to the adult who builds the app. One membership can build the *Loop* app for everyone in the family.
+
+    Building for a child? Read [Loopers Need Their Own Apple ID](apple-developer.md#loopers-need-their-own-apple-id).
 
 ### Added Requirements to [Build with Browser](../browser/bb-overview.md){: target="_blank" }
 
@@ -42,9 +51,15 @@ You need these whichever way you build:
 * A [Compatible Computer](../build/computer.md#check-your-macos-version)
 * [Xcode](../build/xcode-version.md) (free from *Apple*)
 
+### Before You Build
+
+Read the pages for your build method more than once before you start. Then work through them at your own pace. If you get confused, [ask for help](loopdocs-how-to.md#how-to-find-help).
+
+After you build, continue with [Set Up](../setup/overview.md) and [Operate](../operation/loop/open-loop.md).
+
 ## Cost and Time
 
-#### Cost
+### Cost
 
 Beyond your pump, CGM, supplies and insulin, plan for these costs:
 
@@ -53,30 +68,16 @@ Beyond your pump, CGM, supplies and insulin, plan for these costs:
 | *Apple* Developer Program | $99 per year | Required for Build with Browser; Build with *Mac* can use a free account if you rebuild every 7 days |
 | *GitHub* account and *Xcode* | Free | |
 | *Nightscout* (optional) | Free or a small cost if you build it yourself, or a monthly fee from a provider | See [Loop Data](loop-data.md) |
-| RileyLink compatible device | About $150 each, one time | Only for Medtronic and Omnipod Eros; a spare is recommended |
 
-#### Time
+### Time
 
 | Step | Time |
 |---|---|
 | Check your phone, pump and CGM | Less than an hour |
 | Enroll in the *Apple* Developer Program | 15-20 minutes, then up to 2 days for *Apple* to confirm |
 | Build the app | A few hours, which you can spread over several days |
-| Test your settings | 1-3 days, in Open Loop |
-| Order a RileyLink compatible device, if needed | 15 minutes, plus shipping |
-
-## Getting Ready to Build
-
-!!! tip "Simulator Option"
-    You can try the *Loop* app with a simulated CGM and pump, without any hardware. You can also give it real CGM data from *Dexcom Share* or *Nightscout*.
-
-    Simulators work with either build method. They stop working when the phone is locked or the app is in the background, because only a real pump or CGM can wake the app.
-    
-    See [Simulator](../version/simulator.md){: target="_blank" }.
-
-Read the pages for your build method more than once before you start. Then work through them at your own pace. If you get confused, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help).
-
-After you build, continue with [Set Up](../setup/overview.md) and [Operate](../operation/loop/open-loop.md).
+| Test your settings | A few days; you can start before you build |
+| Learn the app in [Open Loop](../operation/loop/open-loop.md){: target="_blank" } | A few days, until you learn the interface and are comfortable that your settings are close |
 
 ## Next Step
 
