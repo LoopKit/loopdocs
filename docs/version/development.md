@@ -80,8 +80,8 @@ The table below lists active branches.
 |:--|:--|:--|:--|
 | `main` | 3.14.15 | 05 Dec 2026 | [released code](releases.md#v31415-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
 | `dev` | 3.17.0 | 06 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Includes Tandem Mobi support (open beta)<br>[Status for `dev` Branch](#status-for-dev-branch) |
-| `feat/all-managers` | 3.14.15 | 05 Dec 2026| Same as the v3.14.15 release, which now includes Dana support<br>Dana users can switch to `main`, see [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
-| `feat/tandem-next-dev` | 3.15.2 | 21 Nov 2026 | No longer updated: Tandem Mobi is now in `dev`<br>Switch to `dev`, see [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
+| ~~`feat/all-managers`~~ | - | no longer maintained | **Use `main` instead**<br>Dana, Medtrum and Eversense are in the released code, see [Feature Branch: feat/all-managers](#feature-branch-featall-managers) |
+| ~~`feat/tandem-next-dev`~~ | - | no longer maintained | **Use `dev` instead**<br>Tandem Mobi (open beta) is in `dev`, see [Tandem Mobi Open Beta](#tandem-mobi-open-beta) |
 
 #### Tandem Mobi Open Beta
 
