@@ -69,7 +69,7 @@ Consult with your health care professional regarding your diabetes management.
 
 !!! warning "Open Source"
     * The *Loop* app is an open-source project used by many and supported by the diabetes community. Open-source automated insulin delivery is recognized by an [international consensus statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC8720075/) for health care professionals and by the [American Diabetes Association Standards of Care](https://doi.org/10.2337/dc26-S007), which advise health care professionals to support people who choose these systems and to help tune their settings.
-    * **You take full responsibility for building and running this system and do so at your own risk.**
+    * You take full responsibility for building and running this system and do so at your own risk.
 
 ## Protect that App
 
