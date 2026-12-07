@@ -37,8 +37,8 @@ Loopers can choose from multiple pumps and a simulator:
     * [Minimed](#medtronic-setup)
         * Note: only some Medtronic Minimed pumps are compatible
         * Please refer to [Compatible Pump](../intro/pump.md#check-medtronic-pump-version) for additional details
-    * [Tandem Mobi](#tandem-mobi-setup) (**open beta; new pump manager, use with care**)
-    * [Dana](#dana-setup) (added to `dev` on 06 December 2026)
+    * [Dana](#dana-setup)
+    * [Tandem Mobi](#tandem-mobi-setup) (open beta)
     * Insulin Pump Simulator
 
 !!! info "Omnipod Terms"
@@ -88,7 +88,7 @@ Loopers can choose from multiple pumps and a simulator:
     * [Tandem Mobi Setup](#tandem-mobi-setup)
 
     !!! note "Tandem Mobi Open Beta"
-        Tandem Mobi was added to the `dev` branch on 06 December 2026 ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }). Read [Tandem Mobi Setup](#tandem-mobi-setup) before you add it.
+        Tandem Mobi support in the `dev` branch is an open beta ([LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }). Read [Tandem Mobi Setup](#tandem-mobi-setup) before you add it.
 
 
 ## Omnipod Setup
@@ -351,7 +351,7 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
 The Dana pumps work with the *Loop* app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.
 
 !!! note "*Loop* 4"
-    Dana was added to the `dev` branch on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
+    Dana is supported in the `dev` branch ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
 
 ### Check Dana Pump Version
 
