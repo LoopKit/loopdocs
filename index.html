@@ -4572,7 +4572,7 @@
 </li>
 <li>You choose how the app runs:<ul>
 <li><code><abbr title="Loop will make automated adjustments of insulin delivery using predictions based off user entries, settings, IOB and COB">Closed Loop</abbr></code>: the app predicts your glucose and adjusts insulin for you</li>
-<li><code><abbr title="Loop will not make automated adjustments of insulin delivery but predictions and recommendation features are available">Open Loop</abbr></code>: the app makes recommendations that you manually decide whether to accept; use it to learn the app, and test settings.</li>
+<li><code><abbr title="Loop will not make automated adjustments of insulin delivery but predictions and recommendation features are available">Open Loop</abbr></code>: the app does not adjust insulin by itself; it recommends a bolus when you enter a meal or tap the bolus button, and you decide whether to give it. Use it to learn the app and test your settings.</li>
 </ul>
 </li>
 </ul>
@@ -4592,7 +4592,7 @@
 <li>Like to make a note of your meals<ul>
 <li><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> only needs an estimate of meal size</li>
 <li>It recommends a bolus which you can accept or modify</li>
-<li>With every glucose reading from your <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> updates that recommendation to increase or decrease the insulin it automatically delivers</li>
+<li>In <code><abbr title="Loop will make automated adjustments of insulin delivery using predictions based off user entries, settings, IOB and COB">Closed Loop</abbr></code>, with every glucose reading from your <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> updates its prediction and increases or decreases the insulin it delivers automatically</li>
 </ul>
 </li>
 </ul>
@@ -4600,16 +4600,18 @@
 <ul>
 <li><strong>Commercial systems</strong>, such as <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5 or Tandem Control-IQ, are approved by regulators and supported by the manufacturer. You do not build anything, but you have fewer choices of settings and devices.</li>
 <li><strong>Trio</strong> is another open-source app that you build for iPhone. It uses a different algorithm, based on OpenAPS, with more settings to adjust. See the <a href="https://triodocs.org" target="_blank">Trio documentation</a>.</li>
-<li><strong>AAPS</strong> is an open-source system for Android phones. It also uses a different algorithm, based on OpenAPS. See the <a href="https://androidaps.readthedocs.io/en/latest/" target="_blank">AAPS documentation</a>.</li>
+<li><strong>AAPS</strong> is an open-source system for Android phones. It also uses a different algorithm, based on OpenAPS. See the <a href="https://androidaps.readthedocs.io/en/latest/" target="_blank">AndroidAPS documentation</a>.</li>
 </ul>
 <h2 id="what-are-my-next-steps">What are my next steps?<a class="headerlink" href="#what-are-my-next-steps" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>This site shows you, step by step, how to <a href="intro/requirements/" target="_blank"><strong>build</strong></a>, <a href="setup/overview/" target="_blank"><strong>set up</strong></a> and <a href="operation/loop/open-loop/" target="_blank"><strong>operate</strong></a> the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. You do not need a technical background.</p>
-<p>You can build the app two ways:</p>
-<ul>
+<ol>
+<li><strong>Learn about the app first.</strong> Read the <a href="intro/overview-intro/" target="_blank">Intro</a> pages to check what you need. Then read <a href="setup/overview/" target="_blank">Set Up</a> and <a href="operation/loop/open-loop/" target="_blank">Operate</a> to learn how the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app works and what it asks of you.</li>
+<li><strong>Then build the app.</strong> <em>LoopDocs</em> gives you <strong>step-by-step directions</strong> for building. You do not need a technical background. Choose one way to build:<ul>
 <li>With a <a href="browser/bb-overview/" target="_blank">browser</a> on any computer or tablet; the app installs on your iPhone with <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
 <li>With an <strong>up-to-date</strong> <a href="build/overview/" target="_blank"><em>Mac</em></a>; the app installs directly on your iPhone</li>
 </ul>
-<p>Read this site before you start, and come back to it often. Expect to test and adjust your settings. If you get stuck, ask the volunteer community, and tell us which page confused you.</p>
+</li>
+</ol>
+<p>Come back to <em>LoopDocs</em> often. Expect to test and adjust your settings. If you get stuck, <a href="intro/loopdocs-how-to/">ask the volunteer community</a>, and <a href="faqs/improve-loopdocs/">tell us</a> which page confused you.</p>
 <blockquote>
 <p>Building your own app does not mean doing it alone!</p>
 </blockquote>
@@ -4623,7 +4625,7 @@
 <p>As a new user, you will probably start with <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3, the released version of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. Keep this tab selected.</p>
 </div>
 <div class="tabbed-block">
-<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 is development code for experienced users who follow zulipchat. Before you build it, read <a href="version/development/#status-for-dev-branch">Status for <code>dev</code> Branch</a>.</p>
+<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 is development code for experienced users who follow <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> Zulipchat</em>. Before you build it, read <a href="version/development/#status-for-dev-branch">Status for <code>dev</code> Branch</a>.</p>
 </div>
 </div>
 </div>
@@ -4631,8 +4633,8 @@
 <h2 id="important-disclaimer">Important Disclaimer<a class="headerlink" href="#important-disclaimer" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Talk with your health care professional about your diabetes management.</p>
 <ul>
-<li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is open-source software used by many people. No government agency has approved it for therapy.</li>
-<li><strong>You take full responsibility for building and running this system and do so at your own risk.</strong></li>
+<li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is an open-source project used by many and supported by the diabetes community. Open-source automated insulin delivery is recognized by an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8720075/">international consensus statement</a> for health care professionals and by the <a href="https://doi.org/10.2337/dc26-S007">American Diabetes Association Standards of Care</a>, which advise health care professionals to support people who choose these systems and to help tune their settings.</li>
+<li>You take full responsibility for building and running this system and do so at your own risk.</li>
 </ul>
 <h2 id="volunteer-community">Volunteer Community<a class="headerlink" href="#volunteer-community" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Volunteers write the code, answer questions and keep this website up to date, in their personal and family time. Please give some of your time too: read this website before you start using the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
