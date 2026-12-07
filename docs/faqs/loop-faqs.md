@@ -23,7 +23,7 @@ See [Relationship with *Tidepool Loop*](../version/development.md#relationship-w
 
 Loop requires an *Apple* device. Older iPads do not support *Apple* Health which is required for Loop. It may be possible with newer iPads and newer iOS, but this has not been tested.
 
-There is open source software that runs on Android phones. Check out [AndroidAPS Documention](https://androidaps.readthedocs.io/en/latest/).
+There is open source software that runs on Android phones. Check out [AndroidAPS documentation](https://androidaps.readthedocs.io/en/latest/).
 
 - - -
 
@@ -206,6 +206,25 @@ Finding a compatible Medtronic pump is probably the most difficult part for most
 The most success appears to come from either one-on-one discussions with people with diabetes, your doctors or using apps (Craigslist, NextDoor, OfferUp).  If you are using Craigslist, you may wish to use an app on your iPhone to make the searching easier.  There are apps to search multiple cities at once for your keywords and set up alerts.
 
 ![Craigslist](img/craigslist.png)
+
+### Medtronic Pump Differences
+
+If you can choose between compatible Medtronic pump models, these differences may help you decide.
+
+**500 vs 700**:  The difference between the Medtronic 500 series and the 700 series pumps is the size of the insulin reservoirs.  The 500 series pumps use a 180-unit reservoir, and the 700 series pumps use a 300-unit reservoir (or smaller 180-unit reservoir, if you want).
+
+**x15/x22 vs x23/x54**:  The noteworthy differences between the x15 and x22 pumps versus the x23 and x54 series pumps are:
+
+* The x23/x54 pumps will allow for smaller insulin deliveries in certain situations if the smaller scroll rate is selected in the Bolus>Setup>Scroll Rate menu.
+
+|Pump Model  |Basal increments  |Bolus increments  |Range  |
+|---------|---------|---------|---------|
+|515/715<br>and<br>522/722     |  0.05<br>0.1       |    0.1<br>0.1     | deliveries of less than 10 units<br>greater than 10 units        |
+|523/723<br>and<br>554/754     |  0.025<br>0.05<br>0.1       |   0.025 <br>0.05 <br>0.1      | between 0.025 to 0.975 units<br>between 1 to 9.95 units<br>greater than 10 units        |
+
+* Additionally, because of the way the *Loop* app fetches information from the pump, the x23/x54 series of pumps are slightly better at conserving battery life through the use of the MySentry packets to collect information from the pump.  x22 pumps do not use MySentry.
+
+* The x23/x54 series pumps are also faster at delivering boluses greater than 10 units.  On an x23 pump, a 13-unit bolus takes 5 minutes to complete.  On an x22 pump, a 13-unit bolus takes 8 minutes 40 seconds to complete.
 
 ### Safe Purchasing
 

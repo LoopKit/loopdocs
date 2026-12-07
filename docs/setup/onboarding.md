@@ -73,9 +73,6 @@ You can review the permissions screen later. [FAQS: How Do I Modify Apple Health
 
 ### Usage Data Sharing
 
-!!! question "Language?"
-    If the instructions on this screen are not your preferred language, make sure you built the released code.
-
 Next, you will be asked your preference for Usage Data Sharing, with the default automatically set to `Share Version Only` as shown in the graphic below:
 
 ![choose whether to share usage data with Loop developers](img/data-sharing.svg){width="350"}

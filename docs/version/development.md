@@ -132,7 +132,6 @@ The `dev` branch is development code for *Loop* 4. Until 06 December 2026, it wa
     * If you don't want to test *Loop* 4 yet, switch to the `main` branch
     * **Tandem Mobi testers: switch to `dev` now**; the `feat/tandem-next-dev` branch is no longer maintained
         * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
-    * The Medtrum fixes from the v3.14.12 and v3.14.14 releases are not in `dev` yet, including the connect rework, patch change handling, dose floor and QR scan of the base serial number
     * The build number is now 59, so the watch app updates for testers coming from builds that showed build 58
 
 The `dev` branch brings in updates from the open-source part of *Tidepool Loop* 2.0, along with features added by the *Loop* community. The document linked below gives an overview of what is new.
@@ -291,6 +290,7 @@ On 06 December 2026, the `next-dev` branch was renamed to `dev` and the old `dev
     | 06 Dec 2026 | [613](https://github.com/LoopKit/LoopWorkspace/pull/613) | Bump version to 3.17.0 (59)<br>Update LoopKit: swipe to dismiss settings cards, picker values fit their width ([LoopKit PR 712](https://github.com/LoopKit/LoopKit/pull/712), [PR 713](https://github.com/LoopKit/LoopKit/pull/713))<br>Update GlookoService: sign in to accounts with two-step verification |
     | 06 Dec 2026 | [614](https://github.com/LoopKit/LoopWorkspace/pull/614) | Bring `dev` up to date with the v3.14.15 release and add Dana support<br>Add the DanaKit submodule on its `loop-dev` branch, which builds with *Loop* 4 and includes the fix for overlapping Bluetooth requests ([DanaKit PR 63](https://github.com/bastiaanv/DanaKit/pull/63))<br>Add DanaKit tests and translation scripts |
     | 06 Dec 2026 | [615](https://github.com/LoopKit/LoopWorkspace/pull/615) | Add the TandemKit submodule for Tandem Mobi support (open beta), on its `loop-dev` branch, which builds with *Loop* 4<br>Add TandemKit tests and translation scripts |
+    | 07 Dec 2026 | [617](https://github.com/LoopKit/LoopWorkspace/pull/617) | Update MedtrumKit: bring in the Medtrum fixes already in `main`, including the connect rework, patch change handling, dose floor and QR scan of the base serial number ([MedtrumKit PR 15](https://github.com/LoopKit/MedtrumKit/pull/15)) |
 
 ### Detailed updates from v3.14.14 to v3.14.15
 

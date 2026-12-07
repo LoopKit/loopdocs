@@ -23,6 +23,6 @@ Other resources:
 
 ### How to Ask for Help
 
-Before you post, search *LoopDocs* and your support group; your question may already be answered.
+Searching *LoopDocs* or your support group may get you an answer faster than waiting for a reply to a post. If you don't find it, or you're not sure, go ahead and ask. The mentors are kind, caring people who are glad to help.
 
-When you do post, the steps and examples in [How to Ask for Help](../troubleshooting/ask-for-help.md) help volunteers answer you quickly.
+When you do post, the steps and examples in [Troubleshoot: How to Ask for Help](../troubleshooting/ask-for-help.md){: target="_blank" } help volunteers answer you quickly.

@@ -1,93 +1,62 @@
 ## Compatible CGM
 
-!!! info "Time Estimate"
-
-    - 10 minutes to read this page
-
 !!! abstract "Summary"
 
-    The *Loop* app is compatible (on the same phone) with:
+    The *Loop* app reads these CGMs directly, on the same phone:
 
-    - *Dexcom* G5, G6 or ONE CGM systems
-        * *Dexcom* ONE (based off G6 sensor) is available in some countries
-        * The *Anubis* Transmitters for the *Dexcom* G6 family are supported
-    - *Dexcom* G7 or ONE+ CGM systems
-        * *Dexcom* ONE+ (based off G7 sensor) is available in some countries
-        * The *Stelo* variant is supported with the `dev` branch (*Loop* 4)
-    - Some *Libre* sensors
-        * The *Libre 3 / 3 Plus* are supported with the `dev` branch
-    - Eversense E3 and 365 sensors
+    - *Dexcom* G6 and ONE, including *Anubis* transmitters (and G5, where it is still sold)
+    - *Dexcom* G7 (10-day and 15-day) and ONE+
+        * *Dexcom Stelo*: `dev` branch (*Loop* 4) only
+    - *Libre* sensors:
+        * *Libre* 2 and 2 Plus sold in Europe
+        * *Libre* 1, with a *miaomiao* or *Bubble* transmitter
+        * *Libre* 3 and 3 Plus: `dev` branch (*Loop* 4) only
+        * *Libre* 2 sold in the Americas is not supported
+    - *Eversense* E3 and 365
 
 !!! question "FAQs"
 
-    - **"What about other *Libre* sensors?"**
-        1. Only some *Libre* sensors have methods to read them directly on an iPhone
-        2. There are more methods for Android
-        3. See also [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }
-    - **"What about Eversense?"** Refer to [*Eversense* E3 and 365 CGM](#eversense-e3-and-365-cgm)
-    - **"Can I use the *Loop* app offline, with *Dexcom Share* or with *Nightscout* as a CGM?"** See [CGM FAQs](../faqs/cgm-faqs.md#can-i-use-the-loop-app-offline){: target="_blank" }
-
+    - **"What about other *Libre* sensors?"** Only some *Libre* sensors can be read directly on an iPhone. See [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }.
+    - **"Can I use the *Loop* app offline, with *Dexcom Share* or with *Nightscout* as a CGM?"** See [CGM FAQs](../faqs/cgm-faqs.md#can-i-use-the-loop-app-offline){: target="_blank" }.
 
 ## Continuous Glucose Monitor (CGM)
 
-The *Loop* app uses your CGM glucose readings, carbohydrate input and therapy settings, to model your current glucose trend, predict future glucose and automatically adjust insulin dosing. A compatible CGM is essential to operation of the *Loop* app.
+The *Loop* app uses your CGM readings, meal entries and therapy settings to predict your glucose and adjust insulin. You need a compatible CGM to use the *Loop* app.
 
+## *Dexcom* G6 and ONE CGM ![img/g5.jpg](img/g5.jpg){width="150"}
 
-## *Dexcom* G5, G6 and ONE CGM ![img/g5.jpg](img/g5.jpg){width="150"}
+The *Dexcom* G6 and ONE send readings to the *Dexcom* app on your iPhone with Bluetooth. With the *Dexcom* app on the same phone as the *Loop* app, the *Loop* app works without an internet connection.
 
-The *Dexcom* G5, G6 and ONE CGM transmits data directly to the *Dexcom* app on your iPhone via Bluetooth.
+The *Dexcom* ONE, sold in some countries, works like the G6 in the *Loop* app. Select *Dexcom* G6 when you add it. The *Dexcom* ONE app leaves out some features, such as *Dexcom Share*.
 
-The *Dexcom* ONE, available in some countries, acts just like the G6 as far as the *Loop* app is concerned. The *Dexcom* ONE app does not provide some features, such as *Dexcom* Share, that come with the G6. When you set up the *Loop* app, select *Dexcom* G6 as your CGM to use *Dexcom* ONE CGM with the *Dexcom* ONE app installed on your phone.
+*Anubis* transmitters are rebuilt G6 transmitters with a different warmup time and sensor life. The *Loop* app lets you enter the expected sensor life and shows the transmitter battery level.
 
-If the *Dexcom* app is on the same device as the *Loop* app, your system can function without an internet connection. See Offline Use below.
-
-!!! tip "Anubis Support"
-    *Anubis* support was added in v3.14.7.
-    
-    * *Anubis* is a retrofitted Dexcom G6 transmitter that has different characteristics for warmup time and sensor life
-    * The support allows you to enter your expected sensor life and provides access to transmitter battery levels
-
-!!! warning "*Dexcom* G5 Support"
-
-    [*Dexcom* has stopped supporting the G5 system in the US](https://www.dexcom.com/obsolescence). In the US, and some other countries, the G5 is not available for download from the Apple Store. There are countries in which *Dexcom* does supply and support G5. The G5 capability will continue to be supported in Loop.
+The *Dexcom* G5 is no longer sold in the US and some other countries, but the *Loop* app still supports it where it is available.
 
 ## *Dexcom* G7 and ONE+ CGM
 
-The *Dexcom* G7 (10-day and 15-day) and ONE+ CGM transmits data directly to the *Dexcom* app on your iPhone via Bluetooth.
-
-The *Dexcom* ONE+, available in some countries, acts just like the G7 as far as the *Loop* app is concerned.
+The *Dexcom* G7 (10-day and 15-day) and ONE+ send readings to the *Dexcom* app on your iPhone with Bluetooth. The ONE+, sold in some countries, works like the G7 in the *Loop* app.
 
 ## *Libre* CGM
 
-With Loop 3.4 and newer versions, some *Libre* CGM are supported.
- 
-* *Libre* 1 are supported but must use a third-party transmitters (miaomiao and bubble transmitters are supported)
-* European *Libre* 2 and 2 Plus can be used directly or with optional transmitter
-* American (Canada, US, South American) *Libre* 2 is not supported within the *Loop* app
-* *Libre* 3/3 Plus is not supported by the released *Loop* app; support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
-* See also [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }
+* *Libre* 2 and 2 Plus sensors sold in Europe can be read directly, or with an optional transmitter
+* *Libre* 1 sensors need a *miaomiao* or *Bubble* transmitter
+* *Libre* 3 and 3 Plus work only in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4), for experienced users
+* *Libre* 2 sold in the Americas (Canada, US and South America) cannot be read directly by the *Loop* app
+* For other options, see [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }
 
 ## *Eversense* E3 and 365 CGM
 ![img/eversense.png](img/eversense.png){width="150"}
 
-Both the Eversense E3 (90 days & 180 days) and the Eversense 365 (full year) transmitters are supported with v3.14.2 or newer of the *Loop* app.
+The *Eversense* E3 (90-day and 180-day) and *Eversense* 365 (one year) are supported.
 
-Eversense E3 and 365 are implantable continuous glucose monitoring (CGM) systems with a sensor inserted under the skin and a removable on-body transmitter that sends real-time glucose data and alerts to the *Loop* app.
-Unlike traditional CGMs that require frequent sensor changes, Eversense reduces insertion frequency but requires weekly fingerstick calibrations.
+The *Eversense* sensor is implanted under the skin. A removable transmitter worn on the skin above it sends readings to the *Loop* app. You change sensors less often than with other CGMs, but *Eversense* needs weekly fingerstick calibrations.
 
+## CGMs Not Supported in the *Loop* App
 
-## CGMs Not Supported in the *Loop* App 
-
-
-Currently, there are no solutions for *Guardian* CGM to be used directly with the *Loop* app, but some [Uploaders](https://nightscout.github.io/uploader/uploaders/) to Nightscout are available using an Android phone. The *Loop* app can use Nightscout as a CGM source.
+The *Loop* app cannot read *Guardian* CGMs directly. Some [Uploaders](https://nightscout.github.io/uploader/uploaders/) can send *Guardian* readings to *Nightscout* from an Android phone, and the *Loop* app can use *Nightscout* as a CGM.
 
 ## Next Step
 
-If your compatible pump is *Medtronic* or *Omnipod Eros* (Classic)
-
-* Next step is to [Order a RileyLink Compatible Device](rileylink.md)
-
-If your compatible pump is Omnipod 5, Omnipod DASH, Medtrum, Dana or Tandem Mobi
-
-* You do not need a RileyLink compatible device
-* Next step is to enroll in the [Apple Developer Program](apple-developer.md)
+* Omnipod Eros or older *Medtronic MiniMed* pump: [Order a RileyLink Compatible Device](rileylink.md)
+* Any other compatible pump: go to the [Apple Developer Program](apple-developer.md)

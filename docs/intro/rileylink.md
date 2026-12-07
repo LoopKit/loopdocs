@@ -1,43 +1,30 @@
 ## Order a RileyLink Compatible Device
 
-**Not needed for any pump that supports direct Bluetooth BLE commands: Omnipod 5, Omnipod DASH, Medtrum, Dana or Tandem Mobi**
-
-**Required when using an older Medtronic pump or Omnipod Eros pods**
-
-!!! info "Time Estimate"
-    - 0 minutes if you plan to use a pump that supports direct BLE communication - you don't need one
-    - 15-20 minutes to read about RileyLink compatible devices
-    - 15 minutes to order a device
+**Only needed for Omnipod Eros Pods and older *Medtronic MiniMed* pumps.** All other compatible pumps talk to the iPhone directly with Bluetooth; skip to [Apple Developer Program](apple-developer.md).
 
 !!! abstract "Summary"
-    - Decide what kind of RileyLink compatible device to buy
-    - Order your compatible device
+    - Decide which RileyLink compatible device to buy
+    - Order it now; shipping takes time
+    - Expect about $150 per device; a spare is recommended
 
 !!! question "FAQs"
-    - **What is a RileyLink Compatible Device?** RileyLink refers to both the communication protocol and the name of the original device. Community members have created [RileyLink Compatible Devices](rileylink.md#rileylink-compatible-devices) that use the RileyLink protocol. All these devices can be used interchangeably with the *Loop* app to support Eros and Medtronic use.
-    - **Do I have to buy one?** These are open-source hardware devices, but it takes special skills to build them yourself. It is recommended you buy one (or two) if you require it. At the current time, new OrangeLink and EmaLink devices are available for purchase. Used devices are often available on this Facebook Group: [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/). **Not needed for Omnipod 5, Omnipod DASH, Medtrum, Dana or Tandem Mobi**
-    - **"What happens if I lose my RileyLink compatible device or walk away from it?"** Within a half hour, your pump returns to the normal scheduled basal rate
-    - **"Can I swap out RileyLink compatible devices at any time?"** Yes, you can. You do not need to start a new pod or rebuild the *Loop* app. Tap on the pump menu in settings to search for new devices. You can swap between compatible devices.
-    - **"How close does the RileyLink compatible device need to be to me? Do I have to carry it with me?"** See [RileyLink Compatible Device Range](../faqs/rileylink-faqs.md#range){: target="_blank" }.
-
+    - **"What is a RileyLink compatible device?"** RileyLink is both the name of the original device and the protocol it uses. Community members have made other [RileyLink Compatible Devices](#rileylink-compatible-devices) that use the same protocol. The *Loop* app works with any of them.
+    - **"Do I have to buy one?"** These are open-source hardware, but building one takes special skills. Buy one, or two. New OrangeLink and EmaLink devices are available. Used devices are often offered in the [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/) Facebook group.
+    - **"What happens if I lose my RileyLink compatible device or walk away from it?"** Within half an hour, your pump returns to your scheduled basal rate.
+    - **"Can I swap RileyLink compatible devices at any time?"** Yes. You do not need a new Pod or a new build. Tap the pump in the *Loop* app's settings to search for devices.
+    - **"How close does it need to be? Do I have to carry it?"** See [RileyLink Compatible Device Range](../faqs/rileylink-faqs.md#range){: target="_blank" }.
 
 ## What is a RileyLink Compatible Device
 
-The RileyLink compatible device is required to allow your phone to talk to compatible *Medtronic* and *Omnipod Eros* pumps. **It is not needed for Omnipod 5, Omnipod DASH, Medtrum, Dana or Tandem Mobi.**
-
-!!! abstract "Details for RileyLink"
-    The RileyLink compatible device is an open-source hardware device that can bridge Bluetooth Low Energy (BLE) to the radio-frequency wireless communication used by compatible *Medtronic* and *Omnipod Eros* pumps.
+A RileyLink compatible device lets your phone talk to Omnipod Eros Pods and older *Medtronic MiniMed* pumps. It bridges Bluetooth Low Energy (BLE) from the phone to the radio used by these pumps.
 
 ![Omnipod Eros or Medtronic pump communicating through RileyLink to phone running Loop app](img/rileylink-comm-pod-mmt.svg){width="600"}
-
 
 ## RileyLink Compatible Devices
 
 The RileyLink protocol defines a specific Bluetooth interface and way of opening a Sub-GHz radio channel to pumps. All RileyLink compatible devices follow the RileyLink protocol.
 
-> Many Omnipod users have switched to DASH or Omnipod 5 and no longer need a RileyLink device, so the demand is significantly less than it used to be. You can still buy the devices, but there are fewer options.
-
-There are several options. Whichever you choose, have the correct charger and cables or batteries handy and add spare compatible supplies to your diabetes go-bag.
+Most Omnipod users have moved to DASH or Omnipod 5, so there are fewer devices to choose from than there used to be. Whichever you choose, have the correct charger and cables or batteries handy and add spare compatible supplies to your diabetes go-bag.
 
 - A [Comparison Chart](https://getrileylink.org/rileylink-compatible-hardware-comparison-chart) is provided by the GetRileyLink organization for all the RileyLink compatible devices listed below
 - RileyLink
@@ -70,7 +57,7 @@ Sections of interest include:
 
 ## Waiting for your RileyLink Compatible Device
 
-While you are waiting for the RileyLink compatible device to arrive, you can proceed with these build directions and can try one of the [Simulated Loop](../version/simulator.md){: target="_blank" } options. After that, unless you are using pump that communicates directly with Bluetooth, you'll have to wait for your device.
+While you wait, you can build the *Loop* app and try it with a [Simulator](../version/simulator.md){: target="_blank" }. You need the device before you can add your pump.
 
 Enough people use open-source systems (Loop, Trio and AAPS) that you might be able to find someone local to loan you their spare.
 

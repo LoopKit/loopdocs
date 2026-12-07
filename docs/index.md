@@ -17,7 +17,7 @@ The *Loop* app is an automated insulin delivery app that you build and run on an
     * You choose your CGM and pump
 * You choose how the app runs:
     * <code>Closed Loop</code>: the app predicts your glucose and adjusts insulin for you
-    * <code>Open Loop</code>: the app makes recommendations that you manually decide whether to accept; use it to learn the app, and test settings.
+    * <code>Open Loop</code>: the app does not adjust insulin by itself; it recommends a bolus when you enter a meal or tap the bolus button, and you decide whether to give it. Use it to learn the app and test your settings.
 
 ### What is&nbsp;_<span translate="no">Loop</span>_&nbsp;Video
 
@@ -34,24 +34,22 @@ The *Loop* app may suit you if you:
 * Like to make a note of your meals
     * *Loop* only needs an estimate of meal size
     * It recommends a bolus which you can accept or modify
-    * With every glucose reading from your CGM, *Loop* updates that recommendation to increase or decrease the insulin it automatically delivers
+    * In <code>Closed Loop</code>, with every glucose reading from your CGM, *Loop* updates its prediction and increases or decreases the insulin it delivers automatically
 
 The *Loop* app is one of several automated insulin delivery (AID) systems. Compare it with the others before you start:
 
 * **Commercial systems**, such as Omnipod 5 or Tandem Control-IQ, are approved by regulators and supported by the manufacturer. You do not build anything, but you have fewer choices of settings and devices.
 * **Trio** is another open-source app that you build for iPhone. It uses a different algorithm, based on OpenAPS, with more settings to adjust. See the [Trio documentation](https://triodocs.org){: target="_blank" }.
-* **AAPS** is an open-source system for Android phones. It also uses a different algorithm, based on OpenAPS. See the [AAPS documentation](https://androidaps.readthedocs.io/en/latest/){: target="_blank" }.
+* **AAPS** is an open-source system for Android phones. It also uses a different algorithm, based on OpenAPS. See the [AndroidAPS documentation](https://androidaps.readthedocs.io/en/latest/){: target="_blank" }.
 
 ## What are my next steps?
 
-This site shows you, step by step, how to [**build**](intro/requirements.md){: target="_blank" }, [**set up**](setup/overview.md){: target="_blank" } and [**operate**](operation/loop/open-loop.md){: target="_blank" } the *Loop* app. You do not need a technical background.
+1. **Learn about the app first.** Read the [Intro](intro/overview-intro.md){: target="_blank" } pages to check what you need. Then read [Set Up](setup/overview.md){: target="_blank" } and [Operate](operation/loop/open-loop.md){: target="_blank" } to learn how the *Loop* app works and what it asks of you.
+1. **Then build the app.** *LoopDocs* gives you **step-by-step directions** for building. You do not need a technical background. Choose one way to build:
+    * With a [browser](browser/bb-overview.md){: target="_blank" } on any computer or tablet; the app installs on your iPhone with *TestFlight*
+    * With an **up-to-date** [*Mac*](build/overview.md){: target="_blank" }; the app installs directly on your iPhone
 
-You can build the app two ways:
-
-* With a [browser](browser/bb-overview.md){: target="_blank" } on any computer or tablet; the app installs on your iPhone with *TestFlight*
-* With an **up-to-date** [*Mac*](build/overview.md){: target="_blank" }; the app installs directly on your iPhone
-
-Read this site before you start, and come back to it often. Expect to test and adjust your settings. If you get stuck, ask the volunteer community, and tell us which page confused you.
+Come back to *LoopDocs* often. Expect to test and adjust your settings. If you get stuck, [ask the volunteer community](intro/loopdocs-how-to.md), and [tell us](faqs/improve-loopdocs.md) which page confused you.
 
 > Building your own app does not mean doing it alone!
 
@@ -66,14 +64,14 @@ Once you use the app, follow at least one support group for important updates.
 
     === "Loop 4"
 
-        *Loop* 4 is development code for experienced users who follow zulipchat. Before you build it, read [Status for `dev` Branch](version/development.md#status-for-dev-branch).
+        *Loop* 4 is development code for experienced users who follow *Loop Zulipchat*. Before you build it, read [Status for `dev` Branch](version/development.md#status-for-dev-branch).
 
 ## Important Disclaimer
 
 Talk with your health care professional about your diabetes management.
 
-* The *Loop* app is open-source software used by many people. No government agency has approved it for therapy.
-* **You take full responsibility for building and running this system and do so at your own risk.**
+* The *Loop* app is an open-source project used by many and supported by the diabetes community. Open-source automated insulin delivery is recognized by an [international consensus statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC8720075/) for health care professionals and by the [American Diabetes Association Standards of Care](https://doi.org/10.2337/dc26-S007), which advise health care professionals to support people who choose these systems and to help tune their settings.
+* You take full responsibility for building and running this system and do so at your own risk.
 
 ## Volunteer Community
 

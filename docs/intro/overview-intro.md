@@ -3,21 +3,26 @@
 
 ## How *LoopDocs* is Organized
 
-The tabs across the top of each page (or the menu on a phone) are in the order you use them: check the requirements in Intro, build the app, set it up, operate it, and troubleshoot. The Version, *Nightscout* and FAQs tabs hold reference information.
+The tabs across the top of each page (or the menu on a phone) are:
+
+* **Intro**: what you need before you start
+* **Set Up**, **Operate** and **Troubleshoot**: how to set up and use the *Loop* app, and what to do when something goes wrong
+* **Build with Browser** and **Build with *Mac***: two ways to build the app; pick one
+* **Version**, ***Nightscout*** and **FAQs**: reference information
+* **Translation**: read *LoopDocs* in another language
 
 ## How to Use *LoopDocs*
 
 ### Using Links
 
-* A link with an arrow pointing up and to the right opens in a new tab or window. For example, the [What is Loop?](https://youtu.be/64qhgnmkyAE) video opens on *YouTube*.
-* Other links open in the same tab. Use your browser's back button to return.
-* To open any link in a new tab, right-click it (Control-click on a *Mac* without a right button). On a phone, press and hold the link.
+* A link with an arrow pointing up and to the right opens in a new tab or window. It goes to another website or to another page in *LoopDocs*. For example, the [What is Loop?](https://youtu.be/64qhgnmkyAE) video opens on *YouTube*, and the [Glossary](../faqs/glossary.md){: target="_blank" } opens in a new tab.
+* A link without the arrow typically goes to another section of the same page, for example [Using Tooltips](#using-tooltips).
 
 ### Using Tooltips
 
 Words with a dashed underline have a definition. Hover over the word, or tap it on a phone, to see it. For example, Omnipod has a tooltip.
 
-Every definition is also in the [Glossary](../faqs/glossary.md).
+Every definition is also in the [Glossary](../faqs/glossary.md){: target="_blank" }.
 
 ### *Loop* 3 and *Loop* 4 Tabs
 
@@ -36,16 +41,10 @@ Type `loopdocs.org` or `looptips.org` in your browser to go to *LoopDocs* or *Lo
     * `p` for previous page
     * `s` for search
 
-* On a computer (window wider than 1220 pixels):
-    * The tabs across the top are the sections of *LoopDocs*
-    * The pages in the current tab are listed on the left
-    * The headings on the current page are listed on the right
-* On a phone or narrow window:
-    * Tap the menu icon (three lines) to see the tabs
-    * Tap a tab to see its pages; tap the back arrow to return to the tabs
-    * To see the headings on the current page, open the menu and tap the highlighted page
+On a computer, the pages in the current tab are listed on the left and the headings on the current page are on the right. On a phone, tap the menu icon (three lines) to see the tabs and pages.
 
 ### Website Search
 
-Most questions are already answered in *LoopDocs*. Tap the search icon (upper right), or type `s` on a computer, then type a word or phrase. As you type, matching pages are listed. Pick the one that answers your question.
-    <br/><br/>![example of using search](../img/new-look-search-example.png){width="600"}<br/>
+Many questions are already answered in *LoopDocs*. Tap the search icon (upper right), or type `s` on a computer, then type a word or phrase.
+
+![example of using search](../img/new-look-search-example.png){width="600"}
