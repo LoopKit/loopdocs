@@ -164,7 +164,7 @@ The `dev` branch brings in updates from the open-source part of *Tidepool Loop* 
 The document linked above does not include more recent updates which you find discussed in zulipchat and highlighted below. But the document does provides a solid basis for understanding the new features.
 
 !!! tip "Returning to Released Code"
-    You can go back from `dev` (*Loop* 4) to `main` by building over your existing app. You do not need to delete the app.
+    You can go back from `dev` to `main` by building over your existing app. You do not need to delete the app.
 
     * Your pump connection is kept, including your current Omnipod Pod or Medtrum Patch
         * Exception: Tandem Mobi is only supported in the `feat/tandem-next-dev` branch; if you build any other branch, *Loop* cannot control your Mobi pump
@@ -234,7 +234,7 @@ Eversense support was added to the released code, `main`, v3.14.2 or later.
 
 Dana support was added to the released code, `main`, v3.14.15 or later.
 
-* Dana is also in the `dev` branch (*Loop* 4), added on 06 December 2026 with [LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }
+* Dana is also in the `dev` branch, added on 06 December 2026 with [LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }
 
 * If you were building the `feat/all-managers` branch for Dana, switch to `main`; your pump connection is kept
 * For how the pump behaves during a bolus, see [Dana Pump Behavior During a Bolus](../pumps/dana.md#dana-pump-behavior-during-a-bolus){: target="_blank" }

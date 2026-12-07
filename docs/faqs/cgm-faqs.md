@@ -122,7 +122,7 @@ Loop 3.4.x and later enables the use of *Libre* sensors supported by [LibreTrans
 
 ### What about other *Libre* sensors?
 
-*Libre 3/3+* is currently available for testing in the `dev` branch (*Loop* 4); it is not yet part of the released version of Loop.
+*Libre 3/3+* is currently available for testing in the `dev` branch; it is not yet part of the released version of Loop.
 
 * See [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
@@ -160,7 +160,7 @@ Yes. The *Loop* app allows you to use Nightscout as a remote source for CGM data
 
 ## CGM Customization
 
-> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
+> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
 If you can connect your CGM directly to *Loop* that is preferred. You can customize the *Loop* app to interface with the open-source *xDrip4iOS* CGM app if you prefer.  You can use *xDrip4iOS* as a follower instead of a client to get some features from *xDrip4iOS* without any need to customize the *Loop* app.
 

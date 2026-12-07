@@ -354,7 +354,7 @@ The Medtronic status and commands available are shown in the [Pump Settings](../
 The Dana pumps work with the *Loop* app v3.14.15 and newer: Dana-i, Dana-i2 and DanaRS-v3.
 
 !!! note "*Loop* 4"
-    Dana was added to the `dev` branch (*Loop* 4) on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
+    Dana was added to the `dev` branch on 06 December 2026 ([LoopWorkspace PR 614](https://github.com/LoopKit/LoopWorkspace/pull/614){: target="_blank" }). The setup steps in this section apply to both *Loop* 3 and *Loop* 4. In *Loop* 4, Dana is listed under SOOIL in the pump chooser.
 
 ### Check Dana Pump Version
 

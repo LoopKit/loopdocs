@@ -17,7 +17,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G7 or ONE+](#dexcom-g7-or-one)
         * [Libre](#libre) **(v3.4 or newer)**
             * Only some Libre sensors are supported; some have encryption that blocks use with open-source apps
-            * Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
+            * Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
         * [Eversense E3/365](#eversense-e3365) **v3.14.2 or newer**
     * CGMs that require active internet (WiFi or Cell)
         * [*Dexcom Share*](#dexcom-share-as-a-cgm)
@@ -186,9 +186,9 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 * Libre 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
 * European Libre 2/2+ can be used directly or via transmitter
 * American Libre 2 is not supported
-* Libre 3/3 Plus is not supported by the released version of *Loop*, but is being tested in the `dev` branch (*Loop* 4)
+* Libre 3/3 Plus is not supported by the released version of *Loop*, but is being tested in the `dev` branch
 
-> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4) for experienced users
+> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
 !!! tip "Connecting to Libre"
     The first reading for a new sensor will often take 2-4 minutes. This is due to some technicalities on how the Libre sensor announces its presence via Bluetooth.

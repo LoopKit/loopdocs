@@ -68,7 +68,7 @@ Versions before Loop v3.14.2 used the older repositories of OmniKit or OmniBLE, 
 
 Users do not need this but developers may find this helpful.
 
-**NOTE: the OmnipodKit `main` branch is not being updated at this time; OS-AID should point to the OmnipodKit `dev` branch. The *Loop* `dev` branch (*Loop* 4) uses the OmnipodKit `next-dev` branch.**
+**NOTE: the OmnipodKit `main` branch is not being updated at this time; OS-AID should point to the OmnipodKit `dev` branch. The *Loop* `dev` branch uses the OmnipodKit `next-dev` branch.**
 
 Recent changes to OmnipodKit `dev`. Please do not use OmnipodKit `main` branch.
 
