@@ -58,7 +58,15 @@ Read this site before you start, and come back to it often. Expect to test and a
 Once you use the app, follow at least one support group for important updates.
 
 !!! info "Coming Next: *Loop* 4"
-    The next major version of the *Loop* app is being tested in the `next-dev` branch. Where the steps differ, some pages show *Loop* 3 and *Loop* 4 tabs. See [Status for `next-dev` Branch](version/development.md#status-for-next-dev-branch).
+    The next major version of the *Loop* app is being tested in the `dev` branch. Where the steps differ, some pages show *Loop* 3 and *Loop* 4 tabs. Pick a tab here and *LoopDocs* shows that version on every page until you pick the other one.
+
+    === "Loop 3"
+
+        As a new user, you will probably start with *Loop* 3, the released version of the *Loop* app. Keep this tab selected.
+
+    === "Loop 4"
+
+        *Loop* 4 is development code for experienced users who follow zulipchat. Before you build it, read [Status for `dev` Branch](version/development.md#status-for-dev-branch).
 
 ## Important Disclaimer
 

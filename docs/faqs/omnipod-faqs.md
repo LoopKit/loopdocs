@@ -56,7 +56,7 @@ The table below references which *Loop* version is associated with which Bluetoo
 | Loop Version | Branch | OmnipodKit BLE Method<br>- status | Supports |
 |:--|:--|:--|:--|
 | v3.14.15<br>v3.14.14 | `main`<br>- current release | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced<br>- Pod setup recovers after lost communication | Classic, DASH, Omnipod 5 |
-| v3.15.2 | `next-dev` | *eager-connect*<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
+| v3.17.0 | `dev`<br>- *Loop* 4 development | *eager-connect*<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
 | v3.14.13<br>v3.14.12<br>v3.14.11 | - previous releases | *eager-connect*<br>- multiple fixes<br>- iPhone 16/17e connect delay improved & frequency of 203 reduced | Classic, DASH, Omnipod 5 |
 | v3.14.9<br>v3.14.8 | - previous releases| *eager-connect*<br>- iPhone 16/17e connect delay improved but frequency of 203 increased compared to v3.14.7<br>- very slow to offer to Discard pod<br>- issues fixed with v3.14.11, please update | Classic, DASH, Omnipod 5 |
 | v3.14.7 | - previous release| *ble-heartbeat*<br>- iPhone 16/17e + Atlas DASH needs Pod Keep Alive | Classic, DASH, Omnipod 5 |
@@ -68,7 +68,7 @@ Versions before Loop v3.14.2 used the older repositories of OmniKit or OmniBLE, 
 
 Users do not need this but developers may find this helpful.
 
-**NOTE: the OmnipodKit `main` branch is not being updated at this time; OS-AID (other than Loop next-dev) should point to the OmnipodKit `dev` branch.**
+**NOTE: the OmnipodKit `main` branch is not being updated at this time; OS-AID should point to the OmnipodKit `dev` branch. The *Loop* `dev` branch uses the OmnipodKit `next-dev` branch.**
 
 Recent changes to OmnipodKit `dev`. Please do not use OmnipodKit `main` branch.
 

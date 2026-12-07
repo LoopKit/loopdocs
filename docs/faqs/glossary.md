@@ -144,7 +144,7 @@ When Google Translate is selected:
 
 **<span translate="no">Loop 3</span>**&nbsp; (Loop 3): Loop version 3.x, the released version of the Loop app
 
-**<span translate="no">Loop 4</span>**&nbsp; (Loop 4): the next major version of the Loop app, being tested in the next-dev branch
+**<span translate="no">Loop 4</span>**&nbsp; (Loop 4): the next major version of the Loop app, being tested in the dev branch
 
 **<span translate="no">Loop Cycle</span>**&nbsp; (Loop Cycle): typically 5 minutes: new CGM reading, prediction update, pump update and, if in Closed Loop, dosing update if needed
 
