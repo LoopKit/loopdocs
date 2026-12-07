@@ -295,23 +295,27 @@ One of the biggest things is that you can [Switch Pod Type](../pumps/omnipod.md#
 
 On 06 December 2026, the `next-dev` branch was renamed to `dev` and the old `dev` branch was archived as `dev-3.14`. These are the last updates to `next-dev` and the first to the new `dev`.
 
-| Date | PR | Summary |
-|:--|:-:|:--|
-| 04 Dec 2026 | [608](https://github.com/LoopKit/LoopWorkspace/pull/608) | Update G7SensorKit: rescan after a 2-second wait, the same change as in v3.14.15 ([G7SensorKit PR 149](https://github.com/LoopKit/G7SensorKit/pull/149))<br>Update GlookoService: send insulin for pumps that give no serial number, such as Medtrum<br>Update CGMBLEKit: calibration state 18 is a temporary sensor issue ([CGMBLEKit PR 233](https://github.com/LoopKit/CGMBLEKit/pull/233))<br>Update Loop: presets fixes for training text, the 110% example and time-in-range colors ([Loop PR 2708](https://github.com/LoopKit/Loop/pull/2708))<br>Update OmnipodKit: Omnipod 5 reset fault decoding, setup recovery after lost communication, translations ([OmnipodKit PR 232](https://github.com/loopandlearn/OmnipodKit/pull/232)) |
-| 05 Dec 2026 | [610](https://github.com/LoopKit/LoopWorkspace/pull/610) | Merge the old `dev` into `next-dev` before the rename: GitHub Actions updates (Xcode 27.1 build, certificate setup checks) and the Loop, LoopKit, CGMBLEKit, LibreTransmitter, LoopSupport and MinimedKit updates from the *Loop* 3 releases |
-| 06 Dec 2026 | [609](https://github.com/LoopKit/LoopWorkspace/pull/609) | Update GlookoService: a refused entry no longer holds up the rest<br>Update OmnipodKit: record the resume when recovering an unacknowledged resume ([OmnipodKit PR 235](https://github.com/loopandlearn/OmnipodKit/pull/235))<br>Update TidepoolService: upload pump events in batches of 1000 ([TidepoolService PR 54](https://github.com/LoopKit/TidepoolService/pull/54)) |
-| 06 Dec 2026 | [612](https://github.com/LoopKit/LoopWorkspace/pull/612) | Point branch references at `dev` after the rename |
-| 06 Dec 2026 | [613](https://github.com/LoopKit/LoopWorkspace/pull/613) | Bump version to 3.17.0 (59)<br>Update LoopKit: swipe to dismiss settings cards, picker values fit their width ([LoopKit PR 712](https://github.com/LoopKit/LoopKit/pull/712), [PR 713](https://github.com/LoopKit/LoopKit/pull/713))<br>Update GlookoService: sign in to accounts with two-step verification |
-| 06 Dec 2026 | [614](https://github.com/LoopKit/LoopWorkspace/pull/614) | Bring `dev` up to date with the v3.14.15 release and add Dana support<br>Add the DanaKit submodule on its `loop-dev` branch, which builds with *Loop* 4 and includes the fix for overlapping Bluetooth requests ([DanaKit PR 63](https://github.com/bastiaanv/DanaKit/pull/63))<br>Add DanaKit tests and translation scripts |
+??? abstract "PRs for the last `next-dev` and first `dev` updates (click to open)"
+
+    | Date | PR | Summary |
+    |:--|:-:|:--|
+    | 04 Dec 2026 | [608](https://github.com/LoopKit/LoopWorkspace/pull/608) | Update G7SensorKit: rescan after a 2-second wait, the same change as in v3.14.15 ([G7SensorKit PR 149](https://github.com/LoopKit/G7SensorKit/pull/149))<br>Update GlookoService: send insulin for pumps that give no serial number, such as Medtrum<br>Update CGMBLEKit: calibration state 18 is a temporary sensor issue ([CGMBLEKit PR 233](https://github.com/LoopKit/CGMBLEKit/pull/233))<br>Update Loop: presets fixes for training text, the 110% example and time-in-range colors ([Loop PR 2708](https://github.com/LoopKit/Loop/pull/2708))<br>Update OmnipodKit: Omnipod 5 reset fault decoding, setup recovery after lost communication, translations ([OmnipodKit PR 232](https://github.com/loopandlearn/OmnipodKit/pull/232)) |
+    | 05 Dec 2026 | [610](https://github.com/LoopKit/LoopWorkspace/pull/610) | Merge the old `dev` into `next-dev` before the rename: GitHub Actions updates (Xcode 27.1 build, certificate setup checks) and the Loop, LoopKit, CGMBLEKit, LibreTransmitter, LoopSupport and MinimedKit updates from the *Loop* 3 releases |
+    | 06 Dec 2026 | [609](https://github.com/LoopKit/LoopWorkspace/pull/609) | Update GlookoService: a refused entry no longer holds up the rest<br>Update OmnipodKit: record the resume when recovering an unacknowledged resume ([OmnipodKit PR 235](https://github.com/loopandlearn/OmnipodKit/pull/235))<br>Update TidepoolService: upload pump events in batches of 1000 ([TidepoolService PR 54](https://github.com/LoopKit/TidepoolService/pull/54)) |
+    | 06 Dec 2026 | [612](https://github.com/LoopKit/LoopWorkspace/pull/612) | Point branch references at `dev` after the rename |
+    | 06 Dec 2026 | [613](https://github.com/LoopKit/LoopWorkspace/pull/613) | Bump version to 3.17.0 (59)<br>Update LoopKit: swipe to dismiss settings cards, picker values fit their width ([LoopKit PR 712](https://github.com/LoopKit/LoopKit/pull/712), [PR 713](https://github.com/LoopKit/LoopKit/pull/713))<br>Update GlookoService: sign in to accounts with two-step verification |
+    | 06 Dec 2026 | [614](https://github.com/LoopKit/LoopWorkspace/pull/614) | Bring `dev` up to date with the v3.14.15 release and add Dana support<br>Add the DanaKit submodule on its `loop-dev` branch, which builds with *Loop* 4 and includes the fix for overlapping Bluetooth requests ([DanaKit PR 63](https://github.com/bastiaanv/DanaKit/pull/63))<br>Add DanaKit tests and translation scripts |
 
 ### Detailed updates from v3.14.14 to v3.14.15
 
 This release was made directly to `main` with [LoopWorkspace PR 607](https://github.com/LoopKit/LoopWorkspace/pull/607).
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 04 Dec 2026 | 2 | Update G7SensorKit to `c2d3c0a`: rescan after a 2-second wait instead of a start-delay reconnect ([G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148))<br>Bump version to 3.14.15 |
-| 05 Dec 2026 | 1 | Add the DanaKit submodule to add Dana support (same content as `feat/all-managers`)<br>DanaKit on `loop-3-dev` includes: save pump state when a dose has no insulin type, fix a crash during bolus progress, send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests ([DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72), [PR 73](https://github.com/bastiaanv/DanaKit/pull/73), [PR 74](https://github.com/bastiaanv/DanaKit/pull/74))<br>Update Scripts: add DanaKit to the translation and fork scripts |
+??? abstract "Updates from v3.14.14 to v3.14.15 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 04 Dec 2026 | 2 | Update G7SensorKit to `c2d3c0a`: rescan after a 2-second wait instead of a start-delay reconnect ([G7SensorKit PR 148](https://github.com/LoopKit/G7SensorKit/pull/148))<br>Bump version to 3.14.15 |
+    | 05 Dec 2026 | 1 | Add the DanaKit submodule to add Dana support (same content as `feat/all-managers`)<br>DanaKit on `loop-3-dev` includes: save pump state when a dose has no insulin type, fix a crash during bolus progress, send exact bolus and basal amounts, clear disconnect alerts on reconnect, handle overlapping connection requests ([DanaKit PR 72](https://github.com/bastiaanv/DanaKit/pull/72), [PR 73](https://github.com/bastiaanv/DanaKit/pull/73), [PR 74](https://github.com/bastiaanv/DanaKit/pull/74))<br>Update Scripts: add DanaKit to the translation and fork scripts |
 
 The old `dev` branch was not brought into alignment with `main` at v3.14.15 before it was archived as `dev-3.14`.
 
@@ -319,12 +323,14 @@ The old `dev` branch was not brought into alignment with `main` at v3.14.15 befo
 
 This was a hotfix release made directly to `main` with [LoopWorkspace PR 600](https://github.com/LoopKit/LoopWorkspace/pull/600).
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 29 Nov 2026 | 7 | Update G7SensorKit to `305a891`: control responses before authentication, read every backfill record ([G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121), [PR 122](https://github.com/LoopKit/G7SensorKit/pull/122))<br>Update TrueTime.swift to `a9fee6a`: NTP round-trip timeout, crash fix, iOS 15.0 deployment target ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6), [PR 4](https://github.com/LoopKit/TrueTime.swift/pull/4))<br>Update MedtrumKit to `a191a1f`: connect rework, suspended status, dose floor, base serial QR scan ([MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206), [PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220), [PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222), [PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223))<br>Bump version to 3.14.14<br>Update OmnipodKit to `4f59a04`: test only ([OmnipodKit PR 227](https://github.com/loopandlearn/OmnipodKit/pull/227))<br>Update LibreTransmitter to `23df4dd`: Libre 2 EU pairing for 303 serials ([LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68))<br>Update EversenseKit to `7b9a571`: report the actual alarm instead of weekly calibration ([EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72)) |
-| 30 Nov 2026 | 1 | Update OmnipodKit to `f586724`: Pod setup recovery after lost communication, O5 reset fault decoding ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231), [PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229)) |
-| 01 Dec 2026 | 5 | Update CGMBLEKit to `fadca5c`: "Temporary sensor issue" for calibration state 18 ([CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229))<br>Update G7SensorKit to `bc547f3`: G7 reconnect fixes from `next-dev` ([G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))<br>Update MedtrumKit to `558dd81`: keep a delivered bolus when a second one is sent ([MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221))<br>Update MinimedKit to `2187ed2`: read the RileyLink battery level on every refresh ([MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42))<br>Update translations for LoopSupport, MedtrumKit and OmnipodKit ([LoopSupport PR 51](https://github.com/LoopKit/LoopSupport/pull/51), [MedtrumKit PR 228](https://github.com/jbr7rr/MedtrumKit/pull/228), [OmnipodKit PR 233](https://github.com/loopandlearn/OmnipodKit/pull/233)) |
-| 03 Dec 2026 | 1 | Update G7SensorKit to `eead4fe`: stop identify links from making iOS pair with a new sensor ([G7SensorKit PR 146](https://github.com/LoopKit/G7SensorKit/pull/146)) |
+??? abstract "Updates from v3.14.13 to v3.14.14 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 29 Nov 2026 | 7 | Update G7SensorKit to `305a891`: control responses before authentication, read every backfill record ([G7SensorKit PR 121](https://github.com/LoopKit/G7SensorKit/pull/121), [PR 122](https://github.com/LoopKit/G7SensorKit/pull/122))<br>Update TrueTime.swift to `a9fee6a`: NTP round-trip timeout, crash fix, iOS 15.0 deployment target ([TrueTime PR 5](https://github.com/LoopKit/TrueTime.swift/pull/5), [PR 6](https://github.com/LoopKit/TrueTime.swift/pull/6), [PR 4](https://github.com/LoopKit/TrueTime.swift/pull/4))<br>Update MedtrumKit to `a191a1f`: connect rework, suspended status, dose floor, base serial QR scan ([MedtrumKit PR 206](https://github.com/jbr7rr/MedtrumKit/pull/206), [PR 220](https://github.com/jbr7rr/MedtrumKit/pull/220), [PR 222](https://github.com/jbr7rr/MedtrumKit/pull/222), [PR 223](https://github.com/jbr7rr/MedtrumKit/pull/223))<br>Bump version to 3.14.14<br>Update OmnipodKit to `4f59a04`: test only ([OmnipodKit PR 227](https://github.com/loopandlearn/OmnipodKit/pull/227))<br>Update LibreTransmitter to `23df4dd`: Libre 2 EU pairing for 303 serials ([LibreTransmitter PR 68](https://github.com/LoopKit/LibreTransmitter/pull/68))<br>Update EversenseKit to `7b9a571`: report the actual alarm instead of weekly calibration ([EversenseKit PR 72](https://github.com/bastiaanv/EversenseKit/pull/72)) |
+    | 30 Nov 2026 | 1 | Update OmnipodKit to `f586724`: Pod setup recovery after lost communication, O5 reset fault decoding ([OmnipodKit PR 231](https://github.com/loopandlearn/OmnipodKit/pull/231), [PR 229](https://github.com/loopandlearn/OmnipodKit/pull/229)) |
+    | 01 Dec 2026 | 5 | Update CGMBLEKit to `fadca5c`: "Temporary sensor issue" for calibration state 18 ([CGMBLEKit PR 229](https://github.com/LoopKit/CGMBLEKit/pull/229))<br>Update G7SensorKit to `bc547f3`: G7 reconnect fixes from `next-dev` ([G7SensorKit PR 143](https://github.com/LoopKit/G7SensorKit/pull/143))<br>Update MedtrumKit to `558dd81`: keep a delivered bolus when a second one is sent ([MedtrumKit PR 221](https://github.com/jbr7rr/MedtrumKit/pull/221))<br>Update MinimedKit to `2187ed2`: read the RileyLink battery level on every refresh ([MinimedKit PR 42](https://github.com/LoopKit/MinimedKit/pull/42))<br>Update translations for LoopSupport, MedtrumKit and OmnipodKit ([LoopSupport PR 51](https://github.com/LoopKit/LoopSupport/pull/51), [MedtrumKit PR 228](https://github.com/jbr7rr/MedtrumKit/pull/228), [OmnipodKit PR 233](https://github.com/loopandlearn/OmnipodKit/pull/233)) |
+    | 03 Dec 2026 | 1 | Update G7SensorKit to `eead4fe`: stop identify links from making iOS pair with a new sensor ([G7SensorKit PR 146](https://github.com/LoopKit/G7SensorKit/pull/146)) |
 
 [LoopWorkspace PR 606](https://github.com/LoopKit/LoopWorkspace/pull/606) brought the `dev` branch into alignment with `main` at v3.14.14 on 03 Dec 2026.
 
@@ -332,9 +338,11 @@ This was a hotfix release made directly to `main` with [LoopWorkspace PR 600](ht
 
 This was a hotfix release made directly to `main` with [LoopWorkspace PR 588](https://github.com/LoopKit/LoopWorkspace/pull/588).
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 13 Nov 2026 | 3 | Update G7SensorKit to `a03a295`: revert the reconnect with a start delay from v3.14.12 ([G7SensorKit PR 120](https://github.com/LoopKit/G7SensorKit/pull/120), reverting [G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109))<br>Bump version to 3.14.13 |
+??? abstract "Updates from v3.14.12 to v3.14.13 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 13 Nov 2026 | 3 | Update G7SensorKit to `a03a295`: revert the reconnect with a start delay from v3.14.12 ([G7SensorKit PR 120](https://github.com/LoopKit/G7SensorKit/pull/120), reverting [G7SensorKit PR 109](https://github.com/LoopKit/G7SensorKit/pull/109))<br>Bump version to 3.14.13 |
 
 The `dev` branch was brought into alignment with `main` with [LoopWorkspace PR 589](https://github.com/LoopKit/LoopWorkspace/pull/589). The code in `dev` is identical to the released code.
 
@@ -342,14 +350,16 @@ The `dev` branch was brought into alignment with `main` with [LoopWorkspace PR 5
 
 #### Summary of updates while preparing for v3.14.12
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 06 Nov 2026 | 2 | Create Certificates fails with a clear message when Match rejects the stored certificate and no renewal will run<br>the error points at deleting Match-Secrets ([LoopWorkspace PR 573](https://github.com/LoopKit/LoopWorkspace/pull/573)) |
-| 09 Nov 2026 | 1 | Bump version to 3.14.12 ([LoopWorkspace PR 578](https://github.com/LoopKit/LoopWorkspace/pull/578)) |
-| 10 Nov 2026 | 1 | Build with Xcode 27.1 in GitHub Actions, so the app runs full screen on the iPhone Duo inner display ([LoopWorkspace PR 567](https://github.com/LoopKit/LoopWorkspace/pull/567)) |
-| 10 Nov 2026 | 1 | Update EversenseKit, G7SensorKit, Loop, LoopKit, MedtrumKit and OmnipodKit ([LoopWorkspace PR 580](https://github.com/LoopKit/LoopWorkspace/pull/580))<br>G7: reconnect with a start delay to fix multi-hour background gaps<br>Loop: status screen layout for iPhone Duo inner display<br>OmnipodKit: fix a crash from a replaced Pod connection; record a bolus cut short by a Pod fault<br>see [v3.14.12 Highlights](releases.md#v31412-highlights){: target="_blank" } for the full list |
-| 10 Nov 2026 | 1 | Restore the weekly schedule to `4. Build Loop`, phase out `4. Build Loop Auto`, skip the fastlane update check ([LoopWorkspace PR 581](https://github.com/LoopKit/LoopWorkspace/pull/581)) |
-| 11 Nov 2026 | 1 | Update translations from lokalise for EversenseKit, Loop, LoopKit, LoopSupport, MedtrumKit, MinimedKit and OmnipodKit, including updated Czech strings ([LoopWorkspace PR 582](https://github.com/LoopKit/LoopWorkspace/pull/582)) |
+??? abstract "Updates while preparing for v3.14.12 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 06 Nov 2026 | 2 | Create Certificates fails with a clear message when Match rejects the stored certificate and no renewal will run<br>the error points at deleting Match-Secrets ([LoopWorkspace PR 573](https://github.com/LoopKit/LoopWorkspace/pull/573)) |
+    | 09 Nov 2026 | 1 | Bump version to 3.14.12 ([LoopWorkspace PR 578](https://github.com/LoopKit/LoopWorkspace/pull/578)) |
+    | 10 Nov 2026 | 1 | Build with Xcode 27.1 in GitHub Actions, so the app runs full screen on the iPhone Duo inner display ([LoopWorkspace PR 567](https://github.com/LoopKit/LoopWorkspace/pull/567)) |
+    | 10 Nov 2026 | 1 | Update EversenseKit, G7SensorKit, Loop, LoopKit, MedtrumKit and OmnipodKit ([LoopWorkspace PR 580](https://github.com/LoopKit/LoopWorkspace/pull/580))<br>G7: reconnect with a start delay to fix multi-hour background gaps<br>Loop: status screen layout for iPhone Duo inner display<br>OmnipodKit: fix a crash from a replaced Pod connection; record a bolus cut short by a Pod fault<br>see [v3.14.12 Highlights](releases.md#v31412-highlights){: target="_blank" } for the full list |
+    | 10 Nov 2026 | 1 | Restore the weekly schedule to `4. Build Loop`, phase out `4. Build Loop Auto`, skip the fastlane update check ([LoopWorkspace PR 581](https://github.com/LoopKit/LoopWorkspace/pull/581)) |
+    | 11 Nov 2026 | 1 | Update translations from lokalise for EversenseKit, Loop, LoopKit, LoopSupport, MedtrumKit, MinimedKit and OmnipodKit, including updated Czech strings ([LoopWorkspace PR 582](https://github.com/LoopKit/LoopWorkspace/pull/582)) |
 
 The `dev` branch was merged into `main` for the release with [LoopWorkspace PR 584](https://github.com/LoopKit/LoopWorkspace/pull/584). The released code is identical to `dev` commit `a31d16c`.
 
@@ -361,24 +371,28 @@ These updates were made in-place to the `dev` branch so there is not a single PR
 
 #### Summary of updates while preparing for v3.14.11
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 11 Oct 2026 | 2 | Increment version number to v3.14.10 |
-| 12 Oct 2026 | 1 | Update support files for automated testing with CircleCI |
-| 12 Oct 2026 | 1 | Update OmnipodKit to bring in 3 fixes:<br>1. Deactivate Fix: Shorten time from 4 to less than 1 minute before  offering to Discard Pod in case of signal loss and update messages<br>2. Trio Eros Fix: Enable clean deletion of pump manager with Eros Pods<br>3. Alert Fix: automatic retry to clear Pod Beeping alerts if initial acknowledgement to pod was missed |
-| 14 Oct 2026 | 1 | Update OmnipodKit: <br>reduce the likelihood of 203 Faults for the combination of iPhone 16/17e Plus Atlas<br>see [Update to `eager-connect` for iPhone 16/17e Plus Atlas](#update-to-eager-connect-for-iphone-1617e-plus-atlas) |
-| 15 Oct 2026 | 1 | update LoopKit: share the Core Data model used by next-dev<br>- maintains next-dev information if user transitions to and from dev branch |
-| 17 Oct 2026 | 1 | Update LoopSupport: send analytics to ingest.loopkit.org<br>maintain our own storage prior to using Amplitude for analysis |
-| 21 Oct 2026 | 7 | Update EversenseKit, Loop, LoopKit, LoopOnboarding, LoopSupport, OmnipodKit<br>minimum deployment is iOS 17.6<br>implement Report a Problem method<br>update Pod Keep Alive language for OmnipodKit<br>fix certification issue for Eversense |
-| 22 Oct 2026 | 4 | Enable user to view the Diagnostic Report before sharing it<br>update translations<br>Bump version to 3.14.11 in preparation for release<br>modify translation flags |
+??? abstract "Updates to `dev` while preparing for v3.14.11 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 11 Oct 2026 | 2 | Increment version number to v3.14.10 |
+    | 12 Oct 2026 | 1 | Update support files for automated testing with CircleCI |
+    | 12 Oct 2026 | 1 | Update OmnipodKit to bring in 3 fixes:<br>1. Deactivate Fix: Shorten time from 4 to less than 1 minute before  offering to Discard Pod in case of signal loss and update messages<br>2. Trio Eros Fix: Enable clean deletion of pump manager with Eros Pods<br>3. Alert Fix: automatic retry to clear Pod Beeping alerts if initial acknowledgement to pod was missed |
+    | 14 Oct 2026 | 1 | Update OmnipodKit: <br>reduce the likelihood of 203 Faults for the combination of iPhone 16/17e Plus Atlas<br>see [Update to `eager-connect` for iPhone 16/17e Plus Atlas](#update-to-eager-connect-for-iphone-1617e-plus-atlas) |
+    | 15 Oct 2026 | 1 | update LoopKit: share the Core Data model used by next-dev<br>- maintains next-dev information if user transitions to and from dev branch |
+    | 17 Oct 2026 | 1 | Update LoopSupport: send analytics to ingest.loopkit.org<br>maintain our own storage prior to using Amplitude for analysis |
+    | 21 Oct 2026 | 7 | Update EversenseKit, Loop, LoopKit, LoopOnboarding, LoopSupport, OmnipodKit<br>minimum deployment is iOS 17.6<br>implement Report a Problem method<br>update Pod Keep Alive language for OmnipodKit<br>fix certification issue for Eversense |
+    | 22 Oct 2026 | 4 | Enable user to view the Diagnostic Report before sharing it<br>update translations<br>Bump version to 3.14.11 in preparation for release<br>modify translation flags |
 
 At this point, all commits were made to the `release/v3.14.11` branch. This was merged into `main` for the release.
 
-| Date | # of commits | Summary |
-|:--|:-:|:--|
-| 22 Oct 2026 | 2 | Bump version to 3.14.11 in preparation for release<br>modify translation flags |
-| 23 Oct 2026 | 1 | Update README |
-| 24 Oct 2026 | 1 | Restore the Loop Report name as the subject when sharing the Diagnostic Report via email |
+??? abstract "Updates to `release/v3.14.11` (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 22 Oct 2026 | 2 | Bump version to 3.14.11 in preparation for release<br>modify translation flags |
+    | 23 Oct 2026 | 1 | Update README |
+    | 24 Oct 2026 | 1 | Restore the Loop Report name as the subject when sharing the Diagnostic Report via email |
 
 Refer to [LoopWorkspace dev branch commit history](https://github.com/LoopKit/LoopWorkspace/commits/dev/) for all commits.
 

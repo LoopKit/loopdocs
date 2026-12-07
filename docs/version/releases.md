@@ -425,13 +425,15 @@ Addition details for the update from v3.14.7 to v3.14.8 can be seen in [PR 497](
 
 The detailed list of updates from v3.14.2 to v3.14.7 are found in the table of PRs below. Most users do not need this level of detail.
 
-| Interim Version | PR |
-|:--|:--|
-| dev 3.14.3 | [PR 459](https://github.com/LoopKit/LoopWorkspace/pull/459)|
-| dev 3.14.4 | [PR 469](https://github.com/LoopKit/LoopWorkspace/pull/469)|
-| dev 3.14.5 | [PR 488](https://github.com/LoopKit/LoopWorkspace/pull/488)|
-| dev 3.14.6 | [PR 493](https://github.com/LoopKit/LoopWorkspace/pull/493)|
-| dev 3.14.7 | [PR 496](https://github.com/LoopKit/LoopWorkspace/pull/496)|
+??? abstract "PRs from v3.14.2 to v3.14.7 (click to open)"
+
+    | Interim Version | PR |
+    |:--|:--|
+    | dev 3.14.3 | [PR 459](https://github.com/LoopKit/LoopWorkspace/pull/459)|
+    | dev 3.14.4 | [PR 469](https://github.com/LoopKit/LoopWorkspace/pull/469)|
+    | dev 3.14.5 | [PR 488](https://github.com/LoopKit/LoopWorkspace/pull/488)|
+    | dev 3.14.6 | [PR 493](https://github.com/LoopKit/LoopWorkspace/pull/493)|
+    | dev 3.14.7 | [PR 496](https://github.com/LoopKit/LoopWorkspace/pull/496)|
 
 - - -
 
@@ -807,21 +809,25 @@ These maintenance changes do not affect the functioning of the *Loop* app but do
 
 These are changes in response to feature requests (`Loop Issues`) that were implemented in the noted submodule. The LoopWorkspace respository was subsequently updated to include the feature.
 
-| Loop Issue | Submodule Updated | PR in Submodule | Request | Modification |
-|:--|:--|:--|:--|:--|
-| [2168](https://github.com/LoopKit/Loop/issues/2168) | Loop | [2300](https://github.com/LoopKit/Loop/pull/2300) | Request for message change helpful for little loopers with multiple caregivers; avoid double carbohydrate entry | Change button label to `Save Carbs & Deliver` |
+??? abstract "Feature updates in v3.6.x (click to open)"
+
+    | Loop Issue | Submodule Updated | PR in Submodule | Request | Modification |
+    |:--|:--|:--|:--|:--|
+    | [2168](https://github.com/LoopKit/Loop/issues/2168) | Loop | [2300](https://github.com/LoopKit/Loop/pull/2300) | Request for message change helpful for little loopers with multiple caregivers; avoid double carbohydrate entry | Change button label to `Save Carbs & Deliver` |
 
 ##### Bug Fixes
 
 These are fixes in response to specific bug reports (`Loop Issues`) that were implemented in the noted submodule. The LoopWorkspace respository was subsequently updated to include the bug fix.
 
-| Loop Issue | Submodule Updated | PR in Submodule | Description of bug that is fixed |
-|:--|:--|:--|:--|
-| [2159](https://github.com/LoopKit/Loop/issues/2159) | Loop | [2163](https://github.com/LoopKit/Loop/pull/2163) | Glucose change graph 'predicted' effects are inconsistent at different times or between orientations |
-| [2196](https://github.com/LoopKit/Loop/issues/2196) | Loop | [2295](https://github.com/LoopKit/Loop/pull/2295) | Bolus progress can display a stale total delivery value (UI bug only) |
-| [2265](https://github.com/LoopKit/Loop/issues/2265) | G7SensorKit | [34](https://github.com/LoopKit/G7SensorKit/pull/34) | No G7 CGM Updates - Loop Failure |
-| [2291](https://github.com/LoopKit/Loop/issues/2291) | G7SensorKit | [35](https://github.com/LoopKit/G7SensorKit/pull/35) | Backfill from G7 Created Bad Data |
-| N/A | Loop | [2297](https://github.com/LoopKit/Loop/pull/2297) | Fix display glitch for Algorithm Experiment selections |
+??? abstract "Bug fixes in v3.6.x (click to open)"
+
+    | Loop Issue | Submodule Updated | PR in Submodule | Description of bug that is fixed |
+    |:--|:--|:--|:--|
+    | [2159](https://github.com/LoopKit/Loop/issues/2159) | Loop | [2163](https://github.com/LoopKit/Loop/pull/2163) | Glucose change graph 'predicted' effects are inconsistent at different times or between orientations |
+    | [2196](https://github.com/LoopKit/Loop/issues/2196) | Loop | [2295](https://github.com/LoopKit/Loop/pull/2295) | Bolus progress can display a stale total delivery value (UI bug only) |
+    | [2265](https://github.com/LoopKit/Loop/issues/2265) | G7SensorKit | [34](https://github.com/LoopKit/G7SensorKit/pull/34) | No G7 CGM Updates - Loop Failure |
+    | [2291](https://github.com/LoopKit/Loop/issues/2291) | G7SensorKit | [35](https://github.com/LoopKit/G7SensorKit/pull/35) | Backfill from G7 Created Bad Data |
+    | N/A | Loop | [2297](https://github.com/LoopKit/Loop/pull/2297) | Fix display glitch for Algorithm Experiment selections |
 
 ##### OmniBLE and OmniKit Updates
 
