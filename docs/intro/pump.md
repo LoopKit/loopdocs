@@ -5,7 +5,7 @@
     - Medtrum Nano users: both 200 U and 300 U patches are supported
     - Medtronic users: 10 minutes to put a battery in and look at model and firmware
     - Dana users: the Dana-i, Dana-i2 and DanaRS-v3 are supported with v3.14.15 or newer
-    - Tandem Mobi users: you must be willing to build a feature branch based on *Loop* 4 development code and follow the open beta on zulipchat
+    - Tandem Mobi users: you must be willing to build the `dev` branch (*Loop* 4 development code) and follow the open beta on zulipchat
 
 !!! abstract "Summary"
     - If you use [Omnipod](#omnipod-pumps) - your pump is supported

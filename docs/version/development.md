@@ -87,7 +87,7 @@ The table below lists active branches.
 
 Tandem Mobi support is in open beta in the `dev` branch. It was added on 06 December 2026 with [LoopWorkspace PR 615](https://github.com/LoopKit/LoopWorkspace/pull/615){: target="_blank" }.
 
-* Build the `dev` branch; see [How to Build Feature Branches](#how-to-build-feature-branches)
+* Build the `dev` branch; see [Build with Browser: `dev`](../browser/build-dev-browser.md){: target="_blank" } or [Build with Mac: `dev`](../build/build-dev-mac.md){: target="_blank" }
 * Read [Status for `dev` Branch](#status-for-dev-branch) before you build: `dev` is *Loop* 4 development code with changes beyond Tandem support
 * If you were building `feat/tandem-next-dev`, switch to `dev`: the `feat/tandem-next-dev` branch is no longer updated
     * Build `dev` over your existing app; your Tandem Mobi connection and configuration are kept
