@@ -276,7 +276,7 @@ If a new release is announced at [Current Release](../version/releases.md#curren
 
 > When `Loop 3.14.12` was released, the schedule moved back to the `build_loop.yml` file. Only if you added customizations to the `build_loop_auto.yml` file, copy them into `build_loop.yml`. This is a one-time action, only needed for the *Loop* app. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
-> In the `dev` branch (*Loop* 4), the schedule moved again, to the new `Weekly Build` action, and `build_loop_auto.yml` (`zzz Phasing Out`) was removed. See [Build `dev` with Browser: One-Time Changes](build-dev-browser.md#one-time-changes){: target="_blank" }.
+> In the `dev` branch (*Loop* 4), the automatic build moved again, to a new action called `Weekly Build`, and the `zzz Phasing Out` action (the `build_loop_auto.yml` file) was removed. See [Build `dev` with Browser: One-Time Changes](build-dev-browser.md#one-time-changes){: target="_blank" }.
 
 > Check out the [Ahead and Behind](#ahead-and-behind) instructions.
 

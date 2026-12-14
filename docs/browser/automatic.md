@@ -14,7 +14,7 @@ The instructions provided for building with a browser include settings to automa
         * Keep your Apple Developer account active
         * Install updates from TestFlight when ready
         * **Note:** Starting May 2025, you may need to [manually trigger builds](automatic.md#manual-action-for-automatic-build){: target="_blank" } every 60 days
-        * We recommend a monthly calendar reminder to kick off the manual build so you always have a build availble in *TestFlight*
+        * We recommend a monthly calendar reminder to kick off the manual build so you always have a build available in *TestFlight*
 
         Some people are still getting automatic builds because GitHub does not disable the `Build Loop` action. If you are one of the lucky ones, please check to make sure you continue to get automatic builds.
 
@@ -26,8 +26,8 @@ The instructions provided for building with a browser include settings to automa
 
     * `Weekly Build` is scheduled for every Saturday at 03:17 UTC (Friday evening in the US)
         * *GitHub* often starts scheduled actions many hours late; with this time, the build still runs on the weekend, when build computers are easier to get
-    * `Weekly Build` runs `4. Build Loop` inside its own run
-        * The weekly runs show up under `Weekly Build` in your Actions list, not under `4. Build Loop`
+    * `Weekly Build` starts `4. Build Loop` for you
+        * You find these weekly runs under `Weekly Build` in your Actions list, not under `4. Build Loop`
     * *GitHub* may still show `4. Build Loop` as disabled; that no longer matters
         * You do not need to enable `4. Build Loop` for automatic builds
         * You can still start `4. Build Loop` by hand at any time; see [What Manual Action is Required?](#what-manual-action-is-required)
@@ -35,14 +35,14 @@ The instructions provided for building with a browser include settings to automa
     ![the Actions list with Weekly Build, and 4. Build Loop shown as disabled](img/weekly-build-workflows.png){width="300"}
     {align="center"}
 
-    * The schedule comes from your default branch
-        * You get `Weekly Build` only if `dev` is your default branch; see [Build `dev` with Browser: Automatic Update & Build](build-dev-browser.md#automatic-update-build){: target="_blank" }
+    * This only works if `dev` is your default branch (the branch your fork shows first)
+        * If `main` is still your default branch, `Weekly Build` does not run; see [Build `dev` with Browser: Automatic Update & Build](build-dev-browser.md#automatic-update-build){: target="_blank" }
 
-    `Weekly Build` decides whether to build, the same way `4. Build Loop` did:
+    Each Saturday, `Weekly Build` decides whether to build:
 
-    * If there are updates to your branch, your fork is updated and a new build is uploaded to *TestFlight*
-    * If there are no updates, it builds only in the second week of the month (days 8 to 14, UTC): this is the monthly build
-    * Otherwise, the run cancels itself and shows a grey stop sign; this is expected, not an error
+    * If the `dev` branch has new code, your fork gets it and a new build goes to *TestFlight*
+    * If there is no new code, it still builds on the second Saturday of the month, so *TestFlight* always has a recent build
+    * Any other Saturday, the run stops itself and shows a grey stop sign; this is normal, not an error
 
     !!! tip "Check *TestFlight* Each Month"
         Check that *TestFlight* has a new build of the *Loop* app after the second Saturday of the month. If it does not, look at the `Weekly Build` runs in your Actions list.
@@ -132,7 +132,7 @@ Unless the `Build Loop` action is disabled, the automatic build process checks o
     ![start Weekly Build by hand with manual selected](img/weekly-build-run-manual.png){width="250"}
     {align="center"}
 
-    The action named `zzz Phasing Out` is gone in the `dev` branch. If you added customization lines to that file, they need to be in `build_loop.yml`.
+    The action named `zzz Phasing Out` (the `build_loop_auto.yml` file) is gone in the `dev` branch. Most people never changed it, so there is nothing to do. If you added customization lines to that file, move them to `build_loop.yml`.
 
 > Builds in *TestFlight* are good for 90 days before they [expire](../operation/features/notifications.md#loop-app-expiration-notification){: target="_blank" }.
 
@@ -279,29 +279,33 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
 
     --8<-- "includes/loop4-dev-note.md"
 
-    In the `dev` branch, `4. Build Loop` checks certificates only when it needs to. A normal run has just two jobs, `Check status` and `Build`, so it needs only one build computer (*macOS* runner) instead of three. During US business hours, *GitHub* often has no free build computer, so fewer jobs means fewer failed builds.
+    In the `dev` branch, you do not need to do anything new. `4. Build Loop` now looks at your certificates only when a build needs it.
 
-    * The build starts right away, using the certificate and profiles saved in your `Match-Secrets` repository
-    * If the build cannot get its certificate or profiles, the same job then:
-        * creates a new `Distribution` certificate if the one in `Match-Secrets` is missing, plus any missing profiles (the same steps as `3. Create Certificates`)
-        * checks whether a valid `Distribution` certificate is left
-        * if none is left and `ENABLE_NUKE_CERTS` is `true`, clears the old signing credentials (`nuke`) and creates new ones
-        * builds again
-    * If the build fails while compiling or signing, the job fixes only an expired or missing certificate, then builds again; any other build error ends the run
-    * If the build fails before it reaches the certificate step, a job named `Validate secrets after a failed build` runs and tells you which secret has a problem
-    * `Check status` checks your `Match-Secrets` repository on every run
-        * If it is missing, a new private `Match-Secrets` repository is created for you
-        * If it is public, the run stops with an error; make it private (or delete it) and run the action again
+    A normal run has just two jobs, `Check status` and `Build`. That needs one build computer (*macOS* runner) instead of three. During US business hours, *GitHub* often has no free build computer, so fewer jobs means fewer failed builds.
 
-    The steps listed as skipped in a normal run, such as `Check certificates after a failed build` and `Build again after fixing certificates`, are expected: they run only when the first build fails.
+    Here is what happens:
 
-    `ENABLE_NUKE_CERTS` works as before: without it, an expired certificate is not replaced and the build stops with the error `No valid distribution certificate found`.
+    * The build starts right away, using the certificate saved in your `Match-Secrets` repository
+    * If the build fails because of the certificate, the same job fixes it and builds again:
+        * It creates whatever is missing, the same way `3. Create Certificates` does
+        * If your certificate has expired and `ENABLE_NUKE_CERTS` is `true`, it clears the old certificate (`nuke`) and makes a new one
+    * If the build fails for another reason, the run ends with an error
+        * If the problem is one of your secrets, a job named `Validate secrets after a failed build` runs and tells you which secret to fix
+    * Every run also checks your `Match-Secrets` repository
+        * If you do not have one yet, it is created for you, as a private repository
+        * If yours is public, the run stops with an error; make it private (or delete it) and run the action again
+
+    In a normal run, some steps are shown as skipped, such as `Check certificates after a failed build` and `Build again after fixing certificates`. That is expected: they run only when the first build fails.
+
+    `ENABLE_NUKE_CERTS` works as before: if it is not set to `true`, an expired certificate is not replaced and the build stops with the error `No valid distribution certificate found`.
 
     ??? abstract "Force New Certificates (rarely needed, click to open)"
-        If a mentor asks you to replace your certificates even though they have not expired, add the variable `FORCE_NUKE_CERTS` with the value `true`, the same way you added [`ENABLE_NUKE_CERTS`](prepare-fork.md#add-variable){: target="_blank" }. Then run `4. Build Loop`. The certificates are cleared and recreated before the build.
+        Only do this if a mentor asks you to. It replaces your certificate even though it has not expired.
 
-        * Remove `FORCE_NUKE_CERTS` (or set it to `false`) right after that build
-        * While it is `true`, every build, including each `Weekly Build`, revokes your `Distribution` certificate and makes a new one
+        Add the variable `FORCE_NUKE_CERTS` with the value `true`, the same way you added [`ENABLE_NUKE_CERTS`](prepare-fork.md#add-variable){: target="_blank" }. Then run `4. Build Loop`. It clears your certificates and makes new ones before it builds.
+
+        * Remove `FORCE_NUKE_CERTS` (or set it to `false`) as soon as that build finishes
+        * If you leave it set to `true`, every build, including each `Weekly Build`, throws away your certificate and makes a new one
         * The next app you build that does not renew certificates automatically needs `3. Create Certificates` first
 
     You can still run `3. Create Certificates` by hand. It works as before.
@@ -449,6 +453,6 @@ What if I decide I don't want the automatic building feature?
 * If you are taking a break from Loop and want to stop monthly Build emails, consider disabling actions for the `Build Loop` action for your app.
     * [GitHub Directions to Disable and Enable a Workflow](https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow)
     * It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient
-    * In the `dev` branch, disable `Weekly Build` instead: `Weekly Build` still runs `4. Build Loop` when `4. Build Loop` is disabled
+    * In the `dev` branch, disable `Weekly Build` instead; disabling `4. Build Loop` does not stop `Weekly Build` from building
 
 * If you are done with Loop, you can delete the whole repository; but you should be sure about this because you'll need to start over with [Configure to use Browser](bb-overview.md#step-by-step-build-process) to restore ability to build Loop with GitHub.
