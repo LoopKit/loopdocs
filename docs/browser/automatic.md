@@ -129,10 +129,8 @@ Unless the `Build Loop` action is disabled, the automatic build process checks o
     * A build you start by hand always builds, even when there are no updates
     * If you can, start it in the evening (US time) or on the weekend; during US business hours, *GitHub* often has no free build computer and the build fails with "The job was not acquired by Runner"
 
-    ![start Weekly Build by hand with manual selected](img/weekly-build-run-manual.png){width="350"}
+    ![start Weekly Build by hand with manual selected](img/weekly-build-run-manual.png){width="250"}
     {align="center"}
-
-    > In this graphic, the branch is a test branch; yours shows `dev`.
 
     The action named `zzz Phasing Out` is gone in the `dev` branch. If you added customization lines to that file, they need to be in `build_loop.yml`.
 
