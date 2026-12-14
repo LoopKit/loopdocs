@@ -84,6 +84,15 @@ Look in this section for one-time changes for building `dev` with a browser that
 
 No one-time changes are required. This assumes you built main after the release of 3.6.
 
+!!! info "Browser Build Changes in the `dev` Branch"
+    The `dev` branch changes how the build actions work. You do not need to do anything, but you will see these differences in your Actions list:
+
+    * A new action, `Weekly Build`, runs the automatic build every Saturday; see [Automatic Update & Build](#automatic-update-build)
+    * `4. Build Loop` no longer has its own schedule; start it by hand whenever you want a build
+    * A normal `4. Build Loop` run has just two jobs, `Check status` and `Build`
+        * Certificates are fixed only when a build fails because of them; see [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" } and pick the `Loop 4` tab
+    * The action named `zzz Phasing Out` (the `build_loop_auto.yml` file) is gone; most people never changed it, but if you added customization lines to that file, move them to `build_loop.yml`
+
 ### Build `Branch`
 
 > **We recommend most users leave their default branch as `main`.**
@@ -107,9 +116,15 @@ The [Automatic Update & Build](automatic.md){: target="_blank" } features are ap
 
 Most people should keep `main` as default and make a considered decision when to launch a manual build of the `dev` branch. At that time, it will automatically update to the latest `dev` commit unless you have modified your settings with special `Variables`: [Modify Automatic Building](automatic.md#modify-automatic-building){: target="_blank" }.
 
-> The automatic build actions should occur every Sunday. They do for all OS-AID apps except for *Loop*.  ([We do not know why.](https://github.com/orgs/community/discussions/181236)) 
+Your default branch is the branch your fork shows first. *GitHub* runs automatic builds only from that branch, so it decides which automatic build you get:
 
-> See [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
+* **Default branch is `main`:** the schedule in `4. Build Loop` on `main` is used, and *GitHub* often disables it; see [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
+    * When you build `dev` by hand, you still get the `dev` version of `4. Build Loop`, with its [new certificate handling](automatic.md#automatic-certificates){: target="_blank" }
+* **Default branch is `dev`:** the `Weekly Build` action runs every Saturday at 03:17 UTC and starts `4. Build Loop` for you
+    * It builds if `dev` has new code, and on the second Saturday of the month even without new code; any other Saturday the run stops itself (grey stop sign)
+    * It works even when *GitHub* shows `4. Build Loop` as disabled, so you do not need to enable `4. Build Loop`
+    * `Weekly Build` shows in your Actions list only when `dev` is your default branch
+    * See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab
 
 ## Change Default `Branch`
 

@@ -149,6 +149,9 @@ The document linked above does not include more recent updates which you find di
         * Only details added by *Loop* 4, such as when each reading was received, are dropped
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
 
+!!! tip "Browser Build in `dev`"
+    The `dev` branch has new build actions. The automatic build runs from a new action, `Weekly Build`, every Saturday, and `4. Build Loop` checks certificates only when a build needs it. See [Build `dev` with Browser: One-Time Changes](../browser/build-dev-browser.md#one-time-changes){: target="_blank" }.
+
 Please follow along in [zulipchat: Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663) 
 
 #### Preset Behavior in *Loop* 4
@@ -291,6 +294,9 @@ On 06 December 2026, the `next-dev` branch was renamed to `dev` and the old `dev
     | 06 Dec 2026 | [614](https://github.com/LoopKit/LoopWorkspace/pull/614) | Bring `dev` up to date with the v3.14.15 release and add Dana support<br>Add the DanaKit submodule on its `loop-dev` branch, which builds with *Loop* 4 and includes the fix for overlapping Bluetooth requests ([DanaKit PR 63](https://github.com/bastiaanv/DanaKit/pull/63))<br>Add DanaKit tests and translation scripts |
     | 06 Dec 2026 | [615](https://github.com/LoopKit/LoopWorkspace/pull/615) | Add the TandemKit submodule for Tandem Mobi support (open beta), on its `loop-dev` branch, which builds with *Loop* 4<br>Add TandemKit tests and translation scripts |
     | 07 Dec 2026 | [617](https://github.com/LoopKit/LoopWorkspace/pull/617) | Update MedtrumKit: bring in the Medtrum fixes already in `main`, including the connect rework, patch change handling, dose floor and QR scan of the base serial number ([MedtrumKit PR 15](https://github.com/LoopKit/MedtrumKit/pull/15)) |
+    | 09 Dec 2026 | [620](https://github.com/LoopKit/LoopWorkspace/pull/620) | Update Loop: share Therapy Settings as plain text, record the installed build in version history and dosing decisions, keep Live Activities across background relaunches, upload existing overrides and CGM events when a remote data service is added, and performance improvements ([Loop PR 2722](https://github.com/LoopKit/Loop/pull/2722), [PR 2686](https://github.com/LoopKit/Loop/pull/2686), [PR 2704](https://github.com/LoopKit/Loop/pull/2704), [PR 2713](https://github.com/LoopKit/Loop/pull/2713))<br>Update LoopKit: remote actions to switch, save and delete therapy profiles, dose syncing and chart label fixes, and performance improvements ([LoopKit PR 707](https://github.com/LoopKit/LoopKit/pull/707))<br>Update LoopAlgorithm: performance changes needed by Loop<br>Update NightscoutService: upload the build in devicestatus as `loop.build` ([NightscoutService PR 50](https://github.com/LoopKit/NightscoutService/pull/50))<br>Update LoopSupport: send version history with issue reports<br>Update TidepoolService: keep workout uploads and alert delays within Tidepool limits |
+    | 14 Dec 2026 | [625](https://github.com/LoopKit/LoopWorkspace/pull/625) | Update TandemKit: fix a Bluetooth data race ([TandemKit PR 687](https://github.com/jwoglom/TandemKit/pull/687), [PR 688](https://github.com/jwoglom/TandemKit/pull/688)) |
+    | 14 Dec 2026 | [622](https://github.com/LoopKit/LoopWorkspace/pull/622) | Update GitHub Actions: a new `Weekly Build` action runs every Saturday and calls `4. Build Loop`, certificates are checked only when a build needs them, and `zzz Phasing Out` is removed (see [Browser Build in `dev`](../browser/build-dev-browser.md#one-time-changes)) |
 
 ### Detailed updates from v3.14.14 to v3.14.15
 
