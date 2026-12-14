@@ -5466,6 +5466,10 @@
 <li>Build v3.14.12 or newer so the settings saved by <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4, including presets, are read correctly</li>
 </ul>
 </div>
+<div class="admonition tip">
+<p class="admonition-title">Browser Build in <code>dev</code></p>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> has new build actions. The automatic build runs from a new action, <code>Weekly Build</code>, every Saturday, and <code>4. Build Loop</code> checks certificates only when a build needs it. See <a href="../../browser/build-dev-browser/#one-time-changes" target="_blank">Build <code>dev</code> with Browser: One-Time Changes</a>.</p>
+</div>
 <p>Please follow along in <a href="https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663">zulipchat: <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> dev</a> </p>
 <h4 id="preset-behavior-in-loop-4">Preset Behavior in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4<a class="headerlink" href="#preset-behavior-in-loop-4" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> will eventually be released as <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> version 4. The preset (override) behavior is quite different than in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> versions 2 and 3.</p>
@@ -5639,6 +5643,21 @@
 <td style="text-align: left;">07 Dec 2026</td>
 <td style="text-align: center;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/617">617</a></td>
 <td style="text-align: left;">Update MedtrumKit: bring in the Medtrum fixes already in <code>main</code>, including the connect rework, patch change handling, dose floor and <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> scan of the base serial number (<a href="https://github.com/LoopKit/MedtrumKit/pull/15">MedtrumKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 15</a>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">09 Dec 2026</td>
+<td style="text-align: center;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/620">620</a></td>
+<td style="text-align: left;">Update <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>: share <abbr title="Basal Rates, ISF, CR, correction and safety ranges and delivery limits">Therapy Settings</abbr> as plain text, record the installed build in version history and dosing decisions, keep Live Activities across background relaunches, upload existing overrides and <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> events when a remote data service is added, and performance improvements (<a href="https://github.com/LoopKit/Loop/pull/2722"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2722</a>, <a href="https://github.com/LoopKit/Loop/pull/2686"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2686</a>, <a href="https://github.com/LoopKit/Loop/pull/2704"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2704</a>, <a href="https://github.com/LoopKit/Loop/pull/2713"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2713</a>)<br>Update LoopKit: remote actions to switch, save and delete therapy profiles, dose syncing and chart label fixes, and performance improvements (<a href="https://github.com/LoopKit/LoopKit/pull/707">LoopKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 707</a>)<br>Update LoopAlgorithm: performance changes needed by <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr><br>Update NightscoutService: upload the build in devicestatus as <code>loop.build</code> (<a href="https://github.com/LoopKit/NightscoutService/pull/50">NightscoutService <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 50</a>)<br>Update LoopSupport: send version history with issue reports<br>Update TidepoolService: keep workout uploads and alert delays within Tidepool limits</td>
+</tr>
+<tr>
+<td style="text-align: left;">14 Dec 2026</td>
+<td style="text-align: center;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/625">625</a></td>
+<td style="text-align: left;">Update TandemKit: fix a Bluetooth data race (<a href="https://github.com/jwoglom/TandemKit/pull/687">TandemKit <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 687</a>, <a href="https://github.com/jwoglom/TandemKit/pull/688"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 688</a>)</td>
+</tr>
+<tr>
+<td style="text-align: left;">14 Dec 2026</td>
+<td style="text-align: center;"><a href="https://github.com/LoopKit/LoopWorkspace/pull/622">622</a></td>
+<td style="text-align: left;">Update <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>: a new <code>Weekly Build</code> action runs every Saturday and calls <code>4. Build Loop</code>, certificates are checked only when a build needs them, and <code>zzz Phasing Out</code> is removed (see <a href="../../browser/build-dev-browser/#one-time-changes">Browser Build in <code>dev</code></a>)</td>
 </tr>
 </tbody>
 </table>

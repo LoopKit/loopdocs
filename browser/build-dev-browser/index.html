@@ -4768,6 +4768,19 @@
 <h3 id="one-time-changes">One-Time Changes<a class="headerlink" href="#one-time-changes" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Look in this section for one-time changes for building <code>dev</code> with a browser that require special, one-time actions.</p>
 <p>No one-time changes are required. This assumes you built main after the release of 3.6.</p>
+<div class="admonition info">
+<p class="admonition-title">Browser Build Changes in the <code>dev</code> Branch</p>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> changes how the build actions work. You do not need to do anything, but you will see these differences in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list:</p>
+<ul>
+<li>A new action, <code>Weekly Build</code>, runs the automatic build every Saturday; see <a href="#automatic-update-build">Automatic Update &amp; Build</a></li>
+<li><code>4. Build Loop</code> no longer has its own schedule; start it by hand whenever you want a build</li>
+<li>A normal <code>4. Build Loop</code> run has just two jobs, <code>Check status</code> and <code>Build</code><ul>
+<li>Certificates are fixed only when a build fails because of them; see <a href="../automatic/#automatic-certificates" target="_blank">Automatic Certificates</a> and pick the <code>Loop 4</code> tab</li>
+</ul>
+</li>
+<li>The action named <code>zzz Phasing Out</code> (the <code>build_loop_auto.yml</code> file) is gone; most people never changed it, but if you added customization lines to that file, move them to <code>build_loop.yml</code></li>
+</ul>
+</div>
 <h3 id="build-branch">Build <code>Branch</code><a class="headerlink" href="#build-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
 <blockquote>
 <p><strong>We recommend most users leave their default <abbr title="version of code within a single repository or workspace repository">branch</abbr> as <code>main</code>.</strong></p>
@@ -4786,10 +4799,20 @@
 <h2 id="automatic-update-build">Automatic Update &amp; Build<a class="headerlink" href="#automatic-update-build" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The <a href="../automatic/" target="_blank">Automatic Update &amp; Build</a> features are applied to the default <abbr title="version of code within a single repository or workspace repository">branch</abbr> of your <abbr title="contains project files and each file's revision history">repository</abbr>. Normally this is the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. If you are a developer or tester who wants the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> to be built automatically, you must configure it as your default <abbr title="version of code within a single repository or workspace repository">branch</abbr>. Be aware that for this situation, you will not get automatic updates of released code.</p>
 <p>Most people should keep <code>main</code> as default and make a considered decision when to launch a manual build of the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. At that time, it will automatically update to the latest <code>dev</code> <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> unless you have modified your settings with special <code>Variables</code>: <a href="../automatic/#modify-automatic-building" target="_blank">Modify Automatic Building</a>.</p>
-<blockquote>
-<p>The automatic build actions should occur every Sunday. They do for all <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> apps except for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>.  (<a href="https://github.com/orgs/community/discussions/181236">We do not know why.</a>) </p>
-<p>See <a href="../bb-errors/#manual-enable-for-build-action-may-be-required" target="_blank">Manual Enable for Build Action</a></p>
-</blockquote>
+<p>Your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is the <abbr title="version of code within a single repository or workspace repository">branch</abbr> your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> shows first. <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> runs automatic builds only from that <abbr title="version of code within a single repository or workspace repository">branch</abbr>, so it decides which automatic build you get:</p>
+<ul>
+<li><strong>Default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is <code>main</code>:</strong> the schedule in <code>4. Build Loop</code> on <code>main</code> is used, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> often disables it; see <a href="../bb-errors/#manual-enable-for-build-action-may-be-required" target="_blank">Manual Enable for Build Action</a><ul>
+<li>When you build <code>dev</code> by hand, you still get the <code>dev</code> version of <code>4. Build Loop</code>, with its <a href="../automatic/#automatic-certificates" target="_blank">new certificate handling</a></li>
+</ul>
+</li>
+<li><strong>Default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is <code>dev</code>:</strong> the <code>Weekly Build</code> action runs every Saturday at 03:17 <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr> and starts <code>4. Build Loop</code> for you<ul>
+<li>It builds if <code>dev</code> has new code, and on the second Saturday of the month even without new code; any other Saturday the run stops itself (grey stop sign)</li>
+<li>It works even when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> shows <code>4. Build Loop</code> as disabled, so you do not need to enable <code>4. Build Loop</code></li>
+<li><code>Weekly Build</code> shows in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list only when <code>dev</code> is your default <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
+<li>See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a> and pick the <code>Loop 4</code> tab</li>
+</ul>
+</li>
+</ul>
 <h2 id="change-default-branch">Change Default <code>Branch</code><a class="headerlink" href="#change-default-branch" title="Anchor link to this Header on this Page">&para;</a></h2>
 <blockquote>
 <p><strong>We recommend most users leave their default <abbr title="version of code within a single repository or workspace repository">branch</abbr> as <code>main</code>.</strong></p>

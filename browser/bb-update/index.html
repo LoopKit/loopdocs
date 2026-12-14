@@ -5272,6 +5272,7 @@ One Time: Complete the information for the Digital Service Act Compliance
 </li>
 <li>(3) If the action shows as disabled, click <code>Enable workflow</code>; otherwise skip this step<ul>
 <li>If you see <code>4. Build Loop Auto</code> or <code>4. Build Loop Manual</code>, your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> is older than v3.14.12: update to the latest version of <code>main</code> and return to actions</li>
+<li>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), you only need to enable <code>4. Build Loop</code> to start a build by hand; the automatic build runs from the <code>Weekly Build</code> action</li>
 </ul>
 </li>
 <li>(4) Look on the right and click <code>Run workflow</code> to  see the dropdown</li>
@@ -5284,6 +5285,7 @@ One Time: Complete the information for the Digital Service Act Compliance
 <p>If a new release is announced at <a href="../../version/releases/#current-release" target="_blank">Current Release</a>, look to see if there are instructions about extra steps required with the release. </p>
 <blockquote>
 <p>When <code>Loop 3.14.12</code> was released, the schedule moved back to the <code>build_loop.yml</code> file. Only if you added customizations to the <code>build_loop_auto.yml</code> file, copy them into <code>build_loop.yml</code>. This is a one-time action, only needed for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a>.</p>
+<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), the automatic build moved again, to a new action called <code>Weekly Build</code>, and the <code>zzz Phasing Out</code> action (the <code>build_loop_auto.yml</code> file) was removed. See <a href="../build-dev-browser/#one-time-changes" target="_blank">Build <code>dev</code> with Browser: One-Time Changes</a>.</p>
 <p>Check out the <a href="#ahead-and-behind">Ahead and Behind</a> instructions.</p>
 </blockquote>
 <p>If you are using the dev <abbr title="version of code within a single repository or workspace repository">branch</abbr>, the update steps are the same, but review information on this page: <a href="../build-dev-browser/" target="_blank">Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> dev with Browser</a>.</p>
