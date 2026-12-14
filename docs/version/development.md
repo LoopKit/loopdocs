@@ -149,6 +149,9 @@ The document linked above does not include more recent updates which you find di
         * Only details added by *Loop* 4, such as when each reading was received, are dropped
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
 
+!!! tip "Browser Build in `dev`"
+    The `dev` branch has new build actions. The automatic build runs from a new action, `Weekly Build`, every Saturday, and `4. Build Loop` checks certificates only when a build needs it. See [Build `dev` with Browser: One-Time Changes](../browser/build-dev-browser.md#one-time-changes){: target="_blank" }.
+
 Please follow along in [zulipchat: Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663) 
 
 #### Preset Behavior in *Loop* 4

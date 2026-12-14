@@ -171,6 +171,9 @@ The automatic build actions are scheduled every Sunday, but *GitHub* often disab
 
 If you previously disabled building manually, then follow the instructions [here](automatic.md#disable-automatic-actions) but select (rather than unselect) the workflow scope in order to enable automated builds.  
 
+!!! note "*Loop* 4"
+    In the `dev` branch, a separate action, `Weekly Build`, runs the automatic build every Saturday. It works even when *GitHub* shows `4. Build Loop` as disabled, so you do not need to enable `4. Build Loop` for automatic builds. You only need to enable it to start a build by hand from `4. Build Loop`. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
+
 
 ### Rebuild: Create Certificates Error
 
@@ -181,6 +184,9 @@ These should be a thing of the past - but you must do this step [Add Variable](p
 ### Rebuild: Build Error
 
 The Create Certificates Action is incorporated into the Build Action. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.
+
+!!! note "*Loop* 4"
+    In the `dev` branch, `4. Build Loop` builds first and checks certificates only if the build fails because of them. A failed first build followed by `Check certificates after a failed build` and a successful `Build again after fixing certificates` is a good result. See [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" } and pick the `Loop 4` tab.
 
 > Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.
 
@@ -252,6 +258,9 @@ This is an example of a message that is not terribly descriptive - which is why 
 If your certificates expired and you do not have the `ENABLE_NUKE_VARIABLE` configured, you might see this error when you try to build. It does not have a clear annotation. The error string starts with: `No code signing identity found and`. The phrase ends with `can not create a new one because you enabled readonly` but the `readonly` has backquotes around it. Sometimes, the phrase uses `cannot` and in other cases `can not`.
 
 Please follow the directions in [Revoke Distribution Certificate](#revoke-distribution-certificate) and build again.
+
+!!! note "*Loop* 4"
+    In the `dev` branch, if your certificate expired and `ENABLE_NUKE_CERTS` is not `true`, `4. Build Loop` stops with a clear message: `No valid distribution certificate found. Automated renewal of certificates was skipped because the repository variable ENABLE_NUKE_CERTS is not set to 'true'.` Follow [Add Variable](prepare-fork.md#add-variable){: target="_blank" } and build again.
 
 ![graphic showing missing distribution certificate](img/missing-distribution-certificate.png){width="800"}
 {align="center"}
@@ -335,6 +344,19 @@ Please do not remove an existing app if you have trouble building a different ap
 ## Action: `Validate Secrets` Errors
 
 For Version 3.4 and later - use [Examine Annotation](#examine-annotation) and read the annotation.
+
+!!! note "*Loop* 4"
+    In the `dev` branch, `4. Build Loop` no longer runs `Validate Secrets` before every build. If a build fails before it reaches the certificate step, a job named `Validate secrets after a failed build` runs the same checks. Read the annotation for that job.
+
+### `GH_PAT` Hourly Limit
+
+Your `GH_PAT` can use only a limited number of *GitHub* requests each hour (usually 5000). Every workflow, script or tool that uses the same *GitHub* account counts toward that limit. If they are used up, the `GH_PAT` check fails.
+
+* With *Loop* 3, the message wrongly says the `GH_PAT` could not connect and might have expired
+* In the `dev` branch (*Loop* 4), the message starts with `GitHub accepted the GH_PAT secret, but the GitHub account it belongs to has used up its hourly GitHub API allowance` and tells you when you can try again
+    * A similar message, `GitHub is temporarily limiting requests made with the GH_PAT secret`, means too many requests were made in a short time
+
+In either case, nothing is wrong with your secrets. Wait for the time given in the message (at most an hour), then run the action again.
 
 ## Action: `Add Identifiers` Errors
 
@@ -813,6 +835,9 @@ Run the Build action and a new Distribution Certificate will be created along wi
 
 * This is true for Loop, LoopCaregiver, LoopFollow and Trio if you have the ENABLE_NUKE_CERTS variable set to true
 
+!!! note "*Loop* 4"
+    In the `dev` branch, run `3. Create Certificates` first, then `4. Build Loop`. `4. Build Loop` only checks certificates when a build fails, and a build can still succeed with the certificate you just revoked, so the certificate would not be replaced. `3. Create Certificates` replaces it.
+
 !!! question "But my Build Action Failed Again"
     - [x] Make sure you deleted all the Distribution Certificates as directed above.
 
@@ -882,6 +907,8 @@ Your profiles will be displayed. Under the `Expiration` column, you might see an
     `Fastlane Match could not use the Distribution certificate in your Match-Secrets repository, and automated renewal will not run because another valid certificate exists.`
 
     In that case, deleting `Match-Secrets` and running the action again is the expected fix.
+
+    In the `dev` branch (*Loop* 4), `4. Build Loop` can stop with the same error, because it fixes certificates itself when a build fails.
 
 Make sure you really need to do this - please [ask a mentor for help](#where-to-get-help-with-browser-build).
 

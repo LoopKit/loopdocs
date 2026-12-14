@@ -8,6 +8,9 @@
 
 > * See [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
 
+!!! note "*Loop* 4"
+    In the `dev` branch, a separate action, `Weekly Build`, runs the automatic build every Saturday, even when *GitHub* shows `4. Build Loop` as disabled. Still check *TestFlight* each month. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
+
 It is recommended you manually install the new build using *TestFlight* at your convenience.
 
 After you [Build the *Loop* App](build-yml.md#build-the-loop-app){: target="_blank" } with a browser and you get the email that it is availble in *TestFlight*, you are ready to install on as many phones as you and your family members need.
@@ -82,6 +85,7 @@ What the automatic action does, when it is not disabled:
     * This is only for the `default` branch, typically `main`
 * Build the app at least once a month and upload it to *TestFlight*
 * For more information, see [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
+* In the `dev` branch (*Loop* 4), this is done by the `Weekly Build` action every Saturday
 
 Unless you make the recommended one-time change to [Disable Automatic Install from *TestFlight*](#disable-automatic-install-from-testflight), the default setting for each app found in *TestFlight* is to:
 

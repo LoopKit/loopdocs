@@ -261,6 +261,7 @@ Refer to graphic below as you follow the steps to build the *Loop* app. The numb
     * If using a mobile browser, be sure to use landscape mode to more closely match how *GitHub* looks on a computer.
 * (3) If the action shows as disabled, click `Enable workflow`; otherwise skip this step
     * If you see `4. Build Loop Auto` or `4. Build Loop Manual`, your fork is older than v3.14.12: update to the latest version of `main` and return to actions
+    * In the `dev` branch (*Loop* 4), you only need to enable `4. Build Loop` to start a build by hand; the automatic build runs from the `Weekly Build` action
 * (4) Look on the right and click `Run workflow` to  see the dropdown
 * (5) Click on the green `Run workflow` button in the dropdown
 * Wait ~25 min for the build to complete successfully
@@ -274,6 +275,8 @@ Refer to graphic below as you follow the steps to build the *Loop* app. The numb
 If a new release is announced at [Current Release](../version/releases.md#current-release){: target="_blank" }, look to see if there are instructions about extra steps required with the release. 
 
 > When `Loop 3.14.12` was released, the schedule moved back to the `build_loop.yml` file. Only if you added customizations to the `build_loop_auto.yml` file, copy them into `build_loop.yml`. This is a one-time action, only needed for the *Loop* app. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
+
+> In the `dev` branch (*Loop* 4), the schedule moved again, to the new `Weekly Build` action, and `build_loop_auto.yml` (`zzz Phasing Out`) was removed. See [Build `dev` with Browser: One-Time Changes](build-dev-browser.md#one-time-changes){: target="_blank" }.
 
 > Check out the [Ahead and Behind](#ahead-and-behind) instructions.
 
