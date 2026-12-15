@@ -95,7 +95,7 @@ Loopers can choose from multiple pumps and a simulator:
 
 You will see the welcome screen for `Omnipod`. When done reading, tap on the blue Continue button.
 
-![graphic showing the welcome screen for all omnipod types](img/pod-setup.png){width="250"}
+![graphic showing the Omnipod welcome screen](img/pod-setup.png){width="250"}
 {align="center"}
 
 
