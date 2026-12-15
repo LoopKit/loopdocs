@@ -1,8 +1,8 @@
-This page has detailed information about the *Loop* main screen: the Heads-Up Display, charts and toolbar. The icons and messages in the Heads-Up Display are explained on [Status Details](status-details.md).
+This page explains the *Loop* main screen: the Heads-Up Display, charts and toolbar. The icons and messages in the Heads-Up Display are explained on [Status Details](status-details.md).
 
 ## Main Loop Screen
 
-The main Loop screen contains a Heads-Up Display ([HUD](#heads-up-display)) at the top (when in portrait mode) with various charts in the middle and a toolbar at the bottom. As part of the HUD, important messages will appear in the [Status Row](status-details.md#hud-status-row) location.
+The main screen has a Heads-Up Display ([HUD](#heads-up-display)) at the top, charts in the middle and a toolbar at the bottom. Important messages appear in the HUD's [Status Row](status-details.md#hud-status-row).
 
 === "Loop 3"
 
@@ -49,50 +49,50 @@ The Heads-Up Display (HUD) shows 3 icons:
 * Middle: [Loop status](status-details.md#loop-status-icon)
 * Right: [Pump status](status-details.md#pump-status-icon)
 
-There is a `Status Row` underneath those three icons that is used to display bolus progress, some alerts and important messages. The `Status Row` is also a button that performs an action depending on the message.  These are described in the table in the [HUD Status Row](status-details.md#hud-status-row) section. The `Status Row` is only visible in portrait mode, so make sure to orient your device to look for these messages.
+Under the icons, the `Status Row` shows bolus progress, some alerts and other important messages. Tap it to act on the message; see [HUD Status Row](status-details.md#hud-status-row). The `Status Row` only shows in portrait, so hold your phone upright to see these messages.
 
 ## Charts
 
-There are several charts on the main screen to help you navigate and understand Loop.  Tapping on a chart on your phone opens up additional information.
+Each chart on the main screen helps you understand what *Loop* is doing. Tap a chart to see more.
 
 ### Glucose Chart
 
 ![Graph of Blood Glucose showing measured points and predicted dashed line](img/glucose_graph.jpg){width="400"}
 {align="center"}
 
-The Glucose Chart displays glucose values in your preferred units.
+The Glucose Chart shows your glucose readings and the *Loop* prediction in your chosen units.
 
 !!! info "mg/dL or mmol/L"
-    If your preferred glucose unit is not selected, follow these instructions to change [Glucose Units](onboarding.md#glucose-units).
+    To change units, see [Glucose Units](onboarding.md#glucose-units).
 
-The vertical scale is automatically adjusted by Loop to be as useful as possible while including the highest and lowest readings in the chart.
+*Loop* sets the vertical scale so the highest and lowest readings fit.
 
-The horizontal axis is set to go forward from the current time through your DIA (insulin duration), so you can see what Loop thinks glucose will be eventually. It then goes back in time as far as there is room, based upon the width in pixels of your screen. Note, if you turn your device to landscape mode you will have more screen real estate and thus will be able to see further back in time.
+The chart goes forward from now through your insulin duration, so you can see where *Loop* thinks your glucose will end up. It goes back in time as far as the screen allows; turn your phone sideways to see further back.
 
-The glucose [Correction Range](therapy-settings.md#correction-range) is shown as a blue bar on the glucose chart.  Single-value ranges (such as 100-100 mg/dL), will have a narrower blue bar.  When a temporary override range is enabled, a darker blue bar indicates the correction range during that override.
+Your [Correction Range](therapy-settings.md#correction-range) shows as a blue bar. A single-value range, such as 100-100 mg/dL, gives a narrower bar. When an override is on, a darker blue bar shows its correction range.
 
 !!! question "Why is my Prediction so High?"
-    New Loopers are often concerned when they bolus for a meal and Loop then reduces basal and predicts a high future glucose.
+    New Loopers are often worried when they bolus for a meal and *Loop* then lowers basal and predicts a high glucose.
 
-    That prediction is what would happen if Loop took no further action (or if you walked away from your phone). Loop suggests a bolus for that meal that keeps near-term glucose above your Glucose Safety Limit. As the food is absorbed and glucose rises, Loop will provide additional insulin. The automated part of this waits until your actual glucose is above the low-end of your correction range. But you can manually bolus earlier, or set an override for a few hours with a lower correction range.
+    That prediction shows what would happen if *Loop* took no further action. The recommended meal bolus keeps near-term glucose above your Glucose Safety Limit. As the food is absorbed and glucose rises, *Loop* gives more insulin once your glucose is above the low end of your correction range. You can also bolus earlier yourself, or set an override with a lower correction range for a few hours.
 
 !!! warning "Negative Glucose Prediction"
-    If you have a crazy negative glucose prediction - it is likely that you set an [Override](../operation/features/overrides.md#avoid-extreme-insulin-needs-setting){: target="_blank" } with a tiny Overall Insulin Needs percentage.
+    A very negative glucose prediction usually means an [Override](../operation/features/overrides.md#avoid-extreme-insulin-needs-setting){: target="_blank" } with a tiny Overall Insulin Needs percentage is on.
 
-    * Do not panic - this is a prediction only; not reality - follow the link above.
+    * Don't panic: it is only a prediction. Follow the link above.
 
-If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart described below.
+Tap the Glucose Chart to open the Predicted Glucose chart.
 
 #### Predicted Glucose Chart
 
 === "Loop 3"
 
-    The predicted glucose view is a great way to gain insight into the various components that are included in the *Loop* glucose prediction. The GIF below illustrates how the graph is changed by turning off one component of the prediction.
+    The Predicted Glucose chart shows the parts that make up the *Loop* prediction. The GIF below shows how the chart changes when you turn off one part.
 
     ![Tap Graph of Blood Glucose to reveal separate elements of prediction selectable to demonstrate effects](img/glucose_hidden.gif){width="250"}
     {align="center"}
 
-    Below the chart you will see an explanation of the variables Loop takes into account in predicting your future glucose value. For more information about each effect, click on one of the links below:
+    Below the chart is a list of the parts *Loop* uses to predict your glucose. For more about each one, follow these links:
 
     * [Carbohydrates](../operation/algorithm/prediction.md#carbohydrate-effect){: target="_blank" }
     * [Insulin](../operation/algorithm/prediction.md#insulin-effect){: target="_blank" }
@@ -100,7 +100,7 @@ If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart
     * [Integral Retrospective Correction](../operation/algorithm/prediction.md#integral-retrospective-correction-effect){: target="_blank" } (or [Retrospective Correction](../operation/algorithm/prediction.md#retrospective-correction-effect){: target="_blank" })
     * Suspension of Insulin Delivery
 
-    You can tap on any of the entries to see the effects of that component by looking at the dashed lines. The last item, Suspension of Insulin Delivery, is new and was added to assist people wondering how long can they safely delay changing a site or suspending a pump.
+    Tap any part to show its effect as a dashed line. Suspension of Insulin Delivery shows how long you could safely delay a site change or suspend your pump.
 
 === "Loop 4"
 
@@ -115,12 +115,12 @@ If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart
     * When the Guard + Runway Algorithm Experiment is on, this screen shows what it changed
 
 !!! note "Display Only"
-    These elements are not turned on and off in the Loop predictions. They just modify the graph so you can view the relative effects.
+    Tapping a part does not change the *Loop* prediction. It only changes the chart so you can compare the effects.
 
 !!! tip "Algorithm Experiments"
-    Algorithm Experiments is a feature added with version 3.4. One of the items available is Integral Retrospective Correction (IRC). When you have this enabled, the Predicted Glucose Chart displays the retrospective and integral retrospective components as shown on the graphic above. When this is disabled, (the default setting), only the retrospective component is calculated and used.
+    Integral Retrospective Correction (IRC) is one of the Algorithm Experiments. When it is on, the Predicted Glucose chart shows both the retrospective and integral retrospective parts, as in the picture above. When it is off (the default), only the retrospective part is used.
 
-    The example above illustrates a time when having IRC enabled helped Loop to "put on the breaks" earlier, leading to a soft landing in the target range. IRC is often advertised as helping "stuck on high", but can also assist when glucose is dropping faster than the model (without IRC) would expect.
+    The example above shows IRC helping *Loop* "put on the brakes" earlier, for a soft landing in the correction range. IRC is known for helping when you are stuck high, but it also helps when glucose drops faster than *Loop* expects.
 
 ### Active Insulin Chart
 
@@ -129,7 +129,7 @@ If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart
     ![Plot of insulin on board (IOB); active amount above or below basal using insulin type](img/active_insulin.jpg){width="400"}
     {align="center"}
 
-    The Active Insulin chart displays the total insulin contribution from both temp basals and boluses.
+    The Active Insulin chart shows active insulin from both temp basals and boluses.
 
 === "Loop 4"
 
@@ -142,19 +142,17 @@ If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart
     * The area below shows your active insulin (insulin on board) from temp basals and boluses
     * A line under the chart shows your last manual bolus, for example `Last Bolus: 2 U at 9:00 AM`
 
-Active IOB can be either positive or negative.  Negative IOB results from the suspension of normally scheduled basals.
+Active insulin (IOB) can be positive or negative. It goes negative when *Loop* delivers less than your scheduled basal.
 
-The active insulin displayed in the upper right corner of the chart updates as soon as Loop issues a command to your pump.
+The number in the upper right corner of the chart updates as soon as *Loop* sends a command to your pump. It may change later, and the Event History is updated, if:
 
-It may later be modified and the Event History updated if:
+* *Loop* is sure the command did not go through
+* You cancel a bolus
+* You cancel a temp basal
 
-* The command does not go through and Loop is sure it did not go through
-* The user cancels a bolus
-* The user cancels a temp basal
+Sometimes communication is cut off at a critical moment. Then the [Loop Alert - Unable to Reach Pump](../operation/features/notifications.md#loop-alert-unable-to-reach-pump){: target="_blank" } screen appears. It usually clears by itself.
 
-There are some times when communication is interrupted at a critical moment in the communication cycle. When that happens the [Loop Alert - Unable to Reach Pump](../operation/features/notifications.md#loop-alert-unable-to-reach-pump) modal screen appears on your device. Typically, this resolves by itself. Click the link above for more information.
-
-**Medtronic Only**: So long as you have Event History as the Preferred Data Source in Loop settings, primed insulin deliveries (e.g., cannula fills or manual primes) will not be counted towards IOB.
+**Medtronic Only**: When Event History is the Preferred Data Source in *Loop* settings, priming insulin (cannula fills or manual primes) is not counted in IOB.
 
 ### Insulin Delivery Chart
 
@@ -163,9 +161,9 @@ There are some times when communication is interrupted at a critical moment in t
     ![Plot of insulin delivery shown as bolus triangles and relative temp basal settings](img/insulin_delivery.jpg){width="400"}
     {align="center"}
 
-    The Insulin Delivery chart displays a history of the temp basals enacted by Loop.  The display is relative to the scheduled basal rates entered in the Loop settings.  So, a rate displayed in this chart as `+0 units` would indicate no temp basal was set, and Loop defaulted to the scheduled basal rate.  Individual boluses are indicated by an orange triangle on the chart (shown in the graphic above, near the left-most time).  The total insulin delivered since midnight, including all basals and boluses **AND (Medtronic Only) priming insulin**, is given in the upper right corner of the graph.
+    The Insulin Delivery chart shows the temp basals *Loop* has set, compared with your scheduled basal rates. A rate of `+0 units` means no temp basal was set, so the scheduled rate was used. Each bolus shows as an orange triangle (near the left of the picture above). The upper right corner shows the total insulin delivered since midnight, including basal, boluses and, for Medtronic only, priming insulin.
 
-    Please note that for safety reasons, Loop will assume a bolus was successful, even if it is not sure that the pump responded as expected.  Once the communications with the pump settle down, Loop will (almost always) be able to reconcile whether a dose went through as expected. Occasionally, the bolus may be temporarily rendered (drawn) as a very high temp basal rate vs. a (triangle) discrete bolus event.  This does NOT mean that the Loop actually enacted a high temp basal rate...only that the bolus is being **drawn** on the chart as the equivalent of a high temp basal rate.
+    For safety, *Loop* assumes a bolus went through even when it isn't sure the pump got the command. Once communication settles, *Loop* almost always confirms whether the dose was delivered. Until then, a bolus may be drawn as a very high temp basal instead of a triangle. *Loop* did not set a high temp basal; it is only drawn that way.
 
 === "Loop 4"
 
@@ -175,23 +173,23 @@ There are some times when communication is interrupted at a critical moment in t
 
 === "Loop 3"
 
-    Tapping on either the Active Insulin or Insulin Delivery charts will open your Insulin Delivery history.  The top of the screen will display the current IOB and the total insulin delivered for the day since midnight (or since the time the loop became active if you started Loop after midnight). There are three tabs that can be viewed, with Event History shown by default:
+    Tap the Active Insulin or Insulin Delivery chart to open your insulin history. The top of the screen shows current IOB and the total insulin delivered since midnight (or since you started *Loop*, if that was later). There are three tabs; Event History shows first:
 
     ![figure showing event history, reservoir and non-pump insulin tabs](img/insulin-detail.svg){width="250"}
     {align="center"}
 
-    * **Event History**: Event history is a detailed accounting of all pump/pod actions. All pump managers provide a detailed record of event history. If you tap on an event, you get more detail. Turn your phone to landscape to improve readability. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
+    * **Event History**: a full record of pump or pod actions. Tap an event for details; turn your phone sideways to read them more easily. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
 
     * **Reservoir**:
 
-        - **Omnipod** users: Do not not worry if the reservoir display is blank. Pods do not report or track insulin remaining until their reservoirs get below 50 units remaining. When a pod is deactivated, the reservoir history for that pod is no longer displayed.
-        - **All other pump** users: The reservoir history is displayed in 5-minute increments, unless Loop has been having communication issues.
+        - **Omnipod**: a blank reservoir display is normal. Pods only report insulin remaining below 50 units. Once a pod is deactivated, its reservoir history is no longer shown.
+        - **All other pumps**: reservoir history is shown every 5 minutes, unless *Loop* has had trouble talking to the pump.
 
-    * **Non-Pump Insulin**: The user can enter insulin taken by another method such as inhaled or by injection. The user can choose a different insulin type than used by the pump. This is explained further at this [link](features.md#non-pump-insulin).
+    * **Non-Pump Insulin**: enter insulin you took another way, such as an injection or inhaled insulin. It can be a different insulin type than your pump uses. See [Non-Pump Insulin](features.md#non-pump-insulin){: target="_blank" }.
 
 === "Loop 4"
 
-    Tapping on the Active Insulin chart opens the Insulin screen.
+    Tap the Active Insulin chart to open the Insulin screen.
 
     ![Loop 4 Insulin screen with current delivery, total insulin delivery and the insulin delivery log](img/loop4-insulin-log.png){width="250"}
     {align="center"}
@@ -214,23 +212,35 @@ There are some times when communication is interrupted at a critical moment in t
 ![Active carbohydrate chart showing measured rise and fall based on entries and settings](img/carb_graph.jpg){width="400"}
 {align="center"}
 
-The Carbohydrate chart displays the carbs used by Loop to predict glucose changes.  The active COB is displayed in the upper right corner of the chart.  Clicking on the chart will open the Carb Entries history and you can edit/delete any previous entries through that screen.  Please read the [Meal Entry](../operation/features/carbs.md){: target="_blank" } page for more information about entering and editing carb entries.
+The Active Carbohydrates chart shows the carbs *Loop* uses to predict glucose. Active carbs (COB) show in the upper right corner. Tap the chart to open your carb entries, where you can edit or delete them. See [Meal Entry](../operation/features/carbs.md){: target="_blank" } for more.
 
 #### ICE Chart
 
 ![Editable Carbohydrate History with Insulin Counteraction Effects (ICE) graph](img/carb_edit.png){width="300"}
 {align="center"}
 
-Click this link for even more details about [Insulin Counteraction Effects](../operation/features/ice.md){: target="_blank" }. It's a good idea to read both the Meal Entry and ICE pages - this is an important concept.
+The carb entries screen also shows the Insulin Counteraction Effects (ICE) chart. Read both [Meal Entry](../operation/features/carbs.md){: target="_blank" } and [Insulin Counteraction Effects](../operation/features/ice.md){: target="_blank" }; this is an important idea.
 
 !!! info "*Loop* 4"
     In *Loop* 4, the meal details show two full days of meal entries.
 
 ## Toolbar
 
+The toolbar is always at the bottom of the main screen, in portrait and landscape.
+
 === "Loop 3"
 
-    The *Loop* 3 toolbar has 5 icons, described below.
+    ![Loop Toolbar showing meal entry, pre-meal, bolus, override and settings icons](img/toolbar.png){width="400"}
+    {align="center"}
+
+    From left to right, the icons are:
+
+    * **Meal Entry**: enter a meal, see [Meal Entry](../operation/features/carbs.md){: target="_blank" }
+        * _If you used to enter carbs on a Medtronic pump or in another open-source system, such as Trio or AAPS: *Loop* does not read carbs from a Medtronic pump or Nightscout, so use the meal entry tool._
+    * **Pre-Meal Range**: start the [Pre-Meal Range](../operation/features/premeal.md){: target="_blank" } for one hour or until you enter carbs; the plate turns dark green while it is on
+    * **Bolus**: open the [Bolus](../operation/features/bolus.md){: target="_blank" } tool
+    * **Overrides**: start a saved or custom [Override](../operation/features/overrides.md){: target="_blank" }, or cancel the one that is on; the heart turns dark blue while one is on
+    * **Loop Settings**: change your [*Loop* settings](settings.md){: target="_blank" }
 
 === "Loop 4"
 
@@ -240,24 +250,6 @@ Click this link for even more details about [Insulin Counteraction Effects](../o
     * **Bolus**: open the bolus tool, see [Bolus](../operation/features/bolus.md){: target="_blank" }
     * **Presets**: start, stop or edit presets; Pre-Meal is one of the presets, so it no longer has its own button
     * **Settings**: change your *Loop* settings, see [Settings](settings.md){: target="_blank" }
-
-![Loop Toolbar showing meal entry, pre-meal, bolus, override and settings icons](img/toolbar.png){width="400"}
-{align="center"}
-
-The toolbar is always found at the bottom of the main Loop screen in both portrait and landscape orientation. By tapping on one of these icons, you can begin a Meal Entry, start a Pre-Meal Range, initiate a Manual Bolus, select an Override or go to the Loop Settings screen.
-
-From left to right, the icons are:
-
-* **Meal Entry**- click on this icon to enter meals. Detailed info regarding how to enter, save, and edit meal entries can be found in the [Meal Entry](../operation/features/carbs.md){: target="_blank" } page.
-    * _For those used to entering carbs on a Medtronic pump or coming from other open-source systems, such as Trio or AAPS, Loop will not read carb entries from a Medtronic pump or Nightscout, so you must use the meal entry tool._
-
-* **Pre-Meal Range** - click on this icon to start the [Pre-Meal Range](../operation/features/premeal.md){: target="_blank" } for one hour or until carbs are entered. (plate symbol turns dark green when active)
-
-* **Bolus** - click on this icon to open the [Bolus](../operation/features/bolus.md){: target="_blank" } tool.
-
-* **Overrides** - click on this icon to select a saved or custom [Override](../operation/features/overrides.md){: target="_blank" } or to cancel an override if one is active (heart symbol turns dark blue when active)
-
-* **Loop Settings** - click on this icon to make changes to any of your [Loop settings](settings.md){: target="_blank" }.
 
 ## HUD Details
 
