@@ -45,17 +45,9 @@ Turn your phone sideways to see more hours on each chart. The HUD is hidden in l
 
 The Heads-Up Display (HUD) shows 3 icons:
 
-=== "Loop 3"
-
-    * Left: [Glucose status](status-details.md#glucose-status-icon)
-    * Middle: [Loop status](status-details.md#loop-status-icon)
-    * Right: [Pump status](status-details.md#pump-status-icon)
-
-=== "Loop 4"
-
-    * Left: [Glucose status](status-details.md#glucose-status-icon)
-    * Middle: [Loop status](status-details.md#loop-status-icon), with the time since the last loop under it, for example `0 mins ago`
-    * Right: [Pump status](status-details.md#pump-status-icon)
+* Left: [Glucose status](status-details.md#glucose-status-icon)
+* Middle: [Loop status](status-details.md#loop-status-icon)
+* Right: [Pump status](status-details.md#pump-status-icon)
 
 There is a `Status Row` underneath those three icons that is used to display bolus progress, some alerts and important messages. The `Status Row` is also a button that performs an action depending on the message.  These are described in the table in the [HUD Status Row](status-details.md#hud-status-row) section. The `Status Row` is only visible in portrait mode, so make sure to orient your device to look for these messages.
 
@@ -183,7 +175,19 @@ There are some times when communication is interrupted at a critical moment in t
 
 === "Loop 3"
 
-    The *Loop* 3 Insulin Delivery history is described in the rest of this section.
+    Tapping on either the Active Insulin or Insulin Delivery charts will open your Insulin Delivery history.  The top of the screen will display the current IOB and the total insulin delivered for the day since midnight (or since the time the loop became active if you started Loop after midnight). There are three tabs that can be viewed, with Event History shown by default:
+
+    ![figure showing event history, reservoir and non-pump insulin tabs](img/insulin-detail.svg){width="250"}
+    {align="center"}
+
+    * **Event History**: Event history is a detailed accounting of all pump/pod actions. All pump managers provide a detailed record of event history. If you tap on an event, you get more detail. Turn your phone to landscape to improve readability.
+
+    * **Reservoir**:
+
+        - **Omnipod** users: Do not not worry if the reservoir display is blank. Pods do not report or track insulin remaining until their reservoirs get below 50 units remaining. When a pod is deactivated, the reservoir history for that pod is no longer displayed.
+        - **All other pump** users: The reservoir history is displayed in 5-minute increments, unless Loop has been having communication issues.
+
+    * **Non-Pump Insulin**: The user can enter insulin taken by another method such as inhaled or by injection. The user can choose a different insulin type than used by the pump. This is explained further at this [link](features.md#non-pump-insulin).
 
 === "Loop 4"
 
@@ -198,21 +202,7 @@ There are some times when communication is interrupted at a critical moment in t
         * A meal bolus shows the recommended amount and the carbs it was for
         * Tap a dose to see its details, including why *Loop* gave it
     * **+** (top right): log insulin you took another way, such as an injection
-    * If no pump is added, the *Loop* 3 screen below is shown instead
-
-Tapping on either the Active Insulin or Insulin Delivery charts will open your Insulin Delivery history.  The top of the screen will display the current IOB and the total insulin delivered for the day since midnight (or since the time the loop became active if you started Loop after midnight). There are three tabs that can be viewed, with Event History shown by default:
-
-![figure showing event history, reservoir and non-pump insulin tabs](img/insulin-detail.svg){width="250"}
-{align="center"}
-
-* **Event History**: Event history is a detailed accounting of all pump/pod actions. All pump managers provide a detailed record of event history. If you tap on an event, you get more detail. Turn your phone to landscape to improve readability.
-
-* **Reservoir**:
-
-    - **Omnipod** users: Do not not worry if the reservoir display is blank. Pods do not report or track insulin remaining until their reservoirs get below 50 units remaining. When a pod is deactivated, the reservoir history for that pod is no longer displayed.
-    - **All other pump** users: The reservoir history is displayed in 5-minute increments, unless Loop has been having communication issues.
-
-* **Non-Pump Insulin**: The user can enter insulin taken by another method such as inhaled or by injection. The user can choose a different insulin type than used by the pump. This is explained further at this [link](features.md#non-pump-insulin).
+    * If no pump is added, the *Loop* 3 screen (see the `Loop 3` tab) is shown instead
 
 #### Event History and Details
 
@@ -248,15 +238,15 @@ Tapping on either the Active Insulin or Insulin Delivery charts will open your I
 
 The Carbohydrate chart displays the carbs used by Loop to predict glucose changes.  The active COB is displayed in the upper right corner of the chart.  Clicking on the chart will open the Carb Entries history and you can edit/delete any previous entries through that screen.  Please read the [Meal Entry](../operation/features/carbs.md){: target="_blank" } page for more information about entering and editing carb entries.
 
-!!! info "*Loop* 4"
-    In *Loop* 4, the meal details show two full days of meal entries.
-
 #### ICE Chart
 
 ![Editable Carbohydrate History with Insulin Counteraction Effects (ICE) graph](img/carb_edit.png){width="300"}
 {align="center"}
 
 Click this link for even more details about [Insulin Counteraction Effects](../operation/features/ice.md){: target="_blank" }. It's a good idea to read both the Meal Entry and ICE pages - this is an important concept.
+
+!!! info "*Loop* 4"
+    In *Loop* 4, the meal details show two full days of meal entries.
 
 ## Toolbar
 
