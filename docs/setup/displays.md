@@ -21,21 +21,21 @@ The main Loop screen contains a Heads-Up Display ([HUD](#heads-up-display)) at t
         * The time since the last loop shows under the Loop status icon
         * Tapping the Active Insulin chart opens a new Insulin screen with an [Insulin Delivery Log](#event-history-reservoir-and-non-pump-insulin)
         * The toolbar has 4 buttons with labels: Add Carbs, Bolus, Presets and Settings; see [Toolbar](#toolbar)
-        * Settings, Display lets you add a Now Line to each chart, choose a fixed glucose scale and choose how many hours each chart shows; see [*Loop* 4 Display Settings](#loop-4-display-settings)
+        * Settings, Display lets you add a Now Line to each chart, choose a fixed glucose scale and choose how many hours each chart shows; see [Display Settings](#loop-4-display-settings) below
 
-#### *Loop* 4 Display Settings
+    <a id="loop-4-display-settings"></a>**Display Settings**
 
-In *Loop* 4, tap Settings, then Display, to change how the charts look. The *Loop* 4 main screen picture above uses `6 Hours`.
+    Tap Settings, then Display, to change how the charts look. The *Loop* 4 main screen picture above uses `6 Hours`.
 
-![Loop 4 Display settings with Now Line, Glucose Scale and Time Window](img/loop4-display-settings.png){width="250"}
-{align="center"}
+    ![Loop 4 Display settings with Now Line, Glucose Scale and Time Window](img/loop4-display-settings.png){width="250"}
+    {align="center"}
 
-* **Now Line**: a vertical line on each chart at the current time
-* **Glucose Scale**: `Auto` fits the glucose chart to your recent and forecast glucose; `Fixed 40–400` always uses the same scale (2–22 in mmol/L)
-* **Time Window**:
-    * `Full Forecast` (default): as much history as fits, plus the full forecast
-    * `3 Hours`: 3 hours back and 3 hours ahead
-    * `6 Hours` or `12 Hours`: that many hours back, plus the full forecast
+    * **Now Line**: a vertical line on each chart at the current time
+    * **Glucose Scale**: `Auto` fits the glucose chart to your recent and forecast glucose; `Fixed 40–400` always uses the same scale (2–22 in mmol/L)
+    * **Time Window**:
+        * `Full Forecast` (default): as much history as fits, plus the full forecast
+        * `3 Hours`: 3 hours back and 3 hours ahead
+        * `6 Hours` or `12 Hours`: that many hours back, plus the full forecast
 
 #### Landscape
 
@@ -45,14 +45,19 @@ When the device is in landscape mode, the HUD is no longer visible, but the char
 
 The Heads-Up Display (HUD) shows 3 icons:
 
-* Left: [Glucose status](status-details.md#glucose-status-icon)
-* Middle: [Loop status](status-details.md#loop-status-icon)
-* Right: [Pump status](status-details.md#pump-status-icon)
+=== "Loop 3"
+
+    * Left: [Glucose status](status-details.md#glucose-status-icon)
+    * Middle: [Loop status](status-details.md#loop-status-icon)
+    * Right: [Pump status](status-details.md#pump-status-icon)
+
+=== "Loop 4"
+
+    * Left: [Glucose status](status-details.md#glucose-status-icon)
+    * Middle: [Loop status](status-details.md#loop-status-icon), with the time since the last loop under it, for example `0 mins ago`
+    * Right: [Pump status](status-details.md#pump-status-icon)
 
 There is a `Status Row` underneath those three icons that is used to display bolus progress, some alerts and important messages. The `Status Row` is also a button that performs an action depending on the message.  These are described in the table in the [HUD Status Row](status-details.md#hud-status-row) section. The `Status Row` is only visible in portrait mode, so make sure to orient your device to look for these messages.
-
-!!! info "*Loop* 4"
-    The time since the last loop shows under the Loop status icon, for example `0 mins ago`.
 
 ## Charts
 
@@ -113,19 +118,27 @@ You can tap on any of the entries to see the effects of that component by lookin
 
 ### Active Insulin Chart
 
-!!! info "*Loop* 4"
+=== "Loop 3"
+
+    ![Plot of insulin on board (IOB); active amount above or below basal using insulin type](img/active_insulin.jpg){width="400"}
+    {align="center"}
+
+    The Active Insulin chart displays the total insulin contribution from both temp basals and boluses.
+
+=== "Loop 4"
+
+    ![Loop 4 Active Insulin chart with bolus markers at the top, active insulin below and the last bolus under the chart](img/loop4-active-insulin.png){width="400"}
+    {align="center"}
+
     *Loop* 4 has one Active Insulin chart in place of the Active Insulin and Insulin Delivery charts:
 
-    * A strip at the top marks each bolus with a triangle
-    * The area below shows your active insulin (insulin on board)
+    * A strip at the top marks each bolus: a triangle for a bolus you give and a dot for an automatic bolus
+    * The area below shows your active insulin (insulin on board) from temp basals and boluses
     * A line under the chart shows your last manual bolus, for example `Last Bolus: 2 U at 9:00 AM`
 
-    The Insulin Delivery chart below is for *Loop* 3.
+    There is no Insulin Delivery chart in *Loop* 4, so skip the [Insulin Delivery Chart](#insulin-delivery-chart) section.
 
-![Plot of insulin on board (IOB); active amount above or below basal using insulin type](img/active_insulin.jpg){width="400"}
-{align="center"}
-
-The Active Insulin chart displays the total insulin contribution from both temp basals and boluses.  Active IOB can be either positive or negative.  Negative IOB results from the suspension of normally scheduled basals.
+Active IOB can be either positive or negative.  Negative IOB results from the suspension of normally scheduled basals.
 
 The active insulin displayed in the upper right corner of the chart updates as soon as Loop issues a command to your pump.
 
