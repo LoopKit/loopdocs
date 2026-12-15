@@ -219,6 +219,7 @@ nav:
     - 'MDT Pump Errors': 'troubleshooting/pump-errors.md'
     - 'MDT Pump Battery': 'operation/features/battery.md'
     - 'Dana (RS/-i) FAQ': 'troubleshooting/dana-faq.md'
+    - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
 - Build with Browser:
     - 'Browser Overview': browser/bb-overview.md
     - 'Configure to use Browser':

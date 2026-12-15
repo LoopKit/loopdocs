@@ -39,7 +39,7 @@ The main Loop screen contains a Heads-Up Display ([HUD](#heads-up-display)) at t
 
 #### Landscape
 
-When the device is in landscape mode, the HUD is no longer visible, but the chart history is increased.  In landscape, the exact number of hours varies by phone, but on my test phone, each chart displays the last 8 hours of history along with the next 6 hours of glucose prediction. The toolbar is always visible while the chart display can be scrolled up and down to view charts of interest.
+Turn your phone sideways to see more hours on each chart. The HUD is hidden in landscape; the toolbar stays, and you can scroll to see each chart.
 
 ## Heads-Up Display
 
@@ -93,20 +93,34 @@ If you tap on the Glucose Chart itself, it will open the Predicted Glucose chart
 
 #### Predicted Glucose Chart
 
-The predicted glucose view is a great way to gain insight into the various components that are included in the *Loop* glucose prediction. The GIF below illustrates how the graph is changed by turning off one component of the prediction.
+=== "Loop 3"
 
-![Tap Graph of Blood Glucose to reveal separate elements of prediction selectable to demonstrate effects](img/glucose_hidden.gif){width="250"}
-{align="center"}
+    The predicted glucose view is a great way to gain insight into the various components that are included in the *Loop* glucose prediction. The GIF below illustrates how the graph is changed by turning off one component of the prediction.
 
-Below the chart you will see an explanation of the variables Loop takes into account in predicting your future glucose value. For more information about each effect, click on one of the links below:
+    ![Tap Graph of Blood Glucose to reveal separate elements of prediction selectable to demonstrate effects](img/glucose_hidden.gif){width="250"}
+    {align="center"}
 
-* [Carbohydrates](../operation/algorithm/prediction.md#carbohydrate-effect){: target="_blank" }
-* [Insulin](../operation/algorithm/prediction.md#insulin-effect){: target="_blank" }
-* [Glucose Momentum](../operation/algorithm/prediction.md#glucose-momentum-effect){: target="_blank" }
-* [Integral Retrospective Correction](../operation/algorithm/prediction.md#insulin-effect){: target="_blank" } (or [Retrospective Correction](../operation/algorithm/prediction.md#retrospective-correction-effect){: target="_blank" })
-* Suspension of Insulin Delivery
+    Below the chart you will see an explanation of the variables Loop takes into account in predicting your future glucose value. For more information about each effect, click on one of the links below:
 
-You can tap on any of the entries to see the effects of that component by looking at the dashed lines. The last item, Suspension of Insulin Delivery, is new and was added to assist people wondering how long can they safely delay changing a site or suspending a pump.
+    * [Carbohydrates](../operation/algorithm/prediction.md#carbohydrate-effect){: target="_blank" }
+    * [Insulin](../operation/algorithm/prediction.md#insulin-effect){: target="_blank" }
+    * [Glucose Momentum](../operation/algorithm/prediction.md#glucose-momentum-effect){: target="_blank" }
+    * [Integral Retrospective Correction](../operation/algorithm/prediction.md#integral-retrospective-correction-effect){: target="_blank" } (or [Retrospective Correction](../operation/algorithm/prediction.md#retrospective-correction-effect){: target="_blank" })
+    * Suspension of Insulin Delivery
+
+    You can tap on any of the entries to see the effects of that component by looking at the dashed lines. The last item, Suspension of Insulin Delivery, is new and was added to assist people wondering how long can they safely delay changing a site or suspending a pump.
+
+=== "Loop 4"
+
+    ![MISSING SCREENSHOT: Loop 4 Predicted Glucose chart](img/loop4-predicted-glucose.png){width="250"}
+    {align="center"}
+
+    Tap the Glucose chart to see the parts that make up the *Loop* prediction. Tap any part to show its effect as a dashed line on the chart.
+
+    In *Loop* 4:
+
+    * The forecast includes a pump suspend or manual temp basal that is still running
+    * When the Guard + Runway Algorithm Experiment is on, this screen shows what it changed
 
 !!! note "Display Only"
     These elements are not turned on and off in the Loop predictions. They just modify the graph so you can view the relative effects.
@@ -136,8 +150,6 @@ You can tap on any of the entries to see the effects of that component by lookin
     * The area below shows your active insulin (insulin on board) from temp basals and boluses
     * A line under the chart shows your last manual bolus, for example `Last Bolus: 2 U at 9:00 AM`
 
-    There is no Insulin Delivery chart in *Loop* 4, so skip the [Insulin Delivery Chart](#insulin-delivery-chart) section.
-
 Active IOB can be either positive or negative.  Negative IOB results from the suspension of normally scheduled basals.
 
 The active insulin displayed in the upper right corner of the chart updates as soon as Loop issues a command to your pump.
@@ -154,12 +166,18 @@ There are some times when communication is interrupted at a critical moment in t
 
 ### Insulin Delivery Chart
 
-![Plot of insulin delivery shown as bolus triangles and relative temp basal settings](img/insulin_delivery.jpg){width="400"}
-{align="center"}
+=== "Loop 3"
 
-The Insulin Delivery chart displays a history of the temp basals enacted by Loop.  The display is relative to the scheduled basal rates entered in the Loop settings.  So, a rate displayed in this chart as `+0 units` would indicate no temp basal was set, and Loop defaulted to the scheduled basal rate.  Individual boluses are indicated by an orange triangle on the chart (shown in the graphic above, near the left-most time).  The total insulin delivered since midnight, including all basals and boluses **AND (Medtronic Only) priming insulin**, is given in the upper right corner of the graph.
+    ![Plot of insulin delivery shown as bolus triangles and relative temp basal settings](img/insulin_delivery.jpg){width="400"}
+    {align="center"}
 
-Please note that for safety reasons, Loop will assume a bolus was successful, even if it is not sure that the pump responded as expected.  Once the communications with the pump settle down, Loop will (almost always) be able to reconcile whether a dose went through as expected. Occasionally, the bolus may be temporarily rendered (drawn) as a very high temp basal rate vs. a (triangle) discrete bolus event.  This does NOT mean that the Loop actually enacted a high temp basal rate...only that the bolus is being **drawn** on the chart as the equivalent of a high temp basal rate.
+    The Insulin Delivery chart displays a history of the temp basals enacted by Loop.  The display is relative to the scheduled basal rates entered in the Loop settings.  So, a rate displayed in this chart as `+0 units` would indicate no temp basal was set, and Loop defaulted to the scheduled basal rate.  Individual boluses are indicated by an orange triangle on the chart (shown in the graphic above, near the left-most time).  The total insulin delivered since midnight, including all basals and boluses **AND (Medtronic Only) priming insulin**, is given in the upper right corner of the graph.
+
+    Please note that for safety reasons, Loop will assume a bolus was successful, even if it is not sure that the pump responded as expected.  Once the communications with the pump settle down, Loop will (almost always) be able to reconcile whether a dose went through as expected. Occasionally, the bolus may be temporarily rendered (drawn) as a very high temp basal rate vs. a (triangle) discrete bolus event.  This does NOT mean that the Loop actually enacted a high temp basal rate...only that the bolus is being **drawn** on the chart as the equivalent of a high temp basal rate.
+
+=== "Loop 4"
+
+    There is no separate Insulin Delivery chart in *Loop* 4. Boluses are shown on the [Active Insulin Chart](#active-insulin-chart).
 
 ### Event History, Reservoir and Non-Pump Insulin
 
@@ -198,41 +216,21 @@ Tapping on either the Active Insulin or Insulin Delivery charts will open your I
 
 #### Event History and Details
 
-The event history lists pump events such as Temp Basal and Bolus, Suspend and Resume along with other events provided by the pump manager. In general, when the pump returns to Scheduled Basal, there is no indication in the list because that action is implied when the preceding Temp Basal event completed (the end of temp basal restores the pump to scheduled basal delivery unless a new temp basal rate event is started.)
+=== "Loop 3"
 
-Additional details are available for every pump event. These are displayed by tapping on the event.
+    The event history lists pump events such as Temp Basal, Bolus, Suspend and Resume. A return to scheduled basal is not listed: it is implied when a Temp Basal ends.
 
-#### Manual Bolus Example
+    Tap an event to see its details. Turn your phone sideways to make them easier to read. The details use the names stored by the app, such as `automatic`, `isMutable` and `deliveredUnits`. For examples of what they mean, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
 
-The graphic below shows pump event details for a manual bolus of 1 U. The `automatic: false` indicates this was a manual event initiated by the user. 
+=== "Loop 4"
 
-* The left side shows a bolus-in-progress
-    * The variable `isMutable` remains true while the bolus is in progress
-    * The `deliveredUnits` value is set to `nil` to indicate the final amount is not yet known
-    * The value for `units` is the requested bolus amount
-* The right side shows the same event once delivery is finalized
-    * The variable `isMutable` is set to false
-    * The `deliveredUnits` value is the final dose as reported by the pump manager and is used by *Loop* to update the earlier estimates *Loop* assumed for this event
+    ![MISSING SCREENSHOT: Loop 4 details for one dose in the Insulin Delivery Log](img/loop4-insulin-dose-detail.png){width="250"}
+    {align="center"}
 
-> ![figure showing event details for bolus](img/insulin-event-detail-bolus.svg){width="700"}
-{align="center"}
+    Tap a dose in the Insulin Delivery Log to see its details in plain language, including why *Loop* gave it.
 
-#### Automatic Temporary Basal Rate Example
-
-The graphic below shows an automatic temporary basal rate (TBR) event. The `automatic: true` indicates this was an automatic event initiated by *Loop*. 
-
-* The left side shows a temporary basal rate (TBR) in progress
-    * The variable `isMutable` remains true while the TBR is in progress
-    * The `deliveredUnits` value is set to `nil` to indicate the final amount is not yet known
-    * The value for `units` is the current temporary basal rate (in U/hr)
-    * The end date is based on the planned duration for this TBR
-* The right side shows this same event once it is finalized. In this case, the TBR was superceded by another command
-    * The end date was updated to show the actual end time for this TBR
-    * The variable `isMutable` is set to false
-    * The `deliveredUnits` value is the final dose as reported by the pump manager and is used by *Loop* to update the earlier esimates *Loop* assumed for this event
-
-> ![figure showing event details for a temporary basal rate](img/insulin-event-detail-tbr.svg){width="700"}
-{align="center"}
+<a id="manual-bolus-example"></a>
+<a id="automatic-temporary-basal-rate-example"></a>
 
 #### Modify Insulin History
 
@@ -249,6 +247,9 @@ The graphic below shows an automatic temporary basal rate (TBR) event. The `auto
 {align="center"}
 
 The Carbohydrate chart displays the carbs used by Loop to predict glucose changes.  The active COB is displayed in the upper right corner of the chart.  Clicking on the chart will open the Carb Entries history and you can edit/delete any previous entries through that screen.  Please read the [Meal Entry](../operation/features/carbs.md){: target="_blank" } page for more information about entering and editing carb entries.
+
+!!! info "*Loop* 4"
+    In *Loop* 4, the meal details show two full days of meal entries.
 
 #### ICE Chart
 
