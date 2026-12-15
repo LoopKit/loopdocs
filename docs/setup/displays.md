@@ -4,17 +4,24 @@ This page has detailed information about the *Loop* main screen: the Heads-Up Di
 
 The main Loop screen contains a Heads-Up Display ([HUD](#heads-up-display)) at the top (when in portrait mode) with various charts in the middle and a toolbar at the bottom. As part of the HUD, important messages will appear in the [Status Row](status-details.md#hud-status-row) location.
 
-The *Loop* 4 main screen looks different. The *Loop* 3 screen is on the left and the *Loop* 4 screen is on the right, with the Heads-Up Display, charts and toolbar labeled for both.
+=== "Loop 3"
 
-![Loop 3 and Loop 4 main screens side by side, with the heads-up display, charts and toolbar labeled](img/main-loop3-loop4.svg){width="600"}
-{align="center"}
+    ![Loop 3 main screen with the heads-up display, charts and toolbar labeled](img/main-loop3-labeled.svg){width="400"}
+    {align="center"}
 
-!!! info "What Changed in *Loop* 4"
-    * One Active Insulin chart replaces the Active Insulin and Insulin Delivery charts, with your last manual bolus shown under it
-    * The time since the last loop shows under the Loop status icon
-    * Tapping the Active Insulin chart opens a new Insulin screen with an [Insulin Delivery Log](#event-history-reservoir-and-non-pump-insulin)
-    * The toolbar has 4 buttons with labels: Add Carbs, Bolus, Presets and Settings; see [Toolbar](#toolbar)
-    * Settings, Display lets you add a Now Line to each chart, choose a fixed glucose scale and choose how many hours each chart shows; see [*Loop* 4 Display Settings](#loop-4-display-settings)
+=== "Loop 4"
+
+    The *Loop* 4 main screen looks different. The *Loop* 3 screen is on the left and the *Loop* 4 screen is on the right, with the Heads-Up Display, charts and toolbar labeled for both.
+
+    ![Loop 3 and Loop 4 main screens side by side, with the heads-up display, charts and toolbar labeled](img/main-loop3-loop4.svg){width="600"}
+    {align="center"}
+
+    !!! info "What Changed in *Loop* 4"
+        * One Active Insulin chart replaces the Active Insulin and Insulin Delivery charts, with your last manual bolus shown under it
+        * The time since the last loop shows under the Loop status icon
+        * Tapping the Active Insulin chart opens a new Insulin screen with an [Insulin Delivery Log](#event-history-reservoir-and-non-pump-insulin)
+        * The toolbar has 4 buttons with labels: Add Carbs, Bolus, Presets and Settings; see [Toolbar](#toolbar)
+        * Settings, Display lets you add a Now Line to each chart, choose a fixed glucose scale and choose how many hours each chart shows; see [*Loop* 4 Display Settings](#loop-4-display-settings)
 
 #### *Loop* 4 Display Settings
 
