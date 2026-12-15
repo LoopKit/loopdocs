@@ -180,7 +180,7 @@ There are some times when communication is interrupted at a critical moment in t
     ![figure showing event history, reservoir and non-pump insulin tabs](img/insulin-detail.svg){width="250"}
     {align="center"}
 
-    * **Event History**: Event history is a detailed accounting of all pump/pod actions. All pump managers provide a detailed record of event history. If you tap on an event, you get more detail. Turn your phone to landscape to improve readability.
+    * **Event History**: Event history is a detailed accounting of all pump/pod actions. All pump managers provide a detailed record of event history. If you tap on an event, you get more detail. Turn your phone to landscape to improve readability. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
 
     * **Reservoir**:
 
@@ -200,36 +200,14 @@ There are some times when communication is interrupted at a critical moment in t
     * **Total Insulin Delivery**: insulin delivered since midnight, compared with what you usually have by this time
     * **Insulin Delivery Log**: every dose, newest first; tap `Filter` to show all doses or only the ones you started
         * A meal bolus shows the recommended amount and the carbs it was for
-        * Tap a dose to see its details, including why *Loop* gave it
+        * Tap a dose to see its details, including why *Loop* gave it. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
     * **+** (top right): log insulin you took another way, such as an injection
     * If no pump is added, the *Loop* 3 screen (see the `Loop 3` tab) is shown instead
 
-#### Event History and Details
-
-=== "Loop 3"
-
-    The event history lists pump events such as Temp Basal, Bolus, Suspend and Resume. A return to scheduled basal is not listed: it is implied when a Temp Basal ends.
-
-    Tap an event to see its details. Turn your phone sideways to make them easier to read. The details use the names stored by the app, such as `automatic`, `isMutable` and `deliveredUnits`. For examples of what they mean, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
-
-=== "Loop 4"
-
-    ![MISSING SCREENSHOT: Loop 4 details for one dose in the Insulin Delivery Log](img/loop4-insulin-dose-detail.png){width="250"}
-    {align="center"}
-
-    Tap a dose in the Insulin Delivery Log to see its details in plain language, including why *Loop* gave it.
-
+<a id="event-history-and-details"></a>
 <a id="manual-bolus-example"></a>
 <a id="automatic-temporary-basal-rate-example"></a>
-
-#### Modify Insulin History
-
-!!! abstract "Previous Insulin History"
-    For those who want to delete some recorded insulin when a site was not absorbing properly, this can be done in Apple Health.
-
-    Before attempting that modification, please read this entire section on [How does Loop use Apple HealthKit](../faqs/apple-health-faqs.md#how-does-loop-use-apple-healthkit) in detail.
-
-    Pay special attention to [Insulin and Apple HealthKit](../faqs/apple-health-faqs.md#insulin-and-apple-healthkit){: target="_blank" } section.
+<a id="modify-insulin-history"></a>
 
 ### Active Carbohydrates Chart
 
