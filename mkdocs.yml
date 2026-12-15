@@ -184,6 +184,7 @@ nav:
     - 'Therapy Settings': 'setup/therapy-settings.md'
     - 'Optional: Services': 'setup/services.md'
     - 'Displays': 'setup/displays.md'
+    - 'Status Details': 'setup/status-details.md'
     - 'RileyLink Display': 'pumps/rileylink.md'
     - 'Eversense CGM': cgms/eversense.md
     - 'Dana Pump': pumps/dana.md

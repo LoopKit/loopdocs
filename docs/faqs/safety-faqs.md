@@ -44,7 +44,7 @@ If you entered carbs and then changed your mind on the amount or the time at whi
 
 ## How to Cancel a Bolus
 
-Once a bolus starts, the progress of that bolus appears in the [HUD Status Row](../setup/displays.md#hud-status-row). Note that the phone must be held in portrait mode to see this. Simply tap on the row that shows the delivery to halt the bolus.
+Once a bolus starts, the progress of that bolus appears in the [HUD Status Row](../setup/status-details.md#hud-status-row). Note that the phone must be held in portrait mode to see this. Simply tap on the row that shows the delivery to halt the bolus.
 
 ![bolus-in-progess message: message size is 500 x 50 pixels](../setup/img/status-row-bolus-in-progress.svg){width="350"}
 
