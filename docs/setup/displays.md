@@ -4,16 +4,11 @@ This page has detailed information about the *Loop* main screen: the Heads-Up Di
 
 The main Loop screen contains a Heads-Up Display ([HUD](#heads-up-display)) at the top (when in portrait mode) with various charts in the middle and a toolbar at the bottom. As part of the HUD, important messages will appear in the [Status Row](status-details.md#hud-status-row) location.
 
-![main loop screen when running nominally with annotation for heads-up-display, charts and toolbar](img/main-annotated.png){width="450"}
-{align="center"}
-
-### *Loop* 3 and *Loop* 4 Main Screens
-
-The *Loop* 4 main screen looks different. The two screens are shown side by side.
+The *Loop* 4 main screen looks different. The *Loop* 3 screen, with each part labeled, is on the left and the *Loop* 4 screen is on the right.
 
 | *Loop* 3 | *Loop* 4 |
 |:-:|:-:|
-| ![Loop 3 main screen](img/main-annotated.png){width="250"} | ![Loop 4 main screen](img/loop4-main.png){width="200"} |
+| ![Loop 3 main screen with labels for the heads-up display, charts and toolbar](img/main-annotated.png){width="330"} | ![Loop 4 main screen with glucose, active insulin and active carbohydrates charts](img/loop4-main.png){width="200"} |
 
 !!! info "What Changed in *Loop* 4"
     * One Active Insulin chart replaces the Active Insulin and Insulin Delivery charts, with your last bolus shown under it
