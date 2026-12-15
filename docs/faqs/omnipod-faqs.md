@@ -81,7 +81,6 @@ Recent changes to OmnipodKit `dev`. Please do not use OmnipodKit `main` branch.
     * Fixed a bug in setting End Time for Silence Pod
     * Update translations
     * Simplified PlugIn Name to "Omnipod"
-        * The "All Omnipod Types" was only needed before OmniBLE and OmniKit were removed from the build
 * associated with v3.14.11
     * Fixed a bug where iPhone 16/17e with Atlas Pods were kept connected in the backgroud, this fix reduces frequency for 203 for that combination
     * Fixed a bug where an acknowledgement for an alert got lost, this fix means your Pod won't keep beeping from an alert
