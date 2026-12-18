@@ -72,7 +72,7 @@ You build the *Loop* app by starting *GitHub* actions: `1. Validate Secrets`, `2
     | Time | Weekdays (Monday to Friday) | Weekend |
     |:--|:--|:--|
     | US Eastern | 8 pm to 4 am | any time |
-    | UTC | 01:00 to 09:00<br>(00:00 to 08:00 during US daylight saving time, March to November) | any time |
+    | UTC | 01:00 to 09:00 | any time |
 
     Outside the US Eastern time zone, use the UTC row and convert it to your local time.
 

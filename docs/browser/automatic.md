@@ -37,55 +37,67 @@ The instructions provided for building with a browser include settings to automa
 
 ### Skipped Build
 
-Unless the `Build Loop` action is disabled, the automatic build process checks once a week for updates to the `main` branch. If there are no updates, it skips the build unless it is the second Sunday of the month.
+=== "Loop 3"
 
-* The skipped build used to show a green check mark which caused some confusion
-* With v3.14.7 or newer, the indications were updated as shown in the graphic below
-    * top row: a scheduled build was successful (this one was the second Sunday of a month)
-    * middle row: the build was manually triggered and was successful
-    * bottom row: a scheduled run determined there was no reason to build, so the run was cancelled; the cancelled icon means no build was made
+    Unless the `Build Loop` action is disabled, the automatic build process checks once a week for updates to the `main` branch. If there are no updates, it skips the build unless it is the second Sunday of the month.
 
-![clear indication if build was skipped or successful](img/build-skip-or-success.svg ){width="300"}
-{align="center"}
+    * The skipped build used to show a green check mark which caused some confusion
+    * With v3.14.7 or newer, the indications were updated as shown in the graphic below
+        * top row: a scheduled build was successful (this one was the second Sunday of a month)
+        * middle row: the build was manually triggered and was successful
+        * bottom row: a scheduled run determined there was no reason to build, so the run was cancelled; the cancelled icon means no build was made
 
-!!! note "*Loop* 4"
+    ![clear indication if build was skipped or successful](img/build-skip-or-success.svg ){width="300"}
+    {align="center"}
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, there is no weekly check, so you do not see skipped builds. Every run is one you start by hand, and it always builds.
+
 
 
 ## Manual Action for Automatic Build
 
 --8<-- "includes/bb-action-times.md"
 
-!!! note "*Loop* 4"
+=== "Loop 3"
+
+    !!! warning "Browser Build for *Loop* Disabled?"
+        *GitHub* may disable the `4. Build Loop` action. If it does, you need to first enable the action and then you can start it manually.
+
+    ??? abstract "Stale Repositoriy Always Requires Manual Action (Click to Open Close)"
+        *GitHub* automatically **disables actions** that run according to a schedule if the repository in question is **inactive**.
+
+        What does that mean?
+
+        * **inactive** means stable code (no new commit within the last 60 days)
+        * **disables actions** means the Build Action shows up as disabled
+
+        This is **not** why the Build Loop action is being disabled. The repository is updated regularly.
+
+
+    ??? tip "One Build Action for Loop v3.14.12 and newer (click to open/close)"
+        We tried using a different name for the automatic build and it worked briefly. But then *GitHub* began to disable the new name (build_loop_auto.yml) the same way it disabled the old name (build_loop.yml).  We are transitioning back to a single build file.
+
+        The graphic below compares the workflows shown with v3.14.11 and v3.14.12.
+
+        After you update your fork to v3.14.12 or newer:
+
+        * If you added customization lines to build_loop_auto.yml, copy them into build_loop.yml
+        * Use `4. Build Loop` for all builds
+            * The action named `zzz Phasing Out` (the build_loop_auto.yml file) no longer runs on a schedule
+            * It is kept only so you can copy your customizations; it will be removed in a future release
+
+        ![actions shown before and after v3.14.12](img/workflow-change.png)
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. Skip ahead to [What Manual Action is Required?](#what-manual-action-is-required) and pick the `Loop 4` tab.
 
-!!! warning "Browser Build for *Loop* Disabled?"
-    *GitHub* may disable the `4. Build Loop` action. If it does, you need to first enable the action and then you can start it manually.
-
-??? abstract "Stale Repositoriy Always Requires Manual Action (Click to Open Close)"
-    *GitHub* automatically **disables actions** that run according to a schedule if the repository in question is **inactive**.
-
-    What does that mean?
-
-    * **inactive** means stable code (no new commit within the last 60 days)
-    * **disables actions** means the Build Action shows up as disabled
-
-    This is **not** why the Build Loop action is being disabled. The repository is updated regularly.
-
-
-!!! tip "One Build Action for Loop v3.14.12 and newer"
-    We tried using a different name for the automatic build and it worked briefly. But then *GitHub* began to disable the new name (build_loop_auto.yml) the same way it disabled the old name (build_loop.yml).  We are transitioning back to a single build file.
-
-    The graphic below compares the workflows shown with v3.14.11 and v3.14.12.
-    
-    After you update your fork to v3.14.12 or newer:
-
-    * If you added customization lines to build_loop_auto.yml, copy them into build_loop.yml
-    * Use `4. Build Loop` for all builds
-        * The action named `zzz Phasing Out` (the build_loop_auto.yml file) no longer runs on a schedule
-        * It is kept only so you can copy your customizations; it will be removed in a future release
-
-    ![actions shown before and after v3.14.12](img/workflow-change.png)
 
 ### What Manual Action is Required?
 
@@ -130,21 +142,27 @@ Your build may fail for other reasons - most common is forgetting to sign your u
 
 ## What is Automatic
 
-These events are automatically scheduled:
+=== "Loop 3"
 
-* Once a week: Check for a new release of the *Loop* app:
-    * If found, your fork is automatically updated and a new build created and uploaded to *TestFlight*
-* Once a month: Build the app and upload the fresh build to *TestFlight*
+    These events are automatically scheduled:
 
-!!! important "You Get No Warning if Repository Build Action is Disabled"
-    If your build action is disabled, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list.
+    * Once a week: Check for a new release of the *Loop* app:
+        * If found, your fork is automatically updated and a new build created and uploaded to *TestFlight*
+    * Once a month: Build the app and upload the fresh build to *TestFlight*
 
-    * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
+    !!! important "You Get No Warning if Repository Build Action is Disabled"
+        If your build action is disabled, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list.
 
-!!! note "*Loop* 4"
+        * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
+
+    If you do not want this automatic schedule, you can modify it.
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, none of these events are scheduled. The update and the build happen only when you start `4. Build Loop` by hand.
 
-If you do not want this automatic schedule, you can modify it.
 
 Regardless of your choice, please [Disable Automatic Installation from *TestFlight*](phone-install.md#disable-automatic-install-from-testflight){: target="_blank" }. You should be alert any time your *Loop* app is updated. Check that all settings are maintained and pay attention to make sure the app behavior is nominal.
 
@@ -160,24 +178,30 @@ The modified design for the build action found in `Loop v3.8.2` and newer is doc
 
 #### Updated Build Features
 
-The code that controls the build process was streamlined and enhanced. It runs every Sunday at a time when *GitHub* is not impacted. The portion of the action that decides whether to build or not completes in a few seconds.
+=== "Loop 3"
 
-**Build when**
+    The code that controls the build process was streamlined and enhanced. It runs every Sunday at a time when *GitHub* is not impacted. The portion of the action that decides whether to build or not completes in a few seconds.
 
-* updates are detected
-* it is the second Sunday of the month
+    **Build when**
 
-**Other features**
+    * updates are detected
+    * it is the second Sunday of the month
 
-* remove the concept of alive branches
-* remove the requirement that your fork name match the upstream repository name
-* enable any branch in your fork to be updated if the upstream repository has the same branch
-    * if you choose to have a special branch in your fork set to default, the automatic check for updates works for that special branch
+    **Other features**
 
-!!! note "*Loop* 4"
+    * remove the concept of alive branches
+    * remove the requirement that your fork name match the upstream repository name
+    * enable any branch in your fork to be updated if the upstream repository has the same branch
+        * if you choose to have a special branch in your fork set to default, the automatic check for updates works for that special branch
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, the build action has no schedule. It runs only when you start it, and then it always builds. See [Automatic Build](#automatic-build) and pick the `Loop 4` tab.
 
     A normal build in the `dev` branch also needs only one build computer (*macOS* runner) instead of three. See [Automatic Certificates](#automatic-certificates).
+
 
 ??? question "Do you want to know more? (Click to open/close)"
     **Build Action Redesign**
@@ -198,25 +222,40 @@ The code that controls the build process was streamlined and enhanced. It runs e
 
 ### Successful Weekly Action
 
-If *GitHub* was not disabling your build action, you would see a `build action` once a week.
+=== "Loop 3"
 
-* The steps below are scheduled for every Sunday (when disabled, this does not happen)
-    * If there are no updates to the `main` branch and it is not the second Sunday, the run is very short and shows as cancelled, not successful. This is expected: it means no new build was needed. See [Skipped Build](#skipped-build).
-    * If there is an update, the `build action` updates your fork and creates a new build.
+    If *GitHub* was not disabling your build action, you would see a `build action` once a week.
 
-In that case, you should check your favorite information site to find out what the update was and then, when you are ready, install the update using the *TestFlight* app on your phone.
+    * The steps below are scheduled for every Sunday (when disabled, this does not happen)
+        * If there are no updates to the `main` branch and it is not the second Sunday, the run is very short and shows as cancelled, not successful. This is expected: it means no new build was needed. See [Skipped Build](#skipped-build).
+        * If there is an update, the `build action` updates your fork and creates a new build.
 
-!!! note "*Loop* 4"
+    In that case, you should check your favorite information site to find out what the update was and then, when you are ready, install the update using the *TestFlight* app on your phone.
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, there is no weekly run. You see a run only when you start `4. Build Loop` by hand.
+
 
 ### Successful Monthly Action
 
-On the second Sunday of every month, you will see a longer `build action`. The purpose of this build is to provide a recent version of the app in *TestFlight* so you are never in a situation where you have no app on your phone.
+=== "Loop 3"
 
-!!! important "You Get No Warning if Repository Build Action is Disabled"
-    If your build action is disabled, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list.
+    On the second Sunday of every month, you will see a longer `build action`. The purpose of this build is to provide a recent version of the app in *TestFlight* so you are never in a situation where you have no app on your phone.
 
-    * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
+    !!! important "You Get No Warning if Repository Build Action is Disabled"
+        If your build action is disabled, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list.
+
+        * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
+    In the `dev` branch, there is no monthly build. Start `4. Build Loop` by hand each month so *TestFlight* always has a recent build.
+
 
 You start getting [Notifications](../operation/features/notifications.md#loop-app-expiration-notification){: target="_blank" } inside the *Loop* app when there are fewer than 20 days until expiration. When you see the warning, install the newest build from your *TestFlight* app. You do not want to get the dreaded "Loop Beta is not available" message on your phone. (The warnings get very agressive when close to expiration.)
 
@@ -300,15 +339,23 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
 
 ### Open-Source App Schedule
 
-With the release of `Loop 3.8.2` and newer, the build schedule is updated.
+=== "Loop 3"
 
-**New schedule - there will be one automatic run of the build action each week on Sunday.**
+    With the release of `Loop 3.8.2` and newer, the build schedule is updated.
 
-* If no updated code is detected, the build will be skipped unless it is the **second Sunday** of the month
-* If updated code is detected, the new version of the app will be built and uploaded to TestFlight
+    **New schedule - there will be one automatic run of the build action each week on Sunday.**
 
-!!! note "*Loop* 4"
+    * If no updated code is detected, the build will be skipped unless it is the **second Sunday** of the month
+    * If updated code is detected, the new version of the app will be built and uploaded to TestFlight
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     In the `dev` branch, there is no schedule. `4. Build Loop` runs only when you start it by hand.
+
+    The table below is for released apps.
+
 
 The table below indicates **planned** time for the automatic build schedule. GitHub will start the build action no earlier than the stated time but it can be delayed depending on activity at GitHub.
 
@@ -361,33 +408,42 @@ You can affect the default behavior:
 
 ### Modify Automatic Schedule
 
-This is an optional step. If you are happy with the automatic sync and update, you are done with this page.
+=== "Loop 3"
 
-??? tip "Instructions to Modify the Automatic Actions (Click to Open/Close)"
-    You can modify the automation by creating and using some variables.
+    This is an optional step. If you are happy with the automatic sync and update, you are done with this page.
 
-    To configure the automated build more granularly involves creating up to two variables: `SCHEDULED_BUILD` and/or `SCHEDULED_SYNC`. See [How to configure a variable](#how-to-configure-a-variable).
+    ??? tip "Instructions to Modify the Automatic Actions (Click to Open/Close)"
+        You can modify the automation by creating and using some variables.
 
-    Note that the weekly and monthly `Build Loop` actions will continue, but the actions are modified if one or more of these variables is set to false. **A scheduled run still appears in your Actions list, shown as cancelled, when no build is made**.
+        To configure the automated build more granularly involves creating up to two variables: `SCHEDULED_BUILD` and/or `SCHEDULED_SYNC`. See [How to configure a variable](#how-to-configure-a-variable).
 
-    * If you want to manually decide when to update your repository to the latest commit, but you want the monthly builds to continue:
-        * create the variable `SCHEDULED_SYNC` and set it to false
-        * either do not create the variable `SCHEDULED_BUILD` or set it to true
-        * If you are building the `dev branch` at a time when there is a lot of activity in that branch, you may want this configuration
-    * If you want to only build when an update has been found:
-        * either do not create the variable `SCHEDULED_SYNC` or set it to true
-        * create the variable `SCHEDULED_BUILD` and set it to false
-        * **Warning**: if no updates to your default branch are detected within 90 days, your previous TestFlight build may expire, requiring a manual build
-        * During a time when updates are not happening frequently, this is not a good choice
+        Note that the weekly and monthly `Build Loop` actions will continue, but the actions are modified if one or more of these variables is set to false. **A scheduled run still appears in your Actions list, shown as cancelled, when no build is made**.
 
-    | <div style="width:120px">`SCHEDULED_SYNC`</div> | <div style="width:120px">`SCHEDULED_BUILD`</div> | Automatic Actions |
-    |---|---|---|
-    | `true` (or N/A) | `true` (or N/A) | This is the default:<br>weekly update check (auto update/build), monthly build with auto update|
-    | `false` | `true` (or N/A) | monthly build, no auto update |
-    | `true` (or N/A) | `false` | weekly update check with auto update, only builds if update detected |
-    | `false` | `false` | no automatic activity|
+        * If you want to manually decide when to update your repository to the latest commit, but you want the monthly builds to continue:
+            * create the variable `SCHEDULED_SYNC` and set it to false
+            * either do not create the variable `SCHEDULED_BUILD` or set it to true
+            * If you are building the `dev branch` at a time when there is a lot of activity in that branch, you may want this configuration
+        * If you want to only build when an update has been found:
+            * either do not create the variable `SCHEDULED_SYNC` or set it to true
+            * create the variable `SCHEDULED_BUILD` and set it to false
+            * **Warning**: if no updates to your default branch are detected within 90 days, your previous TestFlight build may expire, requiring a manual build
+            * During a time when updates are not happening frequently, this is not a good choice
+
+        | <div style="width:120px">`SCHEDULED_SYNC`</div> | <div style="width:120px">`SCHEDULED_BUILD`</div> | Automatic Actions |
+        |---|---|---|
+        | `true` (or N/A) | `true` (or N/A) | This is the default:<br>weekly update check (auto update/build), monthly build with auto update|
+        | `false` | `true` (or N/A) | monthly build, no auto update |
+        | `true` (or N/A) | `false` | weekly update check with auto update, only builds if update detected |
+        | `false` | `false` | no automatic activity|
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, there are no scheduled runs, so only `SCHEDULED_SYNC` matters. Set it to `false` if you do not want a build you start by hand to update your fork first. `SCHEDULED_BUILD` has no effect, because a build you start by hand always builds.
+
+    See [How to configure a variable](#how-to-configure-a-variable).
+
 
 ### How to configure a variable
 
@@ -406,15 +462,27 @@ This is an optional step. If you are happy with the automatic sync and update, y
     - Type `false` in the "Value" field
     - Click the green `Add variable` button to save
   
-Your build will run on the following conditions:
+=== "Loop 3"
 
-- Default behaviour:
-    - Run weekly, every Sunday at 07:33 UTC to check for changes; if there are changes, it will update your repository and build
-    - On the second Sunday of the month, it will build regardless of changes (after updating your repository if there are changes)
-    - In the `dev` branch, nothing runs on a schedule; the build runs only when you start it
-- If you disable any automation (both variables set to `false`), no updates or building happens when `Build Loop` runs
-- If you disable only scheduled synchronization (`SCHEDULED_SYNC` set to`false`), the build action runs weekly but your fork is not updated and the monthly build uses the current version of your fork
-- If you disable only scheduled build (`SCHEDULED_BUILD` set to`false`), the build action runs weekly to check for changes; if there are changes, it will update and build
+    Your build will run on the following conditions:
+
+    - Default behaviour:
+        - Run weekly, every Sunday at 07:33 UTC to check for changes; if there are changes, it will update your repository and build
+        - On the second Sunday of the month, it will build regardless of changes (after updating your repository if there are changes)
+    - If you disable any automation (both variables set to `false`), no updates or building happens when `Build Loop` runs
+    - If you disable only scheduled synchronization (`SCHEDULED_SYNC` set to`false`), the build action runs weekly but your fork is not updated and the monthly build uses the current version of your fork
+    - If you disable only scheduled build (`SCHEDULED_BUILD` set to`false`), the build action runs weekly to check for changes; if there are changes, it will update and build
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
+    In the `dev` branch, nothing runs on a schedule. The build runs only when you start `4. Build Loop` by hand:
+
+    * By default, it updates your fork to the latest `dev` code, then builds
+    * If `SCHEDULED_SYNC` is set to `false`, it builds your fork as it is, without updating it
+    * `SCHEDULED_BUILD` has no effect
+
 
 ### Disable Automatic Actions
 
@@ -434,13 +502,22 @@ If you choose not to have automatic building enabled, be sure the `GH_PAT` has `
 
 What if I decide I don't want the automatic building feature?
 
-* If you are using the released version of Loop, please leave automatic building running
-    * Please read [TestFlight Automatic Updates](phone-install.md#automatic-update-build-install) on how to configure TestFlight so you choose when the updated app gets installed on your phone
-    * Otherwise, you may see the dreaded "Loop Beta has expired" message, have a Loop that won't open and not have a version ready to go in TestFlight that you can install within a few seconds
+=== "Loop 3"
 
-* If you are taking a break from Loop and want to stop monthly Build emails, consider disabling actions for the `Build Loop` action for your app.
-    * [GitHub Directions to Disable and Enable a Workflow](https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow)
-    * It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient
+    * If you are using the released version of Loop, please leave automatic building running
+        * Please read [TestFlight Automatic Updates](phone-install.md#automatic-update-build-install) on how to configure TestFlight so you choose when the updated app gets installed on your phone
+        * Otherwise, you may see the dreaded "Loop Beta has expired" message, have a Loop that won't open and not have a version ready to go in TestFlight that you can install within a few seconds
+
+    * If you are taking a break from Loop and want to stop monthly Build emails, consider disabling actions for the `Build Loop` action for your app.
+        * [GitHub Directions to Disable and Enable a Workflow](https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow)
+        * It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient
+
+=== "Loop 4"
+
+    --8<-- "includes/loop4-dev-note.md"
+
     * In the `dev` branch, nothing builds on its own, so there is nothing to disable
+    * If you are taking a break, just do not run `4. Build Loop`; your fork stays as it is
+
 
 * If you are done with Loop, you can delete the whole repository; but you should be sure about this because you'll need to start over with [Configure to use Browser](bb-overview.md#step-by-step-build-process) to restore ability to build Loop with GitHub.
