@@ -10,7 +10,7 @@
         * Request and get an <span>*Apple Developer* Account</span>: 1-2 days
         * Create and configure your *GitHub* account and `repositories`: 1-2 hours
         * Add <code>Secrets</code> (requires *Apple Developer* Account): 1 hour
-        * Perform the *GitHub* `Action` steps: 30 minutes to 2 hours
+        * Perform the *GitHub* `Action` steps: 30 minutes to 2 hours, started only outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }
     - If you have previously built the *Loop* app with *Xcode* you have fewer steps and are probably familiar with some of the concepts
         * Expect 1 to 4 hours
 
@@ -34,7 +34,7 @@
         * (Optional) [Create a Free *GitHub* Organization](secrets.md#create-a-free-github-organization){: target="_blank" } (strongly recommended)
     * [Make up a Password](secrets.md#make-up-a-password){: target="_blank" } and save it as your sixth `Secret`
 
-    Now it's time to use those <code>Secrets</code> to build the Loop app
+    Now it's time to use those <code>Secrets</code> to build the Loop app. Start each `Action` only outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
 
     * *GitHub*:
         * [`Fork` the repository (make your copy of <code>LoopWorkspace</code>)](prepare-fork.md#fork-loopworkspace){: target="_blank" }
@@ -55,7 +55,7 @@
 ???+ question "FAQs (click to open/close)"
     - **Do I need a Mac computer?** No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.
     - **Isn't it hard to build every 90 days?** The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a GitHub action failed - read the error and take action. For more information, see [Update & Build](automatic.md){: target="_blank" }.
-    - **When do I have to kick off my build?** Starting in May 2025, GitHub disables the automatic build feature for Loop so you need to take an extra action after 60 days with no updates to the app: [What Manual Action is Required?](automatic.md#what-manual-action-is-required){: target="_blank" } 
+    - **When do I have to kick off my build?** Starting in May 2025, GitHub disables the automatic build feature for Loop so you need to take an extra action after 60 days with no updates to the app: [What Manual Action is Required?](automatic.md#what-manual-action-is-required){: target="_blank" }. Start the build outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend): [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
     - **Can I use this for my child?** You, as the adult, can install using *TestFlight* on your child's phone. The explicit steps are provided at [Install on Phone: *TestFlight* for a Child](phone-install.md#testflight-for-a-child){: target="_blank" }.
     - **Can I still use my customizations?** Yes. [Customize using Browser](custom-browser.md){: target="_blank" }
     - **Is there a build video?** Yes. [How to Build the *Loop* App With a Web Browser](https://www.youtube.com/watch?v=kiu5ho0MTW8)

@@ -23,6 +23,8 @@ The `workflows` are now displayed on the left side as shown in the graphic below
 
 ## Validate <code>Secrets</code>
 
+--8<-- "includes/bb-action-times.md"
+
 ??? abstract "Section Summary (click to open/close)"
     This step validates most of your six <code>Secrets</code> and provides error messages if it detects an issue with one or more.
 

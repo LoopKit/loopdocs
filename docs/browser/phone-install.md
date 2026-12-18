@@ -4,12 +4,12 @@
 
 > The automatic build actions are timed to occur every Sunday. They do for all OS-AID apps except for *Loop*.  ([We do not know why.](https://github.com/orgs/community/discussions/181236))
 
-> As a *Loop* user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in *TestFlight*.
+> As a *Loop* user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in *TestFlight*. Start it outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
 
 > * See [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
 
 !!! note "*Loop* 4"
-    In the `dev` branch, a separate action, `Weekly Build`, runs the automatic build every Saturday, even when *GitHub* shows `4. Build Loop` as disabled. Still check *TestFlight* each month. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
+    In the `dev` branch, there is no automatic build. Run `4. Build Loop` by hand each month. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
 
 It is recommended you manually install the new build using *TestFlight* at your convenience.
 
@@ -85,7 +85,7 @@ What the automatic action does, when it is not disabled:
     * This is only for the `default` branch, typically `main`
 * Build the app at least once a month and upload it to *TestFlight*
 * For more information, see [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
-* In the `dev` branch (*Loop* 4), this is done by the `Weekly Build` action every Saturday
+* In the `dev` branch (*Loop* 4), none of this is automatic; the update and build happen when you run `4. Build Loop` by hand
 
 Unless you make the recommended one-time change to [Disable Automatic Install from *TestFlight*](#disable-automatic-install-from-testflight), the default setting for each app found in *TestFlight* is to:
 

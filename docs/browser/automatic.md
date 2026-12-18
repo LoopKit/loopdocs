@@ -15,6 +15,7 @@ The instructions provided for building with a browser include settings to automa
         * Install updates from TestFlight when ready
         * **Note:** Starting May 2025, you may need to [manually trigger builds](automatic.md#manual-action-for-automatic-build){: target="_blank" } every 60 days
         * We recommend a monthly calendar reminder to kick off the manual build so you always have a build available in *TestFlight*
+        * Start the build outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }
 
         Some people are still getting automatic builds because GitHub does not disable the `Build Loop` action. If you are one of the lucky ones, please check to make sure you continue to get automatic builds.
 
@@ -22,30 +23,16 @@ The instructions provided for building with a browser include settings to automa
 
     --8<-- "includes/loop4-dev-note.md"
 
-    In the `dev` branch, automatic builds work again. A separate action, `Weekly Build`, runs the build for you.
+    In the `dev` branch, there is no automatic build. *GitHub* kept turning off every automatic schedule we tried, so the schedule was removed. You build by hand with `4. Build Loop`.
 
-    * `Weekly Build` is scheduled for every Saturday at 03:17 UTC (Friday evening in the US)
-        * *GitHub* often starts scheduled actions many hours late; with this time, the build still runs on the weekend, when build computers are easier to get
-    * `Weekly Build` starts `4. Build Loop` for you
-        * You find these weekly runs under `Weekly Build` in your Actions list, not under `4. Build Loop`
-    * *GitHub* may still show `4. Build Loop` as disabled; that no longer matters
-        * You do not need to enable `4. Build Loop` for automatic builds
-        * You can still start `4. Build Loop` by hand at any time; see [What Manual Action is Required?](#what-manual-action-is-required)
+    * Nothing builds on its own, on any day of the week
+    * When you start `4. Build Loop` by hand, it does what the automatic build used to do:
+        * It brings your fork up to date with the latest `dev` code first
+        * Then it always builds and sends the new build to *TestFlight*
+    * Make a monthly habit of it, and start it outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [What Manual Action is Required?](#what-manual-action-is-required)
 
-    ![the Actions list with Weekly Build, and 4. Build Loop shown as disabled](img/weekly-build-workflows.png){width="300"}
-    {align="center"}
-
-    * This only works if `dev` is your default branch (the branch your fork shows first)
-        * If `main` is still your default branch, `Weekly Build` does not run; see [Build `dev` with Browser: Automatic Update & Build](build-dev-browser.md#automatic-update-build){: target="_blank" }
-
-    Each Saturday, `Weekly Build` decides whether to build:
-
-    * If the `dev` branch has new code, your fork gets it and a new build goes to *TestFlight*
-    * If there is no new code, it still builds on the second Saturday of the month, so *TestFlight* always has a recent build
-    * Any other Saturday, the run stops itself and shows a grey stop sign; this is normal, not an error
-
-    !!! tip "Check *TestFlight* Each Month"
-        Check that *TestFlight* has a new build of the *Loop* app after the second Saturday of the month. If it does not, look at the `Weekly Build` runs in your Actions list.
+    !!! tip "Build Each Month"
+        Put a monthly calendar reminder to run `4. Build Loop`. Builds in *TestFlight* expire after 90 days, and nothing else makes a new one for you.
 
 
 ### Skipped Build
@@ -62,13 +49,15 @@ Unless the `Build Loop` action is disabled, the automatic build process checks o
 {align="center"}
 
 !!! note "*Loop* 4"
-    In the `dev` branch, the weekly check runs on Saturday, and the monthly build is on the second Saturday. The weekly runs are listed as `Weekly Build (dev)`, not `Build Loop`. A run you start yourself from the `Weekly Build` action, with `manual` selected, is listed as `Weekly Build (dev) - manual` and always builds.
+    In the `dev` branch, there is no weekly check, so you do not see skipped builds. Every run is one you start by hand, and it always builds.
 
 
 ## Manual Action for Automatic Build
 
+--8<-- "includes/bb-action-times.md"
+
 !!! note "*Loop* 4"
-    In the `dev` branch, `Weekly Build` runs the automatic build, so you do not need to enable `4. Build Loop`. Skip ahead to [What Manual Action is Required?](#what-manual-action-is-required) and pick the `Loop 4` tab.
+    In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. Skip ahead to [What Manual Action is Required?](#what-manual-action-is-required) and pick the `Loop 4` tab.
 
 !!! warning "Browser Build for *Loop* Disabled?"
     *GitHub* may disable the `4. Build Loop` action. If it does, you need to first enable the action and then you can start it manually.
@@ -108,6 +97,7 @@ Unless the `Build Loop` action is disabled, the automatic build process checks o
         * Check that *TestFlight* has a new build of the *Loop* (or other) app
         * If not, go to your repository to see if the build action is disabled
     * If necessary, enable the build action at your repository as shown in the graphic below and then launch a manual build
+        * Start the build outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); at other times, *GitHub* is often too busy and the build fails
     * If you are building any branch other than the default branch for your `fork`, don't forget to select that branch as part of Step 5 in the graphic below
 
     ![fix a disabled build state](img/build-disabled-fix.png )
@@ -118,19 +108,17 @@ Unless the `Build Loop` action is disabled, the automatic build process checks o
 
     --8<-- "includes/loop4-dev-note.md"
 
-    When `dev` is your default branch, `Weekly Build` builds for you, even if *GitHub* shows `4. Build Loop` as disabled. You only need to check that it worked.
+    In the `dev` branch, there is no automatic build. Build by hand at least once a month.
 
-    * Put a calendar reminder to check every month on the 15th day of the month (or later)
-        * Check that *TestFlight* has a new build of the *Loop* app
-        * If not, look at the `Weekly Build` runs in your Actions list and open the most recent one
-    * To build sooner than Saturday, start a build by hand. Either way works:
-        * Select `4. Build Loop`, then `Run workflow`; if it shows as disabled, click `Enable workflow` first, as shown in the `Loop 3` tab
-        * Or select `Weekly Build`, then `Run workflow`, choose `manual` and click the green `Run workflow` button, as shown in the graphic below
-    * A build you start by hand always builds, even when there are no updates
-    * If you can, start it in the evening (US time) or on the weekend; during US business hours, *GitHub* often has no free build computer and the build fails with "The job was not acquired by Runner"
-
-    ![start Weekly Build by hand with manual selected](img/weekly-build-run-manual.png){width="250"}
-    {align="center"}
+    * Put a calendar reminder to build every month
+    * Select `4. Build Loop`, then `Run workflow`, and click the green `Run workflow` button
+        * If you are building `dev` but your default branch is `main`, choose `dev` in the branch menu first
+        * If `4. Build Loop` shows as disabled, click `Enable workflow` first, as shown in the `Loop 3` tab
+    * It brings your fork up to date with the latest `dev` code, then builds, even when there are no updates
+    * When the build is done, check that *TestFlight* has the new build of the *Loop* app
+    * Start the build outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend)
+        * At other times, *GitHub* often has no free build computer
+        * If that happens, the run fails and its summary says "GitHub was too busy to run this"; nothing is wrong with your setup, so try again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend)
 
     The action named `zzz Phasing Out` (the `build_loop_auto.yml` file) is gone in the `dev` branch. Most people never changed it, so there is nothing to do. If you added customization lines to that file, move them to `build_loop.yml`.
 
@@ -154,7 +142,7 @@ These events are automatically scheduled:
     * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
 
 !!! note "*Loop* 4"
-    In the `dev` branch, `Weekly Build` runs even when *GitHub* shows `4. Build Loop` as disabled, so this warning applies only if `Weekly Build` itself is disabled.
+    In the `dev` branch, none of these events are scheduled. The update and the build happen only when you start `4. Build Loop` by hand.
 
 If you do not want this automatic schedule, you can modify it.
 
@@ -187,7 +175,7 @@ The code that controls the build process was streamlined and enhanced. It runs e
     * if you choose to have a special branch in your fork set to default, the automatic check for updates works for that special branch
 
 !!! note "*Loop* 4"
-    In the `dev` branch, the build action no longer has its own schedule. `Weekly Build` runs it every Saturday instead of Sunday, and builds on the second Saturday of the month. See [Automatic Build](#automatic-build) and pick the `Loop 4` tab.
+    In the `dev` branch, the build action has no schedule. It runs only when you start it, and then it always builds. See [Automatic Build](#automatic-build) and pick the `Loop 4` tab.
 
     A normal build in the `dev` branch also needs only one build computer (*macOS* runner) instead of three. See [Automatic Certificates](#automatic-certificates).
 
@@ -219,11 +207,11 @@ If *GitHub* was not disabling your build action, you would see a `build action` 
 In that case, you should check your favorite information site to find out what the update was and then, when you are ready, install the update using the *TestFlight* app on your phone.
 
 !!! note "*Loop* 4"
-    In the `dev` branch, you see this weekly run every Saturday, listed under `Weekly Build`. *GitHub* disabling `4. Build Loop` does not stop it.
+    In the `dev` branch, there is no weekly run. You see a run only when you start `4. Build Loop` by hand.
 
 ### Successful Monthly Action
 
-On the second Sunday of every month (second Saturday for `Weekly Build` in the `dev` branch), you will see a longer `build action`. The purpose of this build is to provide a recent version of the app in *TestFlight* so you are never in a situation where you have no app on your phone.
+On the second Sunday of every month, you will see a longer `build action`. The purpose of this build is to provide a recent version of the app in *TestFlight* so you are never in a situation where you have no app on your phone.
 
 !!! important "You Get No Warning if Repository Build Action is Disabled"
     If your build action is disabled, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list.
@@ -281,7 +269,7 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
 
     In the `dev` branch, you do not need to do anything new. `4. Build Loop` now looks at your certificates only when a build needs it.
 
-    A normal run has just two jobs, `Check status` and `Build`. That needs one build computer (*macOS* runner) instead of three. During US business hours, *GitHub* often has no free build computer, so fewer jobs means fewer failed builds.
+    A normal run has just two jobs, `Check status` and `Build`. That needs one build computer (*macOS* runner) instead of three. *GitHub* often has no free build computer during US business hours, so fewer jobs means fewer failed builds.
 
     Here is what happens:
 
@@ -305,7 +293,7 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
         Add the variable `FORCE_NUKE_CERTS` with the value `true`, the same way you added [`ENABLE_NUKE_CERTS`](prepare-fork.md#add-variable){: target="_blank" }. Then run `4. Build Loop`. It clears your certificates and makes new ones before it builds.
 
         * Remove `FORCE_NUKE_CERTS` (or set it to `false`) as soon as that build finishes
-        * If you leave it set to `true`, every build, including each `Weekly Build`, throws away your certificate and makes a new one
+        * If you leave it set to `true`, every build throws away your certificate and makes a new one
         * The next app you build that does not renew certificates automatically needs `3. Create Certificates` first
 
     You can still run `3. Create Certificates` by hand. It works as before.
@@ -320,7 +308,7 @@ With the release of `Loop 3.8.2` and newer, the build schedule is updated.
 * If updated code is detected, the new version of the app will be built and uploaded to TestFlight
 
 !!! note "*Loop* 4"
-    In the `dev` branch, the `Weekly Build` action runs on **Saturday** instead of Sunday. It builds when there is updated code, and always on the **second Saturday** of the month.
+    In the `dev` branch, there is no schedule. `4. Build Loop` runs only when you start it by hand.
 
 The table below indicates **planned** time for the automatic build schedule. GitHub will start the build action no earlier than the stated time but it can be delayed depending on activity at GitHub.
 
@@ -399,7 +387,7 @@ This is an optional step. If you are happy with the automatic sync and update, y
     | `true` (or N/A) | `false` | weekly update check with auto update, only builds if update detected |
     | `false` | `false` | no automatic activity|
 
-    In the `dev` branch, these variables work the same way for `Weekly Build`.
+    In the `dev` branch, there are no scheduled runs, so only `SCHEDULED_SYNC` matters. Set it to `false` if you do not want a build you start by hand to update your fork first. `SCHEDULED_BUILD` has no effect, because a build you start by hand always builds.
 
 ### How to configure a variable
 
@@ -423,7 +411,7 @@ Your build will run on the following conditions:
 - Default behaviour:
     - Run weekly, every Sunday at 07:33 UTC to check for changes; if there are changes, it will update your repository and build
     - On the second Sunday of the month, it will build regardless of changes (after updating your repository if there are changes)
-    - In the `dev` branch, `Weekly Build` does this every Saturday at 03:17 UTC, and the monthly build is on the second Saturday
+    - In the `dev` branch, nothing runs on a schedule; the build runs only when you start it
 - If you disable any automation (both variables set to `false`), no updates or building happens when `Build Loop` runs
 - If you disable only scheduled synchronization (`SCHEDULED_SYNC` set to`false`), the build action runs weekly but your fork is not updated and the monthly build uses the current version of your fork
 - If you disable only scheduled build (`SCHEDULED_BUILD` set to`false`), the build action runs weekly to check for changes; if there are changes, it will update and build
@@ -453,6 +441,6 @@ What if I decide I don't want the automatic building feature?
 * If you are taking a break from Loop and want to stop monthly Build emails, consider disabling actions for the `Build Loop` action for your app.
     * [GitHub Directions to Disable and Enable a Workflow](https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow)
     * It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient
-    * In the `dev` branch, disable `Weekly Build` instead; disabling `4. Build Loop` does not stop `Weekly Build` from building
+    * In the `dev` branch, nothing builds on its own, so there is nothing to disable
 
 * If you are done with Loop, you can delete the whole repository; but you should be sure about this because you'll need to start over with [Configure to use Browser](bb-overview.md#step-by-step-build-process) to restore ability to build Loop with GitHub.
