@@ -184,6 +184,7 @@ nav:
     - 'Therapy Settings': 'setup/therapy-settings.md'
     - 'Optional: Services': 'setup/services.md'
     - 'Displays': 'setup/displays.md'
+    - 'Status Details': 'setup/status-details.md'
     - 'RileyLink Display': 'pumps/rileylink.md'
     - 'Eversense CGM': cgms/eversense.md
     - 'Dana Pump': pumps/dana.md
@@ -218,6 +219,7 @@ nav:
     - 'MDT Pump Errors': 'troubleshooting/pump-errors.md'
     - 'MDT Pump Battery': 'operation/features/battery.md'
     - 'Dana (RS/-i) FAQ': 'troubleshooting/dana-faq.md'
+    - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
 - Build with Browser:
     - 'Browser Overview': browser/bb-overview.md
     - 'Configure to use Browser':

@@ -118,7 +118,7 @@ The next screen, shown on the left of the graphic below, enables the user to bot
 If you select `Use Nightscout with Loop`:
 
 * The right side of the graphic above shows the screen used to enter your Nightscout URL (remember to use https: with the "s") and API_SECRET.
-* Once those credentials are accepted, choose whether you want to import your settings from your Nightscout profile (including any overrides previously saved).
+* Once those credentials are accepted, choose whether you want to import your settings from your Nightscout profile (including any presets previously saved).
 * Every Therapy Setting downloaded from Nightscout is presented for review.
 
 
@@ -293,57 +293,11 @@ If you built a new version of Loop over an existing app, your CGM and pump selec
 
 ## Experienced Loopers
 
-!!! danger "Insulin Type"
-    Insulin Type is in Pump Settings (not therapy settings) and will NOT be imported.
+When you build over your existing *Loop* app, there is no onboarding. The app just builds, and you keep your settings, presets and connected CGM and pump. This is true when you update *Loop* 3 and when you build *Loop* 4 over *Loop* 3.
 
-    After you finish onboarding, you must select Insulin Type on your pump settings screen. Without an insulin type, closed loop might not work or a different insulin type might be selected.
+You only go through onboarding when the *Loop* app is new on that phone. Follow the [Onboarding Steps](#onboarding-steps). If you use Nightscout, you can import your settings, see [Connect Loop to Nightscout](#connect-loop-to-nightscout).
 
-The first time you build the *Loop* app on a device, you will need to go through the onboarding process too.
+!!! info "*Loop* 4"
+    When you move to *Loop* 4, the main screen looks different and there are many new features, such as redesigned Presets, Glucose Alerts and Statistics. *Loop* 4 also adds a new option in Algorithm Experiments.
 
-* If you build over an existing *Loop* app, onboarding keeps your settings, saved overrides and current pod or pump.
-
-* If you build the *Loop* app onto a device without an existing Loop app and you have a Nightscout site, you can enter your Nightscout URL (remember to use https: with the "s") and API_SECRET and it will ask if you want to import your settings from your Nightscout profile. This includes all the overrides you have previously saved.
-
-* If you are building on a device that does not have an existing Loop app and you choose not to use Nightscout, then follow the new Looper [Onboarding Steps](#onboarding-steps).
-
-You will be presented with an information screen describing the setting (with a continue button) followed by your current settings (if available), which you must confirm to keep - or can modify and then confirm to change. Depending on the device you are using, you may need to scroll down to see the Continue or Save buttons for each setting.
-
-!!! tip "What is in my Nightscout Profile"
-    To check what is in your Nightscout profile that Loop would use as part of onboarding, follow these instructions.
-
-    Note: you will get a json file - look that up using your favorite internet search method.
-
-    1. Open your Nightscout URL
-    1. Click in the URL address and append this text "/api/v1/profile.json"
-    1. You can download the file and examine it if you are interested
-
-### Check Imported Settings
-
-!!! warning "WARNING"
-
-    The new onboarding forces you to check all your imported [Therapy Settings (Onboarding Summary)](#therapy-settings-onboarding) but there may be other settings you need to check as well.
-
-    * Dosing Strategy: may be at the default value of `Temp Basal Only`, even if you were using `Automatic Bolus` before
-    * Overrides: verify these are populated as expected
-    * Pumps that use a RileyLink: confirm the device is selected and active in the Pump settings screen
-    * If you use Nightscout, make sure the site is getting Loop updates
-
-    **HIGHLIGHTING THIS ONE - A LOT OF PEOPLE MISSED THIS:**
-
-    * [Insulin Type](add-pump.md#insulin-type): ensure the correct insulin type is selected
-
-### Carb Absorption Times
-
-!!! warning "Carb Absorption Times"
-    Loop uses the absorption time for the carbs, along with your glucose readings, ISF and CR to recommend insulin dosing and estimate over time the carbs absorbed and carbs expected. See [Algorithm: Prediction](../operation/algorithm/prediction.md) for more details.
-
-    * The *Loop* app uses absorption times of 30 minute, 3 hours and 5 hours for the Candy, Taco, Pizza icons
-    * The 30 minute (candy) time is for rapid acting carbs only
-
-    If you selected the candy icon for a complex meal, you told Loop to expect your glucose to rise rapidly. When that rapid rise does not materialize, you may find Loop predicts an unexpectedly low glucose because the algorithm assumes something must be affecting your glucose downward in a strong way.
-
-    If this happens to you, edit the carb entry to have a longer absorption time and Loop will recalculate the prediction.
-
-### Carb Data Source
-
-The *Loop* app does not read non-Loop carbohydrate entries from Apple Health. It still writes to Apple Health. Some experienced loopers want to modify the code to enable Loop to read carbohydrate records from Apple Health with the full understanding of how that works. The instructions for this code customization option, using a flag set in the LoopConfigOverride.xcconfig file, see the [Customize: Build-Time Features](../version/build-time-flag.md) section.
+    Before you move, read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }.

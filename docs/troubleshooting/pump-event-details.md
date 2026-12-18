@@ -1,0 +1,60 @@
+# Pump Event Details
+
+Each pump event, such as a bolus or temp basal, has details you can look at in the *Loop* app. They are useful when you want to check whether a dose was delivered.
+
+## Event History and Details
+
+=== "Loop 3"
+
+    Tap the Active Insulin or Insulin Delivery chart on the main screen. The `Event History` tab lists pump events such as Temp Basal, Bolus, Suspend and Resume. A return to scheduled basal is not listed: it is implied when a Temp Basal ends.
+
+    Tap an event to see its details. Turn your phone sideways to make them easier to read. The details use the names stored by the app, such as `automatic`, `isMutable` and `deliveredUnits`. See the [*Loop* 3 Examples](#loop-3-examples) below for what they mean.
+
+=== "Loop 4"
+
+    ![MISSING SCREENSHOT: Loop 4 details for one dose in the Insulin Delivery Log](img/loop4-insulin-dose-detail.png){width="250"}
+    {align="center"}
+
+    Tap the Active Insulin chart on the main screen to open the Insulin screen. Tap a dose in the Insulin Delivery Log to see its details in plain language, including why *Loop* gave it.
+
+## *Loop* 3 Examples
+
+These two examples show the details of a *Loop* 3 pump event.
+
+### Manual Bolus Example
+
+The graphic below shows pump event details for a manual bolus of 1 U. The `automatic: false` indicates this was a manual event initiated by the user. 
+
+* The left side shows a bolus-in-progress
+    * The variable `isMutable` remains true while the bolus is in progress
+    * The `deliveredUnits` value is set to `nil` to indicate the final amount is not yet known
+    * The value for `units` is the requested bolus amount
+* The right side shows the same event once delivery is finalized
+    * The variable `isMutable` is set to false
+    * The `deliveredUnits` value is the final dose as reported by the pump manager and is used by *Loop* to update the earlier estimates *Loop* assumed for this event
+
+> ![figure showing event details for bolus](../setup/img/insulin-event-detail-bolus.svg){width="700"}
+{align="center"}
+
+### Automatic Temporary Basal Rate Example
+
+The graphic below shows an automatic temporary basal rate (TBR) event. The `automatic: true` indicates this was an automatic event initiated by *Loop*. 
+
+* The left side shows a temporary basal rate (TBR) in progress
+    * The variable `isMutable` remains true while the TBR is in progress
+    * The `deliveredUnits` value is set to `nil` to indicate the final amount is not yet known
+    * The value for `units` is the current temporary basal rate (in U/hr)
+    * The end date is based on the planned duration for this TBR
+* The right side shows this same event once it is finalized. In this case, the TBR was superceded by another command
+    * The end date was updated to show the actual end time for this TBR
+    * The variable `isMutable` is set to false
+    * The `deliveredUnits` value is the final dose as reported by the pump manager and is used by *Loop* to update the earlier esimates *Loop* assumed for this event
+
+> ![figure showing event details for a temporary basal rate](../setup/img/insulin-event-detail-tbr.svg){width="700"}
+{align="center"}
+
+## Remove Insulin That Was Not Given
+
+If a site was not absorbing, or a tubed pump was not attached, you may want to remove insulin that *Loop* thinks was given. This is done in both the *Loop* app and *Apple* Health, and must be done with care.
+
+Before you try it, read [How does *Loop* use *Apple* HealthKit](../faqs/apple-health-faqs.md#how-does-loop-use-apple-healthkit){: target="_blank" }, especially [Insulin and *Apple* HealthKit](../faqs/apple-health-faqs.md#insulin-and-apple-healthkit){: target="_blank" }.
