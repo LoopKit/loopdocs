@@ -13,6 +13,11 @@ The same technique is used and the same six <code>Secrets</code> are used for ma
 
 * Did you start building with your personal account and want to switch to the recommended organization account for buiding?: [Switch to a GitHub Organization Account](#switch-to-a-github-organization-account)
 
+!!! warning "Start Actions Outside US Business Hours"
+    The same rule applies to other apps: start each action (`Validate Secrets`, `Add Identifiers`, `Create Certificates` and the build action) outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend). At other times, *GitHub* is often too busy to run the action and it fails. See [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
+
+    Some apps need a kind of build computer that is even harder to get. If an action fails even at these times, try again later, for example on the weekend.
+
 ### Updating / Rebuilding Other Apps
 
 If you are coming to this page to update one of the other apps, follow the [How to Update or Rebuild](bb-update.md#how-to-update-or-rebuild){: target="_blank" } instructions provided for the *Loop* app, but substitute the repository name for the app you want to rebuild for all references to&nbsp;*<span translate="no">LoopWorkspace</span>*.

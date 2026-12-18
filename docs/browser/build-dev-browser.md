@@ -87,10 +87,9 @@ No one-time changes are required. This assumes you built main after the release 
 !!! info "Browser Build Changes in the `dev` Branch"
     The `dev` branch changes how the build actions work. You do not need to do anything, but you will see these differences in your Actions list:
 
-    * A new action, `Weekly Build`, runs the automatic build every Saturday; see [Automatic Update & Build](#automatic-update-build)
-    * `4. Build Loop` no longer has its own schedule; start it by hand whenever you want a build
+    * There is no automatic build; start `4. Build Loop` by hand at least once a month; see [Automatic Update & Build](#automatic-update-build)
     * A normal `4. Build Loop` run has just two jobs, `Check status` and `Build`
-        * Certificates are fixed only when a build fails because of them; see [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" } and pick the `Loop 4` tab
+        * Certificates are fixed only when a build fails because of them; see [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" }
     * The action named `zzz Phasing Out` (the `build_loop_auto.yml` file) is gone; most people never changed it, but if you added customization lines to that file, move them to `build_loop.yml`
 
 ### Build `Branch`
@@ -102,6 +101,8 @@ If you have one branch as default, for example `main`, and choose to build a dif
 ![build loop using github actions](img/action-04-build-loop.svg){width="700"}
 {align="center"}
 
+--8<-- "includes/bb-action-times.md"
+
 #### Refresh, Do Not Repeat
 
 !!! tip "Hit Refresh"
@@ -112,7 +113,7 @@ If you have one branch as default, for example `main`, and choose to build a dif
 
 ## Automatic Update & Build
 
-The [Automatic Update & Build](automatic.md){: target="_blank" } features are applied to the default branch of your repository. Normally this is the `main` branch. If you are a developer or tester who wants the `dev` branch to be built automatically, you must configure it as your default branch. Be aware that for this situation, you will not get automatic updates of released code.
+The [Automatic Update & Build](automatic.md){: target="_blank" } features are applied to the default branch of your repository. Normally this is the `main` branch. The `dev` branch has no automatic build, so making `dev` your default branch does not get you automatic builds of `dev`. It also means you no longer get automatic updates of released code.
 
 Most people should keep `main` as default and make a considered decision when to launch a manual build of the `dev` branch. At that time, it will automatically update to the latest `dev` commit unless you have modified your settings with special `Variables`: [Modify Automatic Building](automatic.md#modify-automatic-building){: target="_blank" }.
 
@@ -120,11 +121,9 @@ Your default branch is the branch your fork shows first. *GitHub* runs automatic
 
 * **Default branch is `main`:** the schedule in `4. Build Loop` on `main` is used, and *GitHub* often disables it; see [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
     * When you build `dev` by hand, you still get the `dev` version of `4. Build Loop`, with its [new certificate handling](automatic.md#automatic-certificates){: target="_blank" }
-* **Default branch is `dev`:** the `Weekly Build` action runs every Saturday at 03:17 UTC and starts `4. Build Loop` for you
-    * It builds if `dev` has new code, and on the second Saturday of the month even without new code; any other Saturday the run stops itself (grey stop sign)
-    * It works even when *GitHub* shows `4. Build Loop` as disabled, so you do not need to enable `4. Build Loop`
-    * `Weekly Build` shows in your Actions list only when `dev` is your default branch
-    * See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab
+* **Default branch is `dev`:** there is no automatic build; `dev` has no schedule
+    * Start `4. Build Loop` by hand at least once a month; it updates your fork to the latest `dev` code and builds
+    * See [Automatic Build](automatic.md#automatic-build){: target="_blank" }
 
 ## Change Default `Branch`
 

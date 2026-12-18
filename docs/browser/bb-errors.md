@@ -84,6 +84,13 @@ If you get an error in an Action. Click on the link and scroll down to view the 
 ![graphic with an example validate secret error](img/example-annotation.png){width="800"}
 {align="center"}
 
+### *GitHub* Was Too Busy
+
+If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", *GitHub* had no free build computer.
+
+* Nothing is wrong with your setup or your secrets
+* Start the action again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }
+
 ### Rebuild or New Builder
 
 * If you have successfully built before and this is a rebuild, skip ahead to [Rebuild Errors Quick Reference](#rebuild-errors-quick-reference)
@@ -172,7 +179,7 @@ The automatic build actions are scheduled every Sunday, but *GitHub* often disab
 If you previously disabled building manually, then follow the instructions [here](automatic.md#disable-automatic-actions) but select (rather than unselect) the workflow scope in order to enable automated builds.  
 
 !!! note "*Loop* 4"
-    In the `dev` branch, a separate action, `Weekly Build`, runs the automatic build every Saturday. It works even when *GitHub* shows `4. Build Loop` as disabled, so you do not need to enable `4. Build Loop` for automatic builds. You only need to enable it to start a build by hand from `4. Build Loop`. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
+    In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. If it shows as disabled, enable it first, as shown above. If a run fails and its summary says "GitHub was too busy to run this", nothing is wrong with your setup; try again later. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
 
 ### Rebuild: Create Certificates Error
@@ -186,7 +193,7 @@ These should be a thing of the past - but you must do this step [Add Variable](p
 The Create Certificates Action is incorporated into the Build Action. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.
 
 !!! note "*Loop* 4"
-    In the `dev` branch, `4. Build Loop` builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then `Check certificates after a failed build` and `Build again after fixing certificates` succeed. That is a good result: your app was built. See [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" } and pick the `Loop 4` tab.
+    In the `dev` branch, `4. Build Loop` builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then `Check certificates after a failed build` and `Build again after fixing certificates` succeed. That is a good result: your app was built. See [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" }.
 
 > Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.
 
