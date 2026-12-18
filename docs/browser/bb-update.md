@@ -25,12 +25,12 @@
 
 If you have any issues with your build, provide your GitHub Loopworkspace repository URL to mentors on Facebook or Zulipchat.  Do not post photos or screenshots.
 
-
-    Once a Year certificates must be renewed
+!!! important "Other Requirements"
+    **Once a Year:** certificates must be renewed
 
     * With `Loop 3.6.0` and newer, certificate renewal is automatic once you [Add Variable](prepare-fork.md#add-variable){: target="_blank" }
 
-    One Time: Complete the information for the Digital Service Act Compliance
+    **One Time:** complete the information for the Digital Service Act Compliance
 
     * This is a one-time requirement
     * See [Digital Service Act Compliance](prepare-app.md#digital-service-act-compliance){: target="_blank" } for instructions
