@@ -52,8 +52,6 @@ The instructions provided for building with a browser include settings to automa
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, there is no weekly check, so you do not see skipped builds. Every run is one you start by hand, and it always builds.
 
 
@@ -94,8 +92,6 @@ The instructions provided for building with a browser include settings to automa
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. Skip ahead to [What Manual Action is Required?](#what-manual-action-is-required) and pick the `Loop 4` tab.
 
 
@@ -117,8 +113,6 @@ The instructions provided for building with a browser include settings to automa
     This keeps the most recent version of your app available in *TestFlight* for you to install when you are ready. This manual enable step should be required no more frequently than every 60 days, however, best to make it a monthly habit to check.
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, there is no automatic build. Build by hand at least once a month.
 
@@ -159,8 +153,6 @@ Your build may fail for other reasons - most common is forgetting to sign your u
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, none of these events are scheduled. The update and the build happen only when you start `4. Build Loop` by hand.
 
 
@@ -195,8 +187,6 @@ The modified design for the build action found in `Loop v3.8.2` and newer is doc
         * if you choose to have a special branch in your fork set to default, the automatic check for updates works for that special branch
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, the build action has no schedule. It runs only when you start it, and then it always builds. See [Automatic Build](#automatic-build) and pick the `Loop 4` tab.
 
@@ -234,8 +224,6 @@ The modified design for the build action found in `Loop v3.8.2` and newer is doc
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, there is no weekly run. You see a run only when you start `4. Build Loop` by hand.
 
 
@@ -251,8 +239,6 @@ The modified design for the build action found in `Loop v3.8.2` and newer is doc
         * Refer to [What Manual Action is Required?](#what-manual-action-is-required)
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, there is no monthly build. Start `4. Build Loop` by hand each month so *TestFlight* always has a recent build.
 
@@ -304,8 +290,6 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, you do not need to do anything new. `4. Build Loop` now looks at your certificates only when a build needs it.
 
     A normal run has just two jobs, `Check status` and `Build`. That needs one build computer (*macOS* runner) instead of three. *GitHub* often has no free build computer during US business hours, so fewer jobs means fewer failed builds.
@@ -349,8 +333,6 @@ You must have the `ENABLE_NUKE_CERTS` variable set to `true` for your *GitHub* o
     * If updated code is detected, the new version of the app will be built and uploaded to TestFlight
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, there is no schedule. `4. Build Loop` runs only when you start it by hand.
 
@@ -438,8 +420,6 @@ You can affect the default behavior:
 
 === "Loop 4"
 
-    --8<-- "includes/loop4-dev-note.md"
-
     In the `dev` branch, there are no scheduled runs, so only `SCHEDULED_SYNC` matters. Set it to `false` if you do not want a build you start by hand to update your fork first. `SCHEDULED_BUILD` has no effect, because a build you start by hand always builds.
 
     See [How to configure a variable](#how-to-configure-a-variable).
@@ -474,8 +454,6 @@ You can affect the default behavior:
     - If you disable only scheduled build (`SCHEDULED_BUILD` set to`false`), the build action runs weekly to check for changes; if there are changes, it will update and build
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     In the `dev` branch, nothing runs on a schedule. The build runs only when you start `4. Build Loop` by hand:
 
@@ -513,8 +491,6 @@ What if I decide I don't want the automatic building feature?
         * It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient
 
 === "Loop 4"
-
-    --8<-- "includes/loop4-dev-note.md"
 
     * In the `dev` branch, nothing builds on its own, so there is nothing to disable
     * If you are taking a break, just do not run `4. Build Loop`; your fork stays as it is
