@@ -9,7 +9,7 @@
 > * See [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
 
 !!! note "*Loop* 4"
-    In the `dev` branch, there is no automatic build. Run `4. Build Loop` by hand each month. See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab.
+    In the `dev` branch, there is no automatic build. Run `4. Build Loop` by hand each month. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
 It is recommended you manually install the new build using *TestFlight* at your convenience.
 

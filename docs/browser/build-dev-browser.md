@@ -89,7 +89,7 @@ No one-time changes are required. This assumes you built main after the release 
 
     * There is no automatic build; start `4. Build Loop` by hand at least once a month; see [Automatic Update & Build](#automatic-update-build)
     * A normal `4. Build Loop` run has just two jobs, `Check status` and `Build`
-        * Certificates are fixed only when a build fails because of them; see [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" } and pick the `Loop 4` tab
+        * Certificates are fixed only when a build fails because of them; see [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" }
     * The action named `zzz Phasing Out` (the `build_loop_auto.yml` file) is gone; most people never changed it, but if you added customization lines to that file, move them to `build_loop.yml`
 
 ### Build `Branch`
@@ -123,7 +123,7 @@ Your default branch is the branch your fork shows first. *GitHub* runs automatic
     * When you build `dev` by hand, you still get the `dev` version of `4. Build Loop`, with its [new certificate handling](automatic.md#automatic-certificates){: target="_blank" }
 * **Default branch is `dev`:** there is no automatic build; `dev` has no schedule
     * Start `4. Build Loop` by hand at least once a month; it updates your fork to the latest `dev` code and builds
-    * See [Automatic Build](automatic.md#automatic-build){: target="_blank" } and pick the `Loop 4` tab
+    * See [Automatic Build](automatic.md#automatic-build){: target="_blank" }
 
 ## Change Default `Branch`
 
