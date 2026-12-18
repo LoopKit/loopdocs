@@ -2688,6 +2688,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#github-was-too-busy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GitHub Was Too Busy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#rebuild-or-new-builder" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5081,6 +5092,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#github-was-too-busy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GitHub Was Too Busy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#rebuild-or-new-builder" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5711,6 +5733,12 @@
 <p>Changes at <em>Apple</em> led to a number of new errors - these do have have nice annotations.</p>
 </blockquote>
 <p align="center"><img alt="graphic with an example validate secret error" src="../img/example-annotation.png" width="800" /></p>
+<h3 id="github-was-too-busy"><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Was Too Busy<a class="headerlink" href="#github-was-too-busy" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no free build computer.</p>
+<ul>
+<li>Nothing is wrong with your setup or your secrets</li>
+<li>Start the action again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see <a href="../bb-overview/#when-to-run-actions" target="_blank">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></a></li>
+</ul>
 <h3 id="rebuild-or-new-builder">Rebuild or New Builder<a class="headerlink" href="#rebuild-or-new-builder" title="Anchor link to this Header on this Page">&para;</a></h3>
 <ul>
 <li>If you have successfully built before and this is a rebuild, skip ahead to <a href="#rebuild-errors-quick-reference">Rebuild Errors Quick Reference</a></li>
@@ -5776,7 +5804,7 @@
 <p>If you previously disabled building manually, then follow the instructions <a href="../automatic/#disable-automatic-actions">here</a> but select (rather than unselect) the <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> scope in order to enable automated builds.  </p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, a separate action, <code>Weekly Build</code>, runs the automatic build every Saturday. It works even when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> shows <code>4. Build Loop</code> as disabled, so you do not need to enable <code>4. Build Loop</code> for automatic builds. You only need to enable it to start a build by hand from <code>4. Build Loop</code>. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a> and pick the <code>Loop 4</code> tab.</p>
+<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is no automatic build, so you always start <code>4. Build Loop</code> by hand. If it shows as disabled, enable it first, as shown above. If a run fails and its summary says "<abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> was too busy to run this", nothing is wrong with your setup; try again later. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a>.</p>
 </div>
 <h3 id="rebuild-create-certificates-error">Rebuild: Create Certificates Error<a class="headerlink" href="#rebuild-create-certificates-error" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>These should be a thing of the past - but you must do this step <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a>.</p>
@@ -5787,7 +5815,7 @@
 <p>The Create Certificates Action is incorporated into the Build Action. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.</p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>4. Build Loop</code> builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then <code>Check certificates after a failed build</code> and <code>Build again after fixing certificates</code> succeed. That is a good result: your app was built. See <a href="../automatic/#automatic-certificates" target="_blank">Automatic Certificates</a> and pick the <code>Loop 4</code> tab.</p>
+<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>4. Build Loop</code> builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then <code>Check certificates after a failed build</code> and <code>Build again after fixing certificates</code> succeed. That is a good result: your app was built. See <a href="../automatic/#automatic-certificates" target="_blank">Automatic Certificates</a>.</p>
 </div>
 <blockquote>
 <p>Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.</p>

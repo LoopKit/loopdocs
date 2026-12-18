@@ -4526,6 +4526,10 @@
 <p>The <code>workflows</code> are now displayed on the left side as shown in the graphic below. (Dismiss the <code>Actions Enabled</code> message using the <code>X</code> near the upper right side if it appears).</p>
 <p align="center"><img alt="workflows displayed" src="../img/gh-workflows-enabled.svg" width="700" /></p>
 <h2 id="validate-secrets">Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code><a class="headerlink" href="#validate-secrets" title="Anchor link to this Header on this Page">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Start <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Outside US Business Hours</p>
+<p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is often too busy during US business hours to run an action, and the action fails. Currently, start actions on a weekday between 8 pm and 4 am US Eastern Time (01:00 to 09:00 <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr>), or any time on the weekend. This applies to every action: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. See <a href="../bb-overview/#when-to-run-actions" target="_blank">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></a>.</p>
+</div>
 <details class="abstract">
 <summary>Section Summary (click to open/close)</summary>
 <p>This step validates most of your six <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> and provides error messages if it detects an issue with one or more.</p>

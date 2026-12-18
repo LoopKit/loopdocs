@@ -5010,15 +5010,18 @@
 </ul>
 </details>
 <p>If you have any issues with your build, provide your <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Loopworkspace <abbr title="contains project files and each file's revision history">repository</abbr> <abbr title="website address (Uniform Resource Locator)">URL</abbr> to mentors on Facebook or Zulipchat.  Do not post photos or screenshots.</p>
-<div class="highlight"><pre><span></span><code>Once a Year certificates must be renewed
-
-* With `Loop 3.6.0` and newer, certificate renewal is automatic once you [Add Variable](prepare-fork.md#add-variable){: target=&quot;_blank&quot; }
-
-One Time: Complete the information for the Digital Service Act Compliance
-
-* This is a one-time requirement
-* See [Digital Service Act Compliance](prepare-app.md#digital-service-act-compliance){: target=&quot;_blank&quot; } for instructions
-</code></pre></div>
+<div class="admonition important">
+<p class="admonition-title">Other Requirements</p>
+<p><strong>Once a Year:</strong> certificates must be renewed</p>
+<ul>
+<li>With <code>Loop 3.6.0</code> and newer, certificate renewal is automatic once you <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a></li>
+</ul>
+<p><strong>One Time:</strong> complete the information for the Digital Service Act Compliance</p>
+<ul>
+<li>This is a one-time requirement</li>
+<li>See <a href="../prepare-app/#digital-service-act-compliance" target="_blank">Digital Service Act Compliance</a> for instructions</li>
+</ul>
+</div>
 <details class="abstract" open="open">
 <summary>Page Summary (click to open/close)</summary>
 <p><strong>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app must be updated at least every 90 days when you build with a browser - this is <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> requirement.</strong></p>
@@ -5049,6 +5052,10 @@ One Time: Complete the information for the Digital Service Act Compliance
 </li>
 </ul>
 <h3 id="how-to-update-or-rebuild">How to Update or Rebuild<a class="headerlink" href="#how-to-update-or-rebuild" title="Anchor link to this Header on this Page">&para;</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Start <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Outside US Business Hours</p>
+<p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is often too busy during US business hours to run an action, and the action fails. Currently, start actions on a weekday between 8 pm and 4 am US Eastern Time (01:00 to 09:00 <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr>), or any time on the weekend. This applies to every action: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. See <a href="../bb-overview/#when-to-run-actions" target="_blank">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></a>.</p>
+</div>
 <div class="admonition abstract">
 <p class="admonition-title">Summary of Update Steps</p>
 <ol>
@@ -5263,6 +5270,10 @@ One Time: Complete the information for the Digital Service Act Compliance
 <p>This is Step 3 of 5 - this is always required.</p>
 </blockquote>
 <h4 id="build-the-app">Build the App<a class="headerlink" href="#build-the-app" title="Anchor link to this Header on this Page">&para;</a></h4>
+<div class="admonition warning">
+<p class="admonition-title">Start <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Outside US Business Hours</p>
+<p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is often too busy during US business hours to run an action, and the action fails. Currently, start actions on a weekday between 8 pm and 4 am US Eastern Time (01:00 to 09:00 <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr>), or any time on the weekend. This applies to every action: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. See <a href="../bb-overview/#when-to-run-actions" target="_blank">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></a>.</p>
+</div>
 <p>Refer to graphic below as you follow the steps to build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. The numbers highlighted in the graphic correspond to numbers in parentheses in the bullet list below:</p>
 <ul>
 <li>(1) Click on the <code>Actions</code> tab</li>
@@ -5272,7 +5283,7 @@ One Time: Complete the information for the Digital Service Act Compliance
 </li>
 <li>(3) If the action shows as disabled, click <code>Enable workflow</code>; otherwise skip this step<ul>
 <li>If you see <code>4. Build Loop Auto</code> or <code>4. Build Loop Manual</code>, your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> is older than v3.14.12: update to the latest version of <code>main</code> and return to actions</li>
-<li>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), you only need to enable <code>4. Build Loop</code> to start a build by hand; the automatic build runs from the <code>Weekly Build</code> action</li>
+<li>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), there is no automatic build, so this is how you build every time</li>
 </ul>
 </li>
 <li>(4) Look on the right and click <code>Run workflow</code> to  see the dropdown</li>
@@ -5285,7 +5296,7 @@ One Time: Complete the information for the Digital Service Act Compliance
 <p>If a new release is announced at <a href="../../version/releases/#current-release" target="_blank">Current Release</a>, look to see if there are instructions about extra steps required with the release. </p>
 <blockquote>
 <p>When <code>Loop 3.14.12</code> was released, the schedule moved back to the <code>build_loop.yml</code> file. Only if you added customizations to the <code>build_loop_auto.yml</code> file, copy them into <code>build_loop.yml</code>. This is a one-time action, only needed for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a>.</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), the automatic build moved again, to a new action called <code>Weekly Build</code>, and the <code>zzz Phasing Out</code> action (the <code>build_loop_auto.yml</code> file) was removed. See <a href="../build-dev-browser/#one-time-changes" target="_blank">Build <code>dev</code> with Browser: One-Time Changes</a>.</p>
+<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), there is no automatic build, and the <code>zzz Phasing Out</code> action (the <code>build_loop_auto.yml</code> file) was removed. See <a href="../build-dev-browser/#one-time-changes" target="_blank">Build <code>dev</code> with Browser: One-Time Changes</a>.</p>
 <p>Check out the <a href="#ahead-and-behind">Ahead and Behind</a> instructions.</p>
 </blockquote>
 <p>If you are using the dev <abbr title="version of code within a single repository or workspace repository">branch</abbr>, the update steps are the same, but review information on this page: <a href="../build-dev-browser/" target="_blank">Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> dev with Browser</a>.</p>

@@ -2377,6 +2377,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-to-run-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When to Run Actions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#step-by-step-build-process" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4692,6 +4703,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-to-run-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When to Run Actions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#step-by-step-build-process" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4856,6 +4878,43 @@
 <ul>
 <li><strong>Documentation:</strong> <a href="https://github.com/LoopKit/LoopWorkspace/blob/main/fastlane/testflight.md" target="_blank">Using <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> + FastLane to deploy to <abbr title="a method to distribute apps without direct connection">TestFlight</abbr></a></li>
 <li><strong>Video Guide:</strong> <a href="https://www.youtube.com/watch?v=kiu5ho0MTW8">How to Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> With a Web Browser</a> (shows version 3.2.3; some steps simplified in 3.4.1+, others added when an <em>Apple</em> interface was changed))</li>
+</ul>
+<hr />
+<h2 id="when-to-run-actions">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><a class="headerlink" href="#when-to-run-actions" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>You build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app by starting <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> actions: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. Each one needs a build computer from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> has too few of them during US business hours.</p>
+<div class="admonition warning">
+<p class="admonition-title">Start <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Outside US Business Hours</p>
+<p>Plan your work so you start every action at one of the times below. Other steps, like collecting secrets or setting up <em>App Store Connect</em>, can be done at any time.</p>
+<p>These are the current recommended times. They may change as <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> changes.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Time</th>
+<th style="text-align: left;">Weekdays (Monday to Friday)</th>
+<th style="text-align: left;">Weekend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">US Eastern</td>
+<td style="text-align: left;">8 pm to 4 am</td>
+<td style="text-align: left;">any time</td>
+</tr>
+<tr>
+<td style="text-align: left;"><abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr></td>
+<td style="text-align: left;">01:00 to 09:00</td>
+<td style="text-align: left;">any time</td>
+</tr>
+</tbody>
+</table>
+<p>Outside the US Eastern time zone, use the <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr> row and convert it to your local time.</p>
+</div>
+<p>If you start an action at another time:</p>
+<ul>
+<li>The action may wait about 15 minutes, then fail with the message "The job was not acquired by Runner of type hosted even after multiple attempts"</li>
+<li>In the summary of the run, you may also see "<abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> was too busy to run this"</li>
+<li>This only means <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no free build computer; nothing is wrong with your setup or your secrets</li>
+<li>Start the action again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend)</li>
 </ul>
 <hr />
 <h2 id="step-by-step-build-process">Step-by-Step Build Process<a class="headerlink" href="#step-by-step-build-process" title="Anchor link to this Header on this Page">&para;</a></h2>
