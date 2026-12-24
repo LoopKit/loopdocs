@@ -17,7 +17,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G7 or ONE+](#dexcom-g7-or-one)
         * [Libre](#libre) **(v3.4 or newer)**
             * Only some Libre sensors are supported; some have encryption that blocks use with open-source apps
-            * Coming soon *Libre* 3/3 Plus and American *Libre* 2 support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
+            * Coming soon support for all *Libre* 2 and *Libre* 3/3 Plus sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
         * [Eversense E3/365](#eversense-e3365) **v3.14.2 or newer**
     * CGMs that require active internet (WiFi or Cell)
         * [*Dexcom Share*](#dexcom-share-as-a-cgm)
@@ -33,8 +33,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G6 or ONE](#dexcom-g5-g6-one)
         * [Dexcom G7, ONE+ or Stelo](#dexcom-g7-or-one), with or without the *Dexcom* app
         * [Libre](#libre)
-            * *Libre* 3 and 3 Plus are supported
-            * American *Libre* 2 is supported
+            * All *Libre* 2, and *Libre* 3 and 3 Plus, are supported
             * Other *Libre* sensors work the same as in *Loop* 3; some have encryption that blocks use with open-source apps
         * [Eversense E3/365](#eversense-e3365)
     * CGMs that require active internet (WiFi or Cell)
@@ -187,21 +186,20 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 === "Loop 3"
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
-    * European *Libre* 2/2+ can be used directly or via transmitter
-    * American *Libre* 2 is not supported
+    * European *Libre* 2/2+ with gen 1 security can be used directly or via transmitter
+    * *Libre* 2 with gen 2 security is not supported
     * *Libre* 3/3 Plus is not supported
 
-    > Coming soon *Libre* 3/3 Plus and American *Libre* 2 support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
+    > Coming soon support for all *Libre* 2 and *Libre* 3/3 Plus sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
 === "Loop 4"
 
     --8<-- "includes/loop4-dev-note.md"
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
-    * European *Libre* 2/2+ can be used directly or via transmitter
-    * American *Libre* 2 can be used directly
-        * The first time you pair one, your phone needs an internet connection; if it is offline, the *Loop* app shows a message, so connect to the internet and scan again
-        * So far, this was tested only with a *Libre* 2 sold in the US
+    * All *Libre* 2 sensors, gen 1 and gen 2 security, can be used directly
+        * European *Libre* 2/2+ with gen 1 security can also be used via transmitter
+        * The first time you pair a gen 2 sensor, your phone needs an internet connection; if it is offline, the *Loop* app shows a message, so connect to the internet and scan again
     * *Libre* 3/3 Plus can be used directly
 
 !!! tip "Connecting to Libre"
