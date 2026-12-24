@@ -548,7 +548,7 @@ Additional translations were imported from lokalise.
 **Miscellaneous Features**
 
 * Brings in pretty print for pump event details: [Loop PR 2403](https://github.com/LoopKit/Loop/pull/2403) and [LoopKit PR 586](https://github.com/LoopKit/LoopKit/pull/586)
-    * makes the details much easier to interpret, see [Event History and Details](../setup/displays.md#event-history-and-details){: target="_blank" }
+    * makes the details much easier to interpret, see [Event History and Details](../troubleshooting/pump-event-details.md#event-history-and-details){: target="_blank" }
     * adds a localized date to the pump event display
 * Updates support files for Browser Build
 * Updates translations

@@ -31,20 +31,14 @@ The first time you open the *Loop* app on your phone, it takes you through the O
 
 ### Experienced Loopers
 
-* Skim these 3 pages before you touch any buttons on your app
-    * [Onboarding](onboarding.md)
-        * Read in detail [Onboarding: Experienced Loopers](onboarding.md#experienced-loopers)
-    * [Add CGM](add-cgm.md)
-    * [Add Pump](add-pump.md)
-        * If switching to DASH, read [Change Pump Type](add-pump.md#change-pump-type)
-* Read the rest of the pages listed under [All Loopers](#all-loopers), below
-    - Some of the screens and user interface changed with Loop 3
-    - Many of the new Loop 3 features are described
-    - Reach out if information is missing or needs to be clarified, [suggestions](../faqs/improve-loopdocs.md) are always welcome
-* LoopDocs design
-    * Sections specific to experienced Loopers are after the sections for new Loopers
-    * The goal is to make LoopDocs easier for new Loopers to navigate
-    * Experienced Loopers can scroll ahead, check the page table of contents or use the search feature
+When you build over your existing *Loop* app, there is no onboarding. The app just builds, and you keep your settings, presets and connected CGM and pump. This is true when you update *Loop* 3 and when you build *Loop* 4 over *Loop* 3.
+
+If the *Loop* app is new on that phone, follow the steps for [Brand New Loopers](#brand-new-loopers).
+
+!!! info "*Loop* 4"
+    When you move to *Loop* 4, the main screen looks different and there are many new features, such as redesigned Presets, Glucose Alerts and Statistics. *Loop* 4 also adds a new option in Algorithm Experiments. Pages that differ for *Loop* 4 have `Loop 3` and `Loop 4` tabs.
+
+    Before you move, read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }.
 
 ### All Loopers
 
