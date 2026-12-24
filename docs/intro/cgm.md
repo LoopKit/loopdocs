@@ -8,9 +8,9 @@
     - *Dexcom* G7 (10-day and 15-day) and ONE+
         * *Dexcom Stelo*: `dev` branch (*Loop* 4) only
     - *Libre* sensors:
-        * European *Libre* 2 and 2 Plus with gen 1 security
+        * European *Libre* 2/2+ Gen 1
         * *Libre* 1, with a *miaomiao* or *Bubble* transmitter
-        * All other *Libre* 2, and *Libre* 3 and 3 Plus: `dev` branch (*Loop* 4) only
+        * All other *Libre* 2/2+ (Gen 2), and *Libre* 3/3+: `dev` branch (*Loop* 4) only
     - *Eversense* E3 and 365
 
 !!! question "FAQs"
@@ -38,9 +38,9 @@ The *Dexcom* G7 (10-day and 15-day) and ONE+ send readings to the *Dexcom* app o
 
 ## *Libre* CGM
 
-* European *Libre* 2 and 2 Plus sensors with gen 1 security can be read directly, or with an optional transmitter
+* European *Libre* 2/2+ Gen 1 sensors can be read directly, or with an optional transmitter
 * *Libre* 1 sensors need a *miaomiao* or *Bubble* transmitter
-* All other *Libre* 2 sensors (gen 2 security), and *Libre* 3 and 3 Plus, work only in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4), for experienced users
+* All other *Libre* 2/2+ sensors (Gen 2), and *Libre* 3/3+, work only in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} (*Loop* 4), for experienced users
 * For other options, see [CGM Customization](../faqs/cgm-faqs.md#cgm-customization){: target="_blank" }
 
 ## *Eversense* E3 and 365 CGM

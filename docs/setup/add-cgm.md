@@ -17,7 +17,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G7 or ONE+](#dexcom-g7-or-one)
         * [Libre](#libre) **(v3.4 or newer)**
             * Only some Libre sensors are supported; some have encryption that blocks use with open-source apps
-            * Coming soon support for all *Libre* 2 and *Libre* 3/3 Plus sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
+            * Coming soon support for all *Libre* 2/2+ and *Libre* 3/3+ sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
         * [Eversense E3/365](#eversense-e3365) **v3.14.2 or newer**
     * CGMs that require active internet (WiFi or Cell)
         * [*Dexcom Share*](#dexcom-share-as-a-cgm)
@@ -33,7 +33,7 @@ Loop can be connected to the following CGMs:
         * [Dexcom G6 or ONE](#dexcom-g5-g6-one)
         * [Dexcom G7, ONE+ or Stelo](#dexcom-g7-or-one), with or without the *Dexcom* app
         * [Libre](#libre)
-            * All *Libre* 2, and *Libre* 3 and 3 Plus, are supported
+            * All *Libre* 2/2+ and *Libre* 3/3+ sensors are supported
             * Other *Libre* sensors work the same as in *Loop* 3; some have encryption that blocks use with open-source apps
         * [Eversense E3/365](#eversense-e3365)
     * CGMs that require active internet (WiFi or Cell)
@@ -186,26 +186,26 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 === "Loop 3"
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
-    * European *Libre* 2/2+ with gen 1 security can be used directly or via transmitter
-    * *Libre* 2 with gen 2 security is not supported
-    * *Libre* 3/3 Plus is not supported
+    * European *Libre* 2/2+ Gen 1 sensors can be used directly or via transmitter
+    * *Libre* 2/2+ Gen 2 sensors are not supported
+    * *Libre* 3/3+ is not supported
 
-    > Coming soon support for all *Libre* 2 and *Libre* 3/3 Plus sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
+    > Coming soon support for all *Libre* 2/2+ and *Libre* 3/3+ sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
 === "Loop 4"
 
     --8<-- "includes/loop4-dev-note.md"
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
-    * All *Libre* 2 sensors, gen 1 and gen 2 security, can be used directly
-        * European *Libre* 2/2+ with gen 1 security can also be used via transmitter
-        * The first time you pair a gen 2 sensor, your phone needs an internet connection; if it is offline, the *Loop* app shows a message, so connect to the internet and scan again
-    * *Libre* 3/3 Plus can be used directly
+    * All *Libre* 2/2+ sensors, Gen 1 and Gen 2, can be used directly
+        * European *Libre* 2/2+ Gen 1 sensors can also be used via transmitter
+        * The first time you pair a Gen 2 sensor, your phone needs an internet connection; if it is offline, the *Loop* app shows a message, so connect to the internet and scan again
+    * *Libre* 3/3+ can be used directly
 
 !!! tip "Connecting to Libre"
     The first reading for a new sensor will often take 2-4 minutes. This is due to some technicalities on how the Libre sensor announces its presence via Bluetooth.
 
-Part of the problem with Libre sensors is that there are differences in region, type and "security generations" which makes it hard to account for all variants. For example, the Libre 2 US has a different "security generation" than European Libre 2 sensors (different encryption in the data transmitted over Bluetooth).
+Part of the problem with Libre sensors is that there are differences in region, type and "security generations" which makes it hard to account for all variants. Gen 1 and Gen 2 are the "security generations" of the *Libre* 2/2+: they encrypt the data sent over Bluetooth differently. For example, the *Libre* 2 sold in the US is Gen 2.
 
 Libre sensors that are unsupported: Libre Pro, Libre H, and Libre Sense Glucose Sport Biosensors.
 
@@ -307,7 +307,7 @@ In addition to the risks of missing data, if the internet is not reliable, you m
     
     There are third-party apps that bring some models of Libre data to your Loop phone. Customization instructions are provided at the `Loop and Learn` website: [New CGM and Pump](https://www.loopandlearn.org/custom-code-add-cgm-pump/) that explain how to modify Loop to add a CGM or Pump that is not part of the released `Loop` code.
     
-    It is suggested that you use Open Loop during warmup until the new sensor begins to provide reasonable data. This is especially important with European Libre 2 using a direct Bluetooth connection.
+    It is suggested that you use Open Loop during warmup until the new sensor begins to provide reasonable data. This is especially important with European *Libre* 2/2+ using a direct Bluetooth connection.
 
 ![Nightscout Remote CGM acknowledgement screen](img/nightscout-cgm-acknowledge.svg){width="350"}
 {align="center"}
