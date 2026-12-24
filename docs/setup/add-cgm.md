@@ -34,7 +34,6 @@ Loop can be connected to the following CGMs:
         * [Dexcom G7, ONE+ or Stelo](#dexcom-g7-or-one), with or without the *Dexcom* app
         * [Libre](#libre)
             * All *Libre* 2/2+ and *Libre* 3/3+ sensors are supported
-            * Other *Libre* sensors work the same as in *Loop* 3; some have encryption that blocks use with open-source apps
         * [Eversense E3/365](#eversense-e3365)
     * CGMs that require active internet (WiFi or Cell)
         * [*Dexcom Share*](#dexcom-share-as-a-cgm)
@@ -187,7 +186,7 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
     * European *Libre* 2/2+ Gen 1 sensors can be used directly or via transmitter
-        * To use one directly, follow the steps in [Start a Libre 2/2+ Sensor](#start-a-libre-22-sensor)
+        * To use one directly, follow the steps in [Start Warmup for a Libre 2/2+ Sensor](#start-warmup-for-a-libre-22-sensor)
     * *Libre* 2/2+ Gen 2 sensors are not supported
     * *Libre* 3/3+ is not supported
 
@@ -198,7 +197,7 @@ You do **NOT** need your Share account info listed in Loop settings if you are u
     --8<-- "includes/loop4-dev-note.md"
 
     * *Libre* 1 is supported but must use a third-party transmitter (miaomiao and bubble transmitters are supported)
-    * All *Libre* 2/2+ sensors, Gen 1 and Gen 2, can be used directly; follow the steps in [Start a Libre 2/2+ Sensor](#start-a-libre-22-sensor)
+    * All *Libre* 2/2+ sensors, Gen 1 and Gen 2, can be used directly; follow the steps in [Start Warmup for a Libre 2/2+ Sensor](#start-warmup-for-a-libre-22-sensor)
         * European *Libre* 2/2+ Gen 1 sensors can also be used via transmitter
         * The first time you pair a Gen 2 sensor, your phone needs an internet connection; if it is offline, the *Loop* app shows a message, so connect to the internet and scan again
     * *Libre* 3/3+ can be used directly
@@ -210,9 +209,9 @@ Part of the problem with Libre sensors is that there are differences in region, 
 
 Libre sensors that are unsupported: Libre Pro, Libre H, and Libre Sense Glucose Sport Biosensors.
 
-#### Start a Libre 2/2+ Sensor
+#### Start Warmup for a Libre 2/2+ Sensor
 
-The *Loop* app cannot start a new *Libre* 2/2+ sensor. To use the sensor directly with the *Loop* app:
+The *Loop* app cannot start warmup for a new *Libre* 2/2+ sensor. To use the sensor directly with the *Loop* app:
 
 1. Start the sensor with the *Libre* app, which begins the warmup
 1. Right away, before the warmup ends, turn off Bluetooth for the *Libre* app: in the iPhone Settings app, find the *Libre* app in the list of apps and turn off its Bluetooth permission
