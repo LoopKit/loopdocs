@@ -105,7 +105,7 @@ There are other Authentication apps available. Here are a few options that you c
 
 ## FAQs on Remote Overrides
 
-Don't forget to read [*Loopdocs*: Overrides](../operation/features/overrides.md). 
+Don't forget to read [*Loopdocs*: Presets (Overrides)](../operation/features/overrides.md).
 
 For remote overrides in particular:
 
@@ -122,13 +122,13 @@ For remote overrides in particular:
    **Answer**: Yes. There will be a grey bar with the name of the override noted and the *Loop pill* will display the targets and duration. Remember, there is a KNOWN issue with the grey bars, so use the *pill* as your best guide.
 
 1. **Can a looper cancel a remote override**?  
-   **Answer**: Yes. They can tap the heart icon <font color="blue">:fontawesome-solid-heart-pulse:</font> in&nbsp;_<span translate="no">Loop</span>_&nbsp;so that it is no longer highlighted. This turns off the override, regardless of where it was initiated.
+   **Answer**: Yes. They can tap the heart icon <font color="blue">:fontawesome-solid-heart-pulse:</font> in&nbsp;_<span translate="no">Loop</span>_&nbsp;so that it is no longer highlighted. This turns off the override, regardless of where it was initiated. In *Loop* 4 (`dev` branch), they tap the blue banner at the top of the main screen and then **End Preset**.
 
-1. **I set a remote override in *Nightscout* but the Looper tapped the heart symbol <font color="blue">:fontawesome-solid-heart-pulse:</font> in the *Loop* app, so the override turned off. Will the override get reinstated  the next time&nbsp;_<span translate="no">Loop</span>_&nbsp;completes with internet access?**  
+1. **I set a remote override in *Nightscout* but the Looper turned it off in the *Loop* app. Will the override get reinstated  the next time&nbsp;_<span translate="no">Loop</span>_&nbsp;completes with internet access?**  
    **Answer**: No. The *APN* is only sent once. You can set the remote override again if need be.
 
 1. **Can I schedule a remote override ahead of time using Nightscout?**    
-   **Answer**: No. When you set a remote override in *Nightscout*, it starts immediately and lasts for the duration programmed for that override in the *Loop* app. You can only set an override in advance using the *Loop* app.
+   **Answer**: No. When you set a remote override in *Nightscout*, it starts immediately and lasts for the duration programmed for that override in the *Loop* app. You can only set an override in advance using the *Loop* app. In *Loop* 4 (`dev` branch), the *Loop* app does not start a scheduled preset by itself: it sends a reminder, and the Looper must tap **Yes, Start Now**.
 
 ## Remote Commands
 
