@@ -430,9 +430,13 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
     To see how your presets worked out, tap **Presets** in the toolbar, scroll down and tap **Performance History**. It lists the presets you used in the last 7 days. Each one is shown with the name and settings it had when it ran, even if you changed or deleted the preset later. A preset you did not save is listed as `Single Use Preset`.
 
-    <!-- SCREENSHOT TO ADD: loop4-preset-history.png, list on the left and one summary on the right -->
+    Tap one to see a summary: starting and average glucose, time in range, total carbs, total bolus and time in automation.
 
-    Tap one to see a summary: starting and average glucose, time in range, total carbs, total bolus and time in automation. The part that covers the 6 hours after the preset is ready 6 hours after the preset ends.
+    * **During Preset** covers the time the preset was running
+    * **Preset +6 Hours** also includes the 6 hours after the preset ended, so it is ready 6 hours after the end
+
+    ![four Loop 4 screens: Performance History on the Presets screen, the list, a summary during the preset, a summary with 6 more hours](img/loop4-preset-history.png){width="750"}
+    {align="center"}
 
 ## Apple Watch
 
@@ -444,9 +448,10 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
     Open the presets on your watch, tap the one you want and turn the Digital Crown to start it. To end a running preset, open it and turn the Digital Crown again.
 
-    If you turned off **Show Activity Presets** on your phone, they are not on your watch either.
+    ![Loop 4 watch screen for a preset, with Turn Digital Crown to Start](img/loop4-watch-preset.png){width="200"}
+    {align="center"}
 
-    <!-- SCREENSHOT TO ADD: loop4-watch-presets.png, preset list and Turn Digital Crown to Start -->
+    If you turned off **Show Activity Presets** on your phone, they are not on your watch either.
 
 ## Remote Overrides
 
