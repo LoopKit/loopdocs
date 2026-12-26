@@ -1,6 +1,6 @@
 ## Preset or Override?
 
-*Loop* calls these **presets**. Mentors, posts in Facebook and Zulipchat, and *Nightscout* often call them **overrides**. They mean the same thing.
+*Loop* calls this a **preset**. Mentors, posts in Facebook and Zulipchat, and *Nightscout* often call it an **override**. They mean the same thing.
 
 A preset changes selected settings for a limited time, for example while you exercise or when you are sick.
 
@@ -8,59 +8,54 @@ A preset changes selected settings for a limited time, for example while you exe
 
 **Please do not use this feature until you understand it.**
 
-Many new Loopers interpret Loop Presets as a one-for-one replacement for manual pump options where a temporary basal was applied for a particular activity. Although Loop Presets can help in a situation where you previously used a temporary basal rate, presets are more powerful.
+Many new Loopers think a preset is the same as a temporary basal rate on a manual pump. It is not. A preset can help in the same situations, but it can change much more than your basal rate.
 
-!!! danger "Changing Overall Insulin Needs is NOT like Manual Pump Temp Basal Change"
-    Loop Presets are **not** the same as adjusting temporary basal on a manual pump. The easiest way to restrict basal rates with an automated system is to raise your correction target temporarily. In some cases, you may need to also adjust insulin needs, but begin just by changing that target.
+!!! danger "Changing Overall Insulin Needs is NOT like a Temporary Basal Rate"
+    If you want less insulin for a while, start with a preset that only raises your correction range. This is the easiest way to lower insulin delivery with an automated system. Change insulin needs only if a higher range is not enough.
 
-    When you modify insulin needs, you are affecting **basal rates**, **carb ratios**, and **insulin sensitivity factors (ISF)** for the duration of the preset.
+    Insulin needs changes three settings at the same time while the preset is on: your **basal rates**, your **carb ratios (CR)** and your **insulin sensitivity factors (ISF)**.
 
-    A common mistake is to think selecting a preset with 10% Overall Insulin Needs is like selecting 10% basal rate with a manual pump. **With Loop, that selection modifies all your normal settings by a factor of 10!**
+    A common mistake is to think that 10% overall insulin needs is like a 10% basal rate on a manual pump. **With *Loop*, 10% changes all three settings by a factor of 10!**
 
 ## Manual Temp Basal
 
-Sometimes you need to set a manual temp basal and you need it to keep working whether or not you are near your gear. How you do this depends on your pump:
+Sometimes you need a temporary basal rate that keeps working when you are away from your phone. For that, set a manual temp basal. How you do this depends on your pump:
 
 * **All pumps except Medtronic**: set it in the *Loop* app. Tap your pump on the main screen to open its settings, then look for the row to set a temporary basal rate. The screens and the wording are different for each pump
 * **Medtronic**: select Open Loop in the *Loop* app and use the temp basal feature on the pump itself
 
 <a id="how-overrides-work"></a>
-## How Presets Work
+## How to Use a Preset
 
-Presets let Loop know selected settings are modified for the duration of the preset. The preset can change either the correction range or the overall insulin needs or both. When you set a preset on insulin needs, the preset adjusts basal schedule, ISF, and CR together. Examples where this can be helpful include hormone cycles, steroid medications, and/or exercise.
+A preset can change your correction range, your overall insulin needs, or both. It can help with exercise, hormone cycles or steroid medicines, for example.
 
-The **target range** replaces the correction range target for the duration of the preset.
+**Correction range** (also called target range)
 
-* If the preset has no target range of its own, your scheduled correction range continues to be in effect
-* If the target range is specified, that range is used instead of your scheduled correction range
+* If the preset has its own range, *Loop* uses that range while the preset is on
+* If it does not, *Loop* keeps using your scheduled correction range
 
-The **overall insulin needs** is applied to your basal rates, insulin sensitivities and carb ratios for the duration of the preset.
+**Overall insulin needs**
 
-* If the insulin needs is left at 100%, no change is made to basal rates, ISF or CR
-* If you set an overall insulin needs adjustment _below_ 100%, you are telling Loop you are more insulin sensitive and need a lighter touch.
-    * Loop uses basal rates decreased from scheduled rates
-    * Loop uses ISF and CR numbers increased from settings
-* If you set an overall insulin needs adjustment _above_ 100%, you are telling Loop you are less insulin sensitive and need a heavier touch.
-    * Loop uses basal rates increased from scheduled rates
-    * Loop uses ISF and CR numbers decreased from settings
+* **100%**: no change to your basal rates, ISF or CR
+* **Below 100%**: you need less insulin than usual. *Loop* uses lower basal rates, and higher numbers for ISF and CR
+* **Above 100%**: you need more insulin than usual. *Loop* uses higher basal rates, and lower numbers for ISF and CR
 
 === "Loop 3"
 
-    Presets are optional. Create them, and turn them on and off, with the workout icon (the little blue heart) in the *Loop* toolbar.
+    A preset is optional. Create one, and turn it on and off, with the workout icon (the little blue heart) in the *Loop* toolbar.
 
     ![Loop 3 toolbar with the heart icon](img/toolbar-override.svg){width="450"}
     {align="center"}
 
-    * While the preset is active, the modified basal rates, ISF and CR are applied for **every** automated or manual insulin delivery and affect the calculation for future IOB while the preset is active
-        * Those ISF and CR numbers are associated with the carbs and/or insulin delivered during the preset
-        * As the carbs and/or insulin "ages" during their absorption-time/duration-of-action, Loop maintains the sensitivity values associated with those during-the-preset entries
+    * While the preset is on, its basal rates, ISF and CR are used for **all** insulin, automatic or manual
+    * Carbs you enter and insulin you get while the preset is on keep the preset's ISF and CR until they are used up, even after the preset ends
 
 === "Loop 4"
 
     !!! warning "In the `dev` branch"
         The `dev` branch will become [*Loop* 4](../../version/development.md#status-for-dev-branch){: target="_blank" }. Details of this development branch may change before release.
 
-    Presets are optional. Tap **Presets** in the *Loop* toolbar to see, start, edit and create them. You can also open them from Settings.
+    A preset is optional. Tap **Presets** in the *Loop* toolbar to see, start, edit or create one. You can also open the list from Settings.
 
     ![Loop 4 toolbar with the Presets button circled](img/loop4-toolbar-presets.png){width="450"}
     {align="center"}
@@ -77,30 +72,28 @@ The **overall insulin needs** is applied to your basal rates, insulin sensitivit
         Presets you made in *Loop* 3 are still there after you update. Because insulin needs work differently, the same numbers can give a different result. Review each preset before you rely on it.
 
 <a id="features-of-an-override"></a>
-### Types of Presets
+### Preset Types
 
 === "Loop 3"
 
-    Presets allow you to specify:
+    In a preset, you can choose:
 
-    * an overall insulin needs adjustment
-    * a correction target range
-    * a duration in 15-minute increments (or indefinite)
+    * overall insulin needs
+    * a correction range
+    * how long it lasts, in steps of 15 minutes, or with no end time
     * a start time
 
-    The preset only works when your Loop gear is with you. For example, if Loop sets a zero temporary basal rate based on a preset and then you leave your gear behind, your pump will resume scheduled insulin delivery in 30 minutes or less.
+    You must change insulin needs, the correction range, or both.
 
     ![Loop 3 screen to enter a custom preset](img/override-entry.jpeg){width="300"}
     {align="center"}
 
-    For a preset to be accepted:
+    There are two kinds:
 
-    * You must change either insulin needs or target range
-    * A named preset can be saved and used again
-        * To save the preset, you must supply a name and an icon
-        * Named presets can be set to occur at a scheduled time
-    * A Custom preset is used only once
-    * Any preset can be edited while it is active
+    * **Saved preset**: has a name and an icon. You can use it again, and you can schedule it
+    * **Custom preset**: is used only once
+
+    You can change either kind while it is running.
 
 === "Loop 4"
 
@@ -138,9 +131,9 @@ The **overall insulin needs** is applied to your basal rates, insulin sensitivit
     * It works only in closed loop
 
 <a id="how-overrides-do-not-work"></a>
-## How Presets Do NOT Work
+## When a Preset Does NOT Work
 
-Presets will work while you are Looping. Sounds obvious, right? But, the thing to remember is that the adjustments (multipliers) that presets make are not saved to your pump. They exist only in the *Loop* app.
+A preset works only while you are Looping. Its changes are not saved to your pump. They exist only in the *Loop* app.
 
 !!! warning "If You Walk Away from Your Phone"
 
@@ -157,32 +150,31 @@ Presets will work while you are Looping. Sounds obvious, right? But, the thing t
 
 === "Loop 3"
 
-    There have been users who select a 10% overall insulin need. This is NOT the same as choosing a 10% temporary basal on a manual pump. This changes your basal rates, ISF and CR by a factor of 10!
+    Some users choose 10% overall insulin needs. This is NOT the same as a 10% temporary basal on a manual pump. It changes your basal rates, ISF and CR by a factor of 10!
 
-    !!! warning "Scenario for 10% Insulin Need"
+    !!! warning "What Can Happen with 10% Insulin Needs"
 
-        * User really wants insulin reduced and chooses 10% insulin need
-        * User doesn't think about the 10% and enters carbs while the preset is active
-            - Loop suggests a tiny bolus and the user accepts
-                - User goes high because CR was 10 times higher than Therapy Setting Value
-                - User stays high because ISF is also 10 times higher than Therapy Setting Value
-                    - Automated corrections are 10% of typical corrections
-                    - Basal supplied is 10% of the Therapy Setting value
-            - OR
-            - Loop suggests a tiny bolus and the user manually boluses the amount they know the food needs
-                - User glucose may be normal BUT
-                    - Loop predicts a negative eventual glucose (prediction only - this will never happen)
-                    - Loop immediately withholds all basal until prediction normalizes
+        You want much less insulin, so you start a preset with 10% insulin needs. Later you forget about it and enter carbs while the preset is on. *Loop* recommends a tiny bolus, because your CR number is now 10 times higher.
 
+        **If you accept the tiny bolus**, your glucose goes high and stays high:
 
-    Instead of selecting 10%, raise your correction range with a moderate needs adjustment. Loop tends to suspend insulin delivery via temp basals with the next CGM reading.
+        * The bolus was much too small for the food
+        * Automatic corrections are only 10% of the usual amount
+        * Basal is only 10% of your scheduled rate
 
-    There is a warning message in the meal entry screen when a preset is active with an overall insulin needs value other than 100%. The user can decide whether to proceed with the meal entry with the preset active.
+        **If you give the bolus you know the food needs**, your glucose may be fine, but:
 
-    If you feel the need to immediately halt insulin delivery, consider a [Manual Temp Basal](#manual-temp-basal) or suspend command to the pump. If you choose to suspend, be sure to resume insulin delivery later. Some pumps remind you, others do not.
+        * *Loop* predicts a very low glucose, even below zero. This is only a prediction; it will not happen
+        * *Loop* stops all basal until the prediction is back to normal
+
+    Instead of 10%, raise your correction range and make only a moderate change to insulin needs. With a higher range, *Loop* often stops basal insulin at the next CGM reading.
+
+    If a preset with insulin needs other than 100% is on when you enter a meal, the meal screen shows a warning. You decide whether to continue.
+
+    If you need to stop insulin right away, consider a [Manual Temp Basal](#manual-temp-basal) or suspend the pump. If you suspend, remember to resume insulin later. Some pumps remind you, others do not.
 
     !!! tip "Extreme Athletes"
-        There are athletes who do need those extreme overall insulin need changes and know how to use them appropriately. This typically involves extreme or prolonged exercise.
+        Some athletes do need very low insulin needs for very hard or very long exercise, and know how to use them safely.
 
 === "Loop 4"
 
@@ -190,7 +182,7 @@ Presets will work while you are Looping. Sounds obvious, right? But, the thing t
 
     **Low insulin needs**
 
-    A low number is not the same as a low temporary basal. It also makes ISF and CR much weaker, so if you enter carbs while the preset is running, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.
+    A low number is not the same as a low temporary basal. It also raises your ISF and CR numbers, so if you enter carbs while the preset is running, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.
 
     **High insulin needs**
 
@@ -206,20 +198,16 @@ Presets will work while you are Looping. Sounds obvious, right? But, the thing t
 
 === "Loop 3"
 
-    To create a preset, tap on the workout icon. Then click the &plus; sign in the upper right corner to start a new preset entry.
-
-    You must select an emoji, name the preset and modify either the overall insulin needs or target range or both to save your new preset
+    Tap the workout icon, then the &plus; sign in the upper right corner.
 
     * Pick an emoji
     * Enter a name for the preset
-    * Optional: change insulin needs
-        - Default is 100% - no change to your settings
-        - You may use the picker wheel or [Select 1% Insulin Needs](#select-1-insulin-needs) increments
-    * Optional: enter a target range
-        - If you do not enter a target range, Loop will use your existing scheduled target range
-    * Select whether you want the preset to run indefinitely or for a finite time
+    * Change insulin needs, the correction range, or both:
+        * **Insulin needs**: starts at 100%, which means no change. Use the picker wheel, or see [Select 1% Insulin Needs](#select-1-insulin-needs)
+        * **Target range**: if you leave it empty, *Loop* uses your scheduled correction range
+    * Choose how long the preset lasts, or let it run with no end time
 
-    When you've made your selections, save the preset using the "Save" button in the upper right corner.
+    Tap **Save** in the upper right corner.
 
 === "Loop 4"
 
@@ -247,11 +235,11 @@ Presets will work while you are Looping. Sounds obvious, right? But, the thing t
 
 === "Loop 3"
 
-    The selectable Overall Insulin Needs values are not limited by the default picker values of 10%.
+    The picker wheel moves in steps of 10%. To choose a value in between:
 
-    * When adjusting Needs, press and hold the "orange" bar, highlighted by the red rectangle in the graphic below
-    * Move your finger left and right to adjust by 1%
-    * Release to select the desired level
+    * Press and hold the orange bar, marked by the red rectangle in the graphic below
+    * Move your finger left or right to change the value by 1%
+    * Lift your finger at the value you want
 
     ![press and hold within the insulin needs bar to make 1% adjustments](img/override-one-percent.svg){width="200"}
     {align="center"}
@@ -265,12 +253,16 @@ Presets will work while you are Looping. Sounds obvious, right? But, the thing t
 
 === "Loop 3"
 
-    To enact your preset, tap on the workout icon toolbar and select a preset from your list of saved presets, create a new one or use the custom preset for one-time use.
+    Tap the workout icon in the toolbar and choose a saved preset. You can also create a new one, or use the custom preset one time.
 
     ![Loop 3 list of saved presets](img/override-selection.PNG){width="300"}
     {align="center"}
 
-    The heart will be highlighted in a blue square while active and the [HUD Status Row](../../setup/displays.md#hud-status-row) will indicate the active preset name. The Glucose Chart will show a darker blue bar indicating the active target range and duration.
+    While the preset is on:
+
+    * The heart has a blue square around it
+    * The [HUD Status Row](../../setup/displays.md#hud-status-row) shows the name of the preset
+    * The Glucose Chart has a darker blue bar that shows the preset's range and how long it lasts
 
     ![Loop 3 main screen with a preset running](img/override-enacted.PNG){width="300"}
     {align="center"}
@@ -316,20 +308,21 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    You can set up a future start time when selecting a saved preset by tapping on the calendar icon to the right of the preset. Adjust the "Start time" row. Tap the "Enable" button in the top right corner.
+    Tap the workout icon, then the calendar icon to the right of a saved preset. Change the **Start time** and tap **Enable** in the upper right corner.
 
-    A [Future Preset](#future-override) can be very helpful, for example, to set an exercise preset the night before your workout. You'll wake up with less insulin on board and at your desired exercise targets.
+    This is helpful if you exercise in the morning, for example. Schedule the preset the night before, and you wake up with less insulin on board and your glucose in the range you want for exercise.
 
-    <a id="future-override"></a>**Future Preset**
+    <a id="future-override"></a>**A scheduled preset can act before it starts**
 
-    When a preset is scheduled to start in the future, it can have an effect earlier than you might think. The closed loop automated insulin increase or restriction at each cycle is calculated to map your predicted glucose to the desired target range over the duration of insulin action (6 hours). If the future preset has a higher target, that higher target is factored into the Loop calculations.
+    *Loop* predicts your glucose for the next 6 hours. If a preset with a different correction range starts within those 6 hours, *Loop* already plans for that range.
 
     Example:
 
-    * At 10 pm, you set a preset with a higher correction range target to start the following morning at 6 am
-    * At approximately midnight, Loop will begin taking that future target into account in the dosing for each Loop cycle
-    * By the time you awaken at 6 am, Loop should have your glucose in that higher target range
-    * The insulin needs modification, if any, associated with that preset do not affect the Loop prediction until the scheduled start time for the preset
+    * At 10 pm, you schedule a preset with a higher correction range for 6 am
+    * Around midnight, *Loop* begins to plan for the higher range
+    * When you wake up at 6 am, your glucose should be in or near the higher range
+
+    Only the correction range acts early. A change in insulin needs waits until the preset starts.
 
 === "Loop 4"
 
@@ -350,9 +343,9 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    Tap the heart icon to turn off your preset at any time. This happens without confirmation, so be sure to lock your phone when you have a preset running to avoid accidentally turning it off.
+    Tap the heart icon to turn off the preset at any time. *Loop* does not ask you to confirm, so lock your phone while a preset is on to avoid turning it off by accident.
 
-    Presets with a finite duration will automatically deactivate when the duration is over.
+    A preset with an end time turns off by itself.
 
 === "Loop 4"
 
@@ -365,18 +358,16 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    Tap on the active preset in the [HUD Status Row](../../setup/displays.md#hud-status-row) with the phone in portrait orientation. This brings up a screen to edit the preset currently running. This only affects this preset during the current period. It is not saved to that named preset. You can extend the duration or modify the needs value or target value based on a temporary situation.
+    Hold your phone upright and tap the preset name in the [HUD Status Row](../../setup/displays.md#hud-status-row). You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only to this run. The saved preset stays the same.
 
-    When you **edit Overall Insulin Needs**, then the *Loop* app **recalculates** some effects, such as IOB, over the duration of the preset and if you also **quit and restart the app**, it **recalculates** all effects. See [Recalculate When Needs Change](#recalculate-when-needs-change) for more information.
+    If you change insulin needs, *Loop* also recalculates some past effects, such as IOB. See [Recalculate When Needs Change](#recalculate-when-needs-change).
 
-    !!! info "Higher Priority Messages"
-        If the HUD Status Row is displaying a higher priority message, you must wait for that message to complete before you'll be able to edit an active preset. If you want to edit an active preset, you can choose to cancel an active bolus and edit the preset immediately.  The edited preset will then be in effect for the next Loop cycle or manual recommendation.
+    !!! info "If You Don't See the Preset Name"
+        The HUD Status Row shows more important messages first. Wait until the message is gone, then tap the preset name:
 
-        HUD Status Row messages with higher priority:
-
-        * Bolus starting, in-progress or canceling
-        * Pump suspended
-        * No recent glucose
+        * A bolus is starting, running or being canceled (you can also cancel the bolus, if you don't want to wait)
+        * The pump is suspended
+        * There is no recent glucose
 
 === "Loop 4"
 
@@ -396,16 +387,18 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    Here's a cool tip for more advanced users. Suppose you have a preset running but you realize your overall insulin needs percent wasn't quite right. You can edit the preset and force the *Loop* app to recalculate the effect from the beginning of the preset. A change in IOB may show up immediately when you edit insulin needs in the preset. If you also quit and restart the app, this forces a recalculation from the beginning of the preset.
+    This is a tip for experienced Loopers. Suppose a preset is running and you notice that its insulin needs value isn't quite right. When you change the value, *Loop* recalculates from the start of the preset. You may see your IOB change right away.
 
-    This is demonstrated in the following set of graphics contributed by a user - note the change in the ICE graph for carbohydrates absorbed - this requires you to quit and restart the *Loop* app. These examples use extreme modifications to illustrate what happens - typically the modification of insulin needs would be much smaller.
+    To recalculate everything, including how your carbs were absorbed, also quit and restart the *Loop* app.
 
-    The first graphic is where the Overall Insulin need value was dramatically decreased (user much more sensitive).
+    The graphics below, shared by a user, show this. Look at the change in the ICE graph, which shows the carbs absorbed. The changes are much larger than you would normally make, so the effect is easy to see.
+
+    In the first graphic, insulin needs was changed to a much lower value (the user needs much less insulin).
 
     ![effect of modifying a preset on predictions - decrease needs](img/override-recalculate-1.svg){width="750"}
     {align="center"}
 
-    The second graphic is where the Overall Insulin need value was dramatically increased (user much less sensitive).
+    In the second graphic, insulin needs was changed to a much higher value (the user needs much more insulin).
 
     ![effect of modifying a preset on predictions - increase needs](img/override-recalculate-2.svg){width="750"}
     {align="center"}
@@ -442,7 +435,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    Saved presets can be turned on and off by tapping on the blue heart icon on your watch.
+    Tap the blue heart icon on your watch to turn a saved preset on or off.
 
 === "Loop 4"
 
@@ -455,7 +448,10 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 ## Remote Overrides
 
-You can also use your Nightscout site to activate/deactivate your Loop's presets. To accomplish this, you will need to do some legwork as outlined on [this page for how to set up Remote Overrides in Nightscout](../../nightscout/remote-overview.md) and you will need to be using a paid Apple developer account. Remote overrides require Apple Push Notifications service, and that is only available on paid accounts.
+You can also start and stop a preset from your *Nightscout* site. You need:
+
+* a paid Apple Developer account
+* the setup described in [Remote Overrides in Nightscout](../../nightscout/remote-overview.md)
 
 === "Loop 3"
 
