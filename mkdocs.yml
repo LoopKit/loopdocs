@@ -196,7 +196,7 @@ nav:
     - 'Closed Loop': 'operation/loop/close-loop.md'
     - 'Meal Entries': 'operation/features/carbs.md'
     - 'Bolus': 'operation/features/bolus.md'
-    - 'Overrides': 'operation/features/overrides.md'
+    - 'Presets (Overrides)': 'operation/features/overrides.md'
     - 'Apple Watch': 'operation/features/watch.md'
     - 'Loop Notifications': 'operation/features/notifications.md'
     - 'Pre-Meal Target': 'operation/features/premeal.md'

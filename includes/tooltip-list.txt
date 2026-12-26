@@ -84,12 +84,13 @@
 *[OrangeLink]: radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps
 *[OS-AID]: Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps
 *[OTP]: one-time password, this is used to enable caregivers to securely execute remote commands to a Looper's phone
-*[Override]: a modification to Loop settings that can change the correction range, the sensitivity (basal, ISF and CR) or both.  Accessed by clicking the heart symbol on Loop's mainscreen, and referred to as a Custom Preset within the Loop app.
+*[Override]: a modification to Loop settings that can change the correction range, the sensitivity (basal, ISF and CR) or both.  Called a preset within the Loop app.
 *[Package Dependencies]: packages that must be downloaded by Xcode (once) to build the app after downloading the LoopWorkspace to your computer
 *[pill]: on Nightscout, small boxes with information, tap for extra details
 *[PR]: Pull Request - a formal method to request changes to a repository
 *[prebolus]: take some or all of a meal bolus before eating
 *[Pre-Meal Range]: modify the correction range for up to one hour by tapping on an icon in the toolbar
+*[Preset]: a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.
 *[Provisioning Profile]: associates your app with your Developer ID and limits app lifetime to 1 year (paid) or 1 week (free)
 *[Pull Request]: formal method to request changes to a repository
 *[QR]: a machine-readable code consisting of an array of black and white squares
