@@ -463,4 +463,13 @@ You can also use your Nightscout site to activate/deactivate your Loop's presets
 
 === "Loop 4"
 
-    Custom presets are available in *Nightscout*. An activity preset is added only after you change something in it, for example its duration. Pre-Meal is not available.
+    You can start these presets from *Nightscout*:
+
+    * **Your own presets**: all the ones you saved in the *Loop* app
+    * **Activity presets**: only the ones you have edited. For example, Biking is not in the *Nightscout* list until you change something in it and save it
+    * **Pre-Meal** is not available
+
+    What you see in *Nightscout*:
+
+    * The list shows the word "undefined" in front of an activity preset, for example "undefined Biking". You can ignore that word; the preset works
+    * The override pill does not appear while a preset is running. Look for the entry with the name of the preset on the graph instead
