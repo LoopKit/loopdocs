@@ -20,6 +20,7 @@
     * Keep the *Loop* app that is on your phone. Do not delete it.
     * Do not change or delete your secrets or certificates because of this message.
     * Check when your app expires. In the *Loop* app, tap Settings and scroll to the bottom.
+    * [Update your fork](bb-update.md#up-to-date-or-behind){: target="_blank" } before you build. With v3.14.16, a normal build needs one Mac instead of three. This gives you a better chance, but builds can still fail.
     * Start trying to build well before that date. Try again each time it fails. It may take many tries.
     * If you can use a Mac, you can [Build with *Mac*](../build/overview.md){: target="_blank" } instead. This does not use *GitHub*'s Macs. Use the same *Apple Developer* account to keep your settings.
 

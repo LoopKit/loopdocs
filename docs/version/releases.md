@@ -8,7 +8,7 @@ For information about version 2 releases and compatibility between version 2 and
 
 ## Current Release
 
-The current released version for the *Loop* app is v3.14.15 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
+The current released version for the *Loop* app is v3.14.16 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
 
 ### What Version Do I Have?
 
@@ -26,6 +26,46 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 - - -
 
 ## Loop 3 Version History
+
+- - -
+
+## Loop v3.14.16
+
+[*Loop* v3.14.16](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.16) was released on 27 December 2026.
+
+This release is for people who build with a browser. It changes only the *GitHub* build actions and their instructions. The *Loop* app is identical to v3.14.15 except for the version number.
+
+#### v3.14.16 Highlights
+
+**Browser Build Users**
+
+*GitHub* does not have enough Macs right now, and many builds fail with "The job was not acquired by Runner of type hosted even after multiple attempts". This message does not mean there is a problem with your setup or your secrets. See [Browser Builds Are Failing Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
+
+* A normal build now needs one Mac instead of three, which gives each build a better chance
+    * Certificates are checked only if the build fails because of them
+* If *GitHub* has no Mac free, the action now says so in plain language
+* You may still need to try many times
+* Update your fork **before** you build; otherwise your first build still needs three Macs
+    * See [How to Update or Rebuild](../browser/bb-update.md#how-to-update-or-rebuild){: target="_blank" }
+
+**Mac Xcode Users**
+
+* There is no change to the app; you do not need to update from v3.14.15
+
+**If You Already Have v3.14.15**
+
+* There is no need to hurry; your app works the same, so build again before it expires in *TestFlight*
+
+#### v3.14.16 PRs Included
+
+??? abstract "PRs included in v3.14.16 (click to open)"
+
+    [LoopWorkspace PR 637](https://github.com/LoopKit/LoopWorkspace/pull/637) added the changes in v3.14.16 to `main`. The build action changes were first made in the `dev` branch with the PRs below. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Browser Build | [LoopWorkspace PR 622](https://github.com/LoopKit/LoopWorkspace/pull/622) | `4. Build Loop` builds first and checks certificates only if the build fails because of them, then builds again on the same Mac<br>The weekly schedule in `main` is not changed |
+    | Browser Build | [LoopWorkspace PR 628](https://github.com/LoopKit/LoopWorkspace/pull/628) | When *GitHub* has no computer free, the run says so in plain language |
 
 - - -
 

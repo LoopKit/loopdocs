@@ -88,7 +88,7 @@ If you get an error in an Action. Click on the link and scroll down to view the 
 
 ### *GitHub* Was Too Busy
 
-If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", *GitHub* had no free build computer.
+If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", *GitHub* had no free build computer. With v3.14.16 or newer, the run summary also says "GitHub was too busy to run this".
 
 * Nothing is wrong with your setup or your secrets
 * Do not change or delete your secrets or certificates
@@ -106,7 +106,7 @@ If an action waited about 15 minutes and then failed with "The job was not acqui
 
 This is the first step. If you have not succeeded (&#x2705;) with this action - STOP.
 
-* No other action will work - because all the other actions repeat Validate <code>Secrets</code> as the first step of the action
+* No other action will work - because all the other actions need the same <code>Secrets</code>
 * Be sure to [Look at the Annotation](#look-at-the-annotation) (click on the link to the right of the :octicons-x-circle-fill-16:{: .failed })
 * You can [ask a mentor for help](#where-to-get-help-with-browser-build)
 
@@ -183,7 +183,7 @@ The automatic build actions are scheduled every Sunday, but *GitHub* often disab
 If you previously disabled building manually, then follow the instructions [here](automatic.md#disable-automatic-actions) but select (rather than unselect) the workflow scope in order to enable automated builds.  
 
 !!! note "*Loop* 4"
-    In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. If it shows as disabled, enable it first, as shown above. If a run fails and its summary says "GitHub was too busy to run this", nothing is wrong with your setup; try again later. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
+    In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. If it shows as disabled, enable it first, as shown above. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
 
 ### Rebuild: Create Certificates Error
@@ -194,10 +194,10 @@ These should be a thing of the past - but you must do this step [Add Variable](p
 
 ### Rebuild: Build Error
 
-The Create Certificates Action is incorporated into the Build Action. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.
+The Build Action takes care of your certificates. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.
 
-!!! note "*Loop* 4"
-    In the `dev` branch, `4. Build Loop` builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then `Check certificates after a failed build` and `Build again after fixing certificates` succeed. That is a good result: your app was built. See [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" }.
+!!! info "First Build Failed, Second Build Worked?"
+    With v3.14.16 or newer, `4. Build Loop` builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then `Check certificates after a failed build` and `Build again after fixing certificates` succeed. That is a good result: your app was built. See [Automatic Certificates](automatic.md#automatic-certificates){: target="_blank" }.
 
 > Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.
 
@@ -245,7 +245,7 @@ But there are so many reasons why this could happen. The first step is to click 
 ![graphic showing validate secret error messages](img/error-annotations-validate-secrets.gif){width="800"}
 {align="center"}
 
-Notice that&nbsp;<span translate="no">*GitHub* Action: 1. Validate Secrets</span>&nbsp;is broken into three jobs each of which will either pass and show a green check or fail and show a red check. The secrets are validated with each action.
+Notice that&nbsp;<span translate="no">*GitHub* Action: 1. Validate Secrets</span>&nbsp;is broken into three jobs each of which will either pass and show a green check or fail and show a red check. The secrets are also checked when you run `2. Add Identifiers` or `3. Create Certificates`. With v3.14.16 or newer, `4. Build Loop` runs this full check only if the build fails early.
 
 ### Annotation without Clear Message (*Certificates*)
 
@@ -270,8 +270,8 @@ If your certificates expired and you do not have the `ENABLE_NUKE_VARIABLE` conf
 
 Please follow the directions in [Revoke Distribution Certificate](#revoke-distribution-certificate) and build again.
 
-!!! note "*Loop* 4"
-    In the `dev` branch, if your certificate expired and `ENABLE_NUKE_CERTS` is not `true`, `4. Build Loop` stops with this message: `No valid distribution certificate found. Automated renewal of certificates was skipped because the repository variable ENABLE_NUKE_CERTS is not set to 'true'.` Follow [Add Variable](prepare-fork.md#add-variable){: target="_blank" } and build again.
+!!! info "Newer Versions Have a Clear Message"
+    With v3.14.16 or newer, if your certificate expired and `ENABLE_NUKE_CERTS` is not `true`, `4. Build Loop` stops with this message: `No valid distribution certificate found. Automated renewal of certificates was skipped because the repository variable ENABLE_NUKE_CERTS is not set to 'true'.` Follow [Add Variable](prepare-fork.md#add-variable){: target="_blank" } and build again.
 
 ![graphic showing missing distribution certificate](img/missing-distribution-certificate.png){width="800"}
 {align="center"}
@@ -356,8 +356,8 @@ Please do not remove an existing app if you have trouble building a different ap
 
 For Version 3.4 and later - use [Examine Annotation](#examine-annotation) and read the annotation.
 
-!!! note "*Loop* 4"
-    In the `dev` branch, `4. Build Loop` no longer checks your secrets before every build. It checks them only if the build fails early, in a job named `Validate secrets after a failed build`. If you see that job, read its annotation to find out which secret to fix.
+!!! info "Secrets Check After a Failed Build"
+    With v3.14.16 or newer, `4. Build Loop` does not run the full secrets check before every build. It runs it only if the build fails early, in a job named `Validate secrets after a failed build`. If you see that job, read its annotation to find out which secret to fix.
 
 ## Action: `Add Identifiers` Errors
 
@@ -832,12 +832,12 @@ If you have two Certificates that have the `Distribution` type, most people shou
 
 You will get an email informing you the certificate was revoked.
 
-Run the Build action and a new Distribution Certificate will be created along with the profiles and build credentials needed.
+Run `3. Create Certificates` first, then run the Build action. A new Distribution Certificate will be created along with the profiles and build credentials needed.
 
 * This is true for Loop, LoopCaregiver, LoopFollow and Trio if you have the ENABLE_NUKE_CERTS variable set to true
 
-!!! note "*Loop* 4"
-    In the `dev` branch, run `3. Create Certificates` first, then `4. Build Loop`. `4. Build Loop` fixes certificates only when a build fails, and a build can still work with the certificate you just revoked. So `4. Build Loop` alone would not replace it; `3. Create Certificates` does.
+!!! info "Why Run `3. Create Certificates` First?"
+    With v3.14.16 or newer, `4. Build Loop` fixes certificates only when a build fails, and a build can still work with the certificate you just revoked. So `4. Build Loop` alone would not replace it; `3. Create Certificates` does.
 
 !!! question "But my Build Action Failed Again"
     - [x] Make sure you deleted all the Distribution Certificates as directed above.
@@ -909,7 +909,7 @@ Your profiles will be displayed. Under the `Expiration` column, you might see an
 
     In that case, deleting `Match-Secrets` and running the action again is the expected fix.
 
-    In the `dev` branch (*Loop* 4), `4. Build Loop` can stop with the same error, because it now does the work of `3. Create Certificates` when a build fails.
+    With v3.14.16 or newer, `4. Build Loop` can stop with the same error, because it now does the work of `3. Create Certificates` when a build fails.
 
 Make sure you really need to do this - please [ask a mentor for help](#where-to-get-help-with-browser-build).
 
@@ -917,7 +917,7 @@ Make sure you only delete `Match-Secrets`. Do NOT delete the repository of the a
 
 When building Loop, LoopCaregiver, LoopFollow or Trio:
 
-* If you just revoked a [Distrbution Certificate](#revoke-distribution-certificate) - try building first before you delete your `Match-Secrets`
+* If you just revoked a [Distrbution Certificate](#revoke-distribution-certificate) - run `3. Create Certificates` and then build, before you decide to delete your `Match-Secrets`
 * Make sure you have `ENABLE_NUKE_CERTS` set to true
 * The next time you try to build, the information in Match-Secrets is used to remove invalid profiles
     * A new Distribution Certificate and new profiles will be generated and your Match-Secrets will be updated

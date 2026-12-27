@@ -49,7 +49,7 @@ Please read this entire page before using any version of *Loop* other than the r
 
 ## Updates in `dev`
 
-This section provides a permanent link for the overview of changes to `dev` compared to the current release: [`Loop v3.14.15`](releases.md#v31415-highlights){: target="_blank" }.
+This section provides a permanent link for the overview of changes to `dev` compared to the current release: [`Loop v3.14.16`](releases.md#v31416-highlights){: target="_blank" }.
 
 The `dev` branch is now development code for *Loop* 4 (v3.17.0 and newer). It is now quite different from `main`. See [Status for `dev` Branch](#status-for-dev-branch).
 
@@ -78,7 +78,7 @@ The table below lists active branches.
 
 | <div style="width:140px"> branch | version # | <div style="width:140px">last updated | comments |
 |:--|:--|:--|:--|
-| `main` | 3.14.15 | 05 Dec 2026 | [released code](releases.md#v31415-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
+| `main` | 3.14.16 | 27 Dec 2026 | [released code](releases.md#v31416-highlights){: target="_blank" }<br>Includes Dana support, see [Dana Pump](../pumps/dana.md){: target="_blank" } |
 | `dev` | 3.17.0 | 22 Dec 2026 | *Loop* 4 development code<br>Now quite different from `main`<br>Includes Dana support<br>Includes Tandem Mobi support (open beta)<br>[Status for `dev` Branch](#status-for-dev-branch) |
 | ~~`feat/all-managers`~~ | - | no longer maintained | **Use `main` instead**<br>Dana, Medtrum and Eversense are in the released code<br>Build `main` over your existing app; your pump and CGM connections are kept |
 | ~~`feat/tandem-next-dev`~~ | - | no longer maintained | **Use `dev` instead**<br>Tandem Mobi (open beta) is in `dev`, see [Status for Tandem Mobi Support](#status-for-tandem-mobi-support) |
@@ -150,7 +150,7 @@ The document linked above does not include more recent updates which you find di
     * Build v3.14.12 or newer so the settings saved by *Loop* 4, including presets, are read correctly
 
 !!! tip "Browser Build in `dev`"
-    The `dev` branch has no automatic build; start `4. Build Loop` by hand at least once a month. `4. Build Loop` checks certificates only when a build needs it. See [Build `dev` with Browser: One-Time Changes](../browser/build-dev-browser.md#one-time-changes){: target="_blank" }.
+    The `dev` branch has no automatic build; start `4. Build Loop` by hand at least once a month. See [Build `dev` with Browser: One-Time Changes](../browser/build-dev-browser.md#one-time-changes){: target="_blank" }.
 
 Please follow along in [zulipchat: Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/647568663) 
 
@@ -251,11 +251,11 @@ When you build the `main` (v3.14.2 or newer) or `dev` branch over an older build
 * Some new labels
 * Some reworked sub-menus with added information or features
 * Omnipod 5 Support provided along with Classic and DASH support
-    * Released version v3.14.7 or newer (please build the latest v3.14.15 for important updates)
+    * Released version v3.14.7 or newer (please build the latest v3.14.16 for important updates)
     * Starting with development versions v3.14.3
 
 !!! warning "Update to v3.14.14 or later"
-    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.15 as soon as possible. 
+    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.16 as soon as possible. 
     
     Even if you do not use an iPhone 16/17e model with Atlas DASH Pods, it is still worth updating.
 
@@ -300,6 +300,18 @@ On 06 December 2026, the `next-dev` branch was renamed to `dev` and the old `dev
     | 14 Dec 2026 | [626](https://github.com/LoopKit/LoopWorkspace/pull/626) | Update Loop: inline wheel for glucose alert levels, a glyph and subtitle for Algorithm Experiments, watch carb entries respect the future-time limit, the watch shows the age of the last loop, Log Dose date label fix ([Loop PR 2712](https://github.com/LoopKit/Loop/pull/2712), [PR 2716](https://github.com/LoopKit/Loop/pull/2716), [PR 2721](https://github.com/LoopKit/Loop/pull/2721), [PR 2735](https://github.com/LoopKit/Loop/pull/2735), [PR 2676](https://github.com/LoopKit/Loop/pull/2676))<br>Update LoopKit: device log times and faster settings history ([LoopKit PR 725](https://github.com/LoopKit/LoopKit/pull/725), [PR 724](https://github.com/LoopKit/LoopKit/pull/724))<br>Update OmnipodKit: ask before pairing a Pod whose certificate is not Insulet's, show expiration minutes on the last day, standard temp basal pickers, no RileyLink Setup screen after an Eros Pod is deactivated, dose and fault handling fixes ([OmnipodKit PR 202](https://github.com/loopandlearn/OmnipodKit/pull/202), [PR 218](https://github.com/loopandlearn/OmnipodKit/pull/218), [PR 234](https://github.com/loopandlearn/OmnipodKit/pull/234), [PR 239](https://github.com/loopandlearn/OmnipodKit/pull/239), [PR 236](https://github.com/loopandlearn/OmnipodKit/pull/236), [PR 237](https://github.com/loopandlearn/OmnipodKit/pull/237))<br>Update LibreTransmitter: Libre 2 Gen 2 sensor support ([LibreTransmitter PR 72](https://github.com/LoopKit/LibreTransmitter/pull/72))<br>Update G7SensorKit: keep a failed sensor's status until it is replaced ([G7SensorKit PR 153](https://github.com/LoopKit/G7SensorKit/pull/153))<br>Update EversenseKit, MinimedKit and TidepoolService: logging, code owners and settings upload |
     | 18 Dec 2026 | [628](https://github.com/LoopKit/LoopWorkspace/pull/628) | Update GitHub Actions: remove `Weekly Build`, which *GitHub* also disabled, so `dev` has no automatic build; when *GitHub* has no free build computer, the run summary says so and suggests when to try again (see [Browser Build in `dev`](../browser/build-dev-browser.md#one-time-changes)) |
     | 22 Dec 2026 | [633](https://github.com/LoopKit/LoopWorkspace/pull/633) | **Fix for switching pumps**: a suspend left over from the old pump no longer continues after the switch, which could make *Loop* give too much insulin; updates Loop, LoopKit, MinimedKit and OmnipodKit together ([LoopKit PR 729](https://github.com/LoopKit/LoopKit/pull/729), [PR 736](https://github.com/LoopKit/LoopKit/pull/736), [PR 737](https://github.com/LoopKit/LoopKit/pull/737), [Loop PR 2747](https://github.com/LoopKit/Loop/pull/2747), [PR 2754](https://github.com/LoopKit/Loop/pull/2754), [MinimedKit PR 54](https://github.com/LoopKit/MinimedKit/pull/54), [PR 55](https://github.com/LoopKit/MinimedKit/pull/55), [OmnipodKit PR 243](https://github.com/loopandlearn/OmnipodKit/pull/243), [PR 247](https://github.com/loopandlearn/OmnipodKit/pull/247))<br>Update Loop, LoopKit and LoopAlgorithm: bring in *Tidepool* changes, including preset history that keeps the name each preset had when it ran, insulin and carb charts that keep going without recent glucose, and a refused bolus no longer recorded as delivered ([Loop PR 2739](https://github.com/LoopKit/Loop/pull/2739), [LoopKit PR 726](https://github.com/LoopKit/LoopKit/pull/726), [LoopAlgorithm PR 21](https://github.com/LoopKit/LoopAlgorithm/pull/21))<br>Update Loop: a fingerstick entered when the CGM is down runs the loop right away, the recommended bolus sent to *Nightscout* is rounded to what the pump can deliver ([Loop PR 2740](https://github.com/LoopKit/Loop/pull/2740), [PR 2749](https://github.com/LoopKit/Loop/pull/2749))<br>Update LoopKit: syncing pump events can no longer delete a newer dose ([LoopKit PR 727](https://github.com/LoopKit/LoopKit/pull/727))<br>Update OmnipodKit: fix a crash when the phone clock is moved back ([OmnipodKit PR 246](https://github.com/loopandlearn/OmnipodKit/pull/246))<br>Update G7SensorKit: find the sensor when switching from the *Dexcom* app to direct pairing, faster pairing, translation fixes ([G7SensorKit PR 156](https://github.com/LoopKit/G7SensorKit/pull/156), [PR 137](https://github.com/LoopKit/G7SensorKit/pull/137), [PR 157](https://github.com/LoopKit/G7SensorKit/pull/157))<br>Update GlookoService and LoopSupport: improve the reports used for troubleshooting ([GlookoService PR 2](https://github.com/Nutcasey/GlookoService/pull/2), [LoopSupport PR 47](https://github.com/LoopKit/LoopSupport/pull/47)) |
+
+### Detailed updates from v3.14.15 to v3.14.16
+
+This release was made directly to `main` with [LoopWorkspace PR 637](https://github.com/LoopKit/LoopWorkspace/pull/637). It changes only the *GitHub* build actions and their instructions.
+
+??? abstract "Updates from v3.14.15 to v3.14.16 (click to open)"
+
+    | Date | # of commits | Summary |
+    |:--|:-:|:--|
+    | 27 Dec 2026 | 2 | Update GitHub Actions: `4. Build Loop` needs one Mac instead of three and checks certificates only when a build fails because of them; when *GitHub* has no computer free, the run says so<br>Update `fastlane/testflight.md`: do not rely on automatic builds<br>Bump version to 3.14.16 |
+
+The `dev` branch already had these build action changes, from [LoopWorkspace PR 622](https://github.com/LoopKit/LoopWorkspace/pull/622) and [PR 628](https://github.com/LoopKit/LoopWorkspace/pull/628).
 
 ### Detailed updates from v3.14.14 to v3.14.15
 
