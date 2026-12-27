@@ -2288,6 +2288,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#github-mac-shortage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Browser Builds Are Failing Right Now
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#is-this-method-right-for-you" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4614,6 +4625,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#github-mac-shortage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Browser Builds Are Failing Right Now
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#is-this-method-right-for-you" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4836,6 +4858,36 @@
 <li>When you install the app on your phone, settings and history are preserved; pump and <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> remain attached; selected Services are maintained</li>
 </ul>
 </div>
+<h2 id="github-mac-shortage">Browser Builds Are Failing Right Now<a class="headerlink" href="#github-mac-shortage" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>? Please wait a little before you try this method.</strong> The first time, you do several steps that each need a Mac computer from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>. <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> does not have enough of them right now, so each step may take many tries. We hope this improves soon. You can read these pages and get ready while you wait.</p>
+<div class="admonition warning">
+<p class="admonition-title">Temporary Notice, December 27, 2026</p>
+<p><strong>If you already use the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</strong></p>
+<p>Most builds have failed since about December 21, at all hours and on weekends.</p>
+<p><strong>What you see</strong></p>
+<p>The action waits about 15 minutes, then fails with this message: "The job was not acquired by Runner of type hosted even after multiple attempts".</p>
+<p><strong>What it means</strong></p>
+<p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no Mac free for you. This message does not mean there is a problem with your secrets, certificates or <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>.</p>
+<p><strong>What to do</strong></p>
+<ul>
+<li>Keep the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app that is on your phone. Do not delete it.</li>
+<li>Do not change or delete your secrets or certificates because of this message.</li>
+<li>Check when your app expires. In the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, tap Settings and scroll to the bottom.</li>
+<li>Start trying to build well before that date. Try again each time it fails. It may take many tries.</li>
+<li>If you can use a Mac, you can <a href="../../build/overview/" target="_blank">Build with <em>Mac</em></a> instead. This does not use <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s Macs. Use the same <em>Apple Developer</em> account to keep your settings.</li>
+</ul>
+<p><strong>When to ask for help</strong></p>
+<p>Mentors can help only a few people at a time. For now, please ask for build help only if:</p>
+<ul>
+<li>your app expires within one week, or</li>
+<li>your <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> or pump needs a critical update to the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</li>
+</ul>
+<p>Ask in one place only: the <a href="https://www.facebook.com/groups/LOOPandLEARN" target="_blank">LoopandLearn Facebook Group</a> or <a href="https://loop.zulipchat.com/#narrow/channel/148543-Loop/topic/Browser.20Build" target="_blank">Zulipchat</a>. Say when your app expires, or which update you need.</p>
+</div>
+<details class="info">
+<summary>Want more details? (Click to open/close)</summary>
+<p>A <a href="https://github.com/community/community/discussions/211885#discussioncomment-20363545" target="_blank">reply in <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s community forum</a> says more Macs are planned for January. Builds may be mostly back to normal during January and February. This is a plan, not a promise.</p>
+</details>
 <h2 id="is-this-method-right-for-you">Is This Method Right for You?<a class="headerlink" href="#is-this-method-right-for-you" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><strong>Choose Browser Build if:</strong></p>
 <ul class="task-list">
@@ -4881,41 +4933,14 @@
 </ul>
 <hr />
 <h2 id="when-to-run-actions">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><a class="headerlink" href="#when-to-run-actions" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>You build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app by starting <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> actions: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. Each one needs a build computer from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> has too few of them during US business hours.</p>
-<div class="admonition warning">
-<p class="admonition-title">Start <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Outside US Business Hours</p>
-<p>Plan your work so you start every action at one of the times below. Other steps, like collecting secrets or setting up <em>App Store Connect</em>, can be done at any time.</p>
-<p>These are the current recommended times. They may change as <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> changes.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Time</th>
-<th style="text-align: left;">Weekdays (Monday to Friday)</th>
-<th style="text-align: left;">Weekend</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">US Eastern</td>
-<td style="text-align: left;">8 pm to 4 am</td>
-<td style="text-align: left;">any time</td>
-</tr>
-<tr>
-<td style="text-align: left;"><abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr></td>
-<td style="text-align: left;">01:00 to 09:00</td>
-<td style="text-align: left;">any time</td>
-</tr>
-</tbody>
-</table>
-<p>Outside the US Eastern time zone, use the <abbr title="Coordinated Universal Time is a time standard for civil time and time zones worldwide">UTC</abbr> row and convert it to your local time.</p>
-</div>
-<p>If you start an action at another time:</p>
+<p>You build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app by starting <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> actions: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. Each one needs a Mac from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> does not have enough of them right now.</p>
 <ul>
-<li>The action may wait about 15 minutes, then fail with the message "The job was not acquired by Runner of type hosted even after multiple attempts"</li>
-<li>In the summary of the run, you may also see "<abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> was too busy to run this"</li>
-<li>This only means <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no free build computer; nothing is wrong with your setup or your secrets</li>
-<li>Start the action again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend)</li>
+<li>If you are new to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, please wait a little before you start an action; we hope this improves soon</li>
+<li>If you already use <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, start an action whenever you like; no time of day is better than another</li>
+<li>If it fails because no Mac was free, try again later; it may take many tries</li>
+<li>You can do the other steps, like collecting secrets, at any time</li>
 </ul>
+<p>See <a href="#github-mac-shortage">Browser Builds Are Failing Right Now</a>.</p>
 <hr />
 <h2 id="step-by-step-build-process">Step-by-Step Build Process<a class="headerlink" href="#step-by-step-build-process" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The following pages guide you through the complete browser build process:</p>
