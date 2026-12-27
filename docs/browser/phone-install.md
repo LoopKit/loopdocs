@@ -4,7 +4,7 @@
 
 > The automatic build actions are timed to occur every Sunday. They do for all OS-AID apps except for *Loop*.  ([We do not know why.](https://github.com/orgs/community/discussions/181236))
 
-> As a *Loop* user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in *TestFlight*. Start it outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend); see [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
+> As a *Loop* user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in *TestFlight*. Many builds fail right now, so this may take many tries; see [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
 
 > * See [Manual Enable for Build Action](bb-errors.md#manual-enable-for-build-action-may-be-required){: target="_blank" }
 

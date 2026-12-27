@@ -1,0 +1,36 @@
+## Browser Builds Are Failing Right Now {#github-mac-shortage}
+
+**New to *Loop*? Please wait a little before you try this method.** The first time, you do several steps that each need a Mac computer from *GitHub*. *GitHub* does not have enough of them right now, so each step may take many tries. We hope this improves soon. You can read these pages and get ready while you wait.
+
+!!! warning "Temporary Notice, December 27, 2026"
+    **If you already use the *Loop* app**
+
+    Most builds have failed since about December 21, at all hours and on weekends.
+
+    **What you see**
+
+    The action waits about 15 minutes, then fails with this message: "The job was not acquired by Runner of type hosted even after multiple attempts".
+
+    **What it means**
+
+    *GitHub* had no Mac free for you. This message does not mean there is a problem with your secrets, certificates or fork.
+
+    **What to do**
+
+    * Keep the *Loop* app that is on your phone. Do not delete it.
+    * Do not change or delete your secrets or certificates because of this message.
+    * Check when your app expires. In the *Loop* app, tap Settings and scroll to the bottom.
+    * Start trying to build well before that date. Try again each time it fails. It may take many tries.
+    * If you can use a Mac, you can [Build with *Mac*](../build/overview.md){: target="_blank" } instead. This does not use *GitHub*'s Macs. Use the same *Apple Developer* account to keep your settings.
+
+    **When to ask for help**
+
+    Mentors can help only a few people at a time. For now, please ask for build help only if:
+
+    * your app expires within one week, or
+    * your CGM or pump needs a critical update to the *Loop* app
+
+    Ask in one place only: the [LoopandLearn Facebook Group](https://www.facebook.com/groups/LOOPandLEARN){: target="_blank" } or [Zulipchat](https://loop.zulipchat.com/#narrow/channel/148543-Loop/topic/Browser.20Build){: target="_blank" }. Say when your app expires, or which update you need.
+
+??? info "Want more details? (Click to open/close)"
+    A [reply in *GitHub*'s community forum](https://github.com/community/community/discussions/211885#discussioncomment-20363545){: target="_blank" } says more Macs are planned for January. Builds may be mostly back to normal during January and February. This is a plan, not a promise.

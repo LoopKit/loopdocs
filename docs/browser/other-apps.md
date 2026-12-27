@@ -13,10 +13,8 @@ The same technique is used and the same six <code>Secrets</code> are used for ma
 
 * Did you start building with your personal account and want to switch to the recommended organization account for buiding?: [Switch to a GitHub Organization Account](#switch-to-a-github-organization-account)
 
-!!! warning "Start Actions Outside US Business Hours"
-    The same rule applies to other apps: start each action (`Validate Secrets`, `Add Identifiers`, `Create Certificates` and the build action) outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend). At other times, *GitHub* is often too busy to run the action and it fails. See [When to Run Actions](bb-overview.md#when-to-run-actions){: target="_blank" }.
-
-    Some apps need a kind of build computer that is even harder to get. If an action fails even at these times, try again later, for example on the weekend.
+!!! warning "Actions Often Fail Right Now"
+    Other apps have the same problem: *GitHub* does not have enough Macs, so any action may fail, at any time of day. If this happens, try again later. It may take many tries. See [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
 
 ### Updating / Rebuilding Other Apps
 

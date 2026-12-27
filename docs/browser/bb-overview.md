@@ -7,6 +7,8 @@
     * As long as you use the same *Apple Developer* account, the app you build is identical regardless of build method
     * When you install the app on your phone, settings and history are preserved; pump and CGM remain attached; selected Services are maintained
 
+--8<-- "includes/bb-mac-shortage.md"
+
 ## Is This Method Right for You?
 
 **Choose Browser Build if:**
@@ -62,26 +64,14 @@ If you're comfortable with GitHub and Apple Developer portals, use the condensed
 
 ## When to Run Actions
 
-You build the *Loop* app by starting *GitHub* actions: `1. Validate Secrets`, `2. Add Identifiers`, `3. Create Certificates` and `4. Build Loop`. Each one needs a build computer from *GitHub*, and *GitHub* has too few of them during US business hours.
+You build the *Loop* app by starting *GitHub* actions: `1. Validate Secrets`, `2. Add Identifiers`, `3. Create Certificates` and `4. Build Loop`. Each one needs a Mac from *GitHub*, and *GitHub* does not have enough of them right now.
 
-!!! warning "Start Actions Outside US Business Hours"
-    Plan your work so you start every action at one of the times below. Other steps, like collecting secrets or setting up *App Store Connect*, can be done at any time.
+* If you are new to *Loop*, please wait a little before you start an action; we hope this improves soon
+* If you already use *Loop*, start an action whenever you like; no time of day is better than another
+* If it fails because no Mac was free, try again later; it may take many tries
+* You can do the other steps, like collecting secrets, at any time
 
-    These are the current recommended times. They may change as *GitHub* changes.
-
-    | Time | Weekdays (Monday to Friday) | Weekend |
-    |:--|:--|:--|
-    | US Eastern | 8 pm to 4 am | any time |
-    | UTC | 01:00 to 09:00 | any time |
-
-    Outside the US Eastern time zone, use the UTC row and convert it to your local time.
-
-If you start an action at another time:
-
-* The action may wait about 15 minutes, then fail with the message "The job was not acquired by Runner of type hosted even after multiple attempts"
-* In the summary of the run, you may also see "GitHub was too busy to run this"
-* This only means *GitHub* had no free build computer; nothing is wrong with your setup or your secrets
-* Start the action again outside US business hours (currently weekdays 8 pm to 4 am US Eastern Time, or any time on the weekend)
+See [Browser Builds Are Failing Right Now](#github-mac-shortage).
 
 ---
 
