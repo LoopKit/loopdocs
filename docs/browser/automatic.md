@@ -80,8 +80,8 @@ Some Open-Source apps, in particular `Trio`, `LoopCaregiver`, `LoopFollow`, `Loo
 
 You can still run `3. Create Certificates` by hand.
 
-!!! note "*Loop* 4"
-    In the `dev` branch, `4. Build Loop` checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one build computer (*macOS* runner) instead of three, so it is less likely to fail when *GitHub* is busy. Steps such as `Check certificates after a failed build` show as skipped in a normal run; that is expected.
+!!! info "Certificates Are Checked Only When Needed"
+    With v3.14.16 or newer, `4. Build Loop` checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one Mac from *GitHub* instead of three, so it has a better chance when *GitHub* is busy. Steps such as `Check certificates after a failed build` show as skipped in a normal run; that is expected.
 
 ??? abstract "Force New Certificates (rarely needed, click to open)"
     Only do this if a mentor asks you to. It replaces your certificate even though it has not expired.
