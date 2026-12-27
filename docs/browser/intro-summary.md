@@ -10,7 +10,7 @@
         * Request and get an <span>*Apple Developer* Account</span>: 1-2 days
         * Create and configure your *GitHub* account and `repositories`: 1-2 hours
         * Add <code>Secrets</code> (requires *Apple Developer* Account): 1 hour
-        * Perform the *GitHub* `Action` steps: normally 30 minutes to 2 hours. Many builds fail right now, so please wait a little before you start this step; see [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }
+        * Perform the *GitHub* `Action` steps: normally 30 minutes to 2 hours. These actions often fail right now, so please wait a little before you start them; see [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }
     - If you have previously built the *Loop* app with *Xcode* you have fewer steps and are probably familiar with some of the concepts
         * Expect 1 to 4 hours
 
@@ -34,7 +34,9 @@
         * (Optional) [Create a Free *GitHub* Organization](secrets.md#create-a-free-github-organization){: target="_blank" } (strongly recommended)
     * [Make up a Password](secrets.md#make-up-a-password){: target="_blank" } and save it as your sixth `Secret`
 
-    Now it's time to use those <code>Secrets</code> to build the Loop app. Many builds fail right now, so please wait a little before you start this step; see [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
+    Now it's time to use those <code>Secrets</code> to build the Loop app.
+
+    The steps below that start with `Action` often fail right now, because *GitHub* does not have enough Macs. Please wait a little before you start those steps; see [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }. You can do the steps that come before the first `Action` now.
 
     * *GitHub*:
         * [`Fork` the repository (make your copy of <code>LoopWorkspace</code>)](prepare-fork.md#fork-loopworkspace){: target="_blank" }
