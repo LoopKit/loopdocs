@@ -5735,7 +5735,7 @@
 </blockquote>
 <p align="center"><img alt="graphic with an example validate secret error" src="../img/example-annotation.png" width="800" /></p>
 <h3 id="github-was-too-busy"><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Was Too Busy<a class="headerlink" href="#github-was-too-busy" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no free build computer.</p>
+<p>If an action waited about 15 minutes and then failed with "The job was not acquired by Runner of type hosted even after multiple attempts", <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no free build computer. With v3.14.16 or newer, the run summary also says "<abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> was too busy to run this".</p>
 <ul>
 <li>Nothing is wrong with your setup or your secrets</li>
 <li>Do not change or delete your secrets or certificates</li>
@@ -5751,7 +5751,7 @@
 <h3 id="new-builder-validate-secrets-error">New Builder: Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> Error<a class="headerlink" href="#new-builder-validate-secrets-error" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This is the first step. If you have not succeeded (&#x2705;) with this action - STOP.</p>
 <ul>
-<li>No other action will work - because all the other actions repeat Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> as the first step of the action</li>
+<li>No other action will work - because all the other actions need the same <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></li>
 <li>Be sure to <a href="#look-at-the-annotation">Look at the Annotation</a> (click on the link to the right of the <span class="twemoji failed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M2.343 13.657A8 8 0 1 1 13.658 2.343 8 8 0 0 1 2.343 13.657M6.03 4.97a.75.75 0 0 0-1.042.018.75.75 0 0 0-.018 1.042L6.94 8 4.97 9.97a.749.749 0 0 0 .326 1.275.75.75 0 0 0 .734-.215L8 9.06l1.97 1.97a.749.749 0 0 0 1.275-.326.75.75 0 0 0-.215-.734L9.06 8l1.97-1.97a.749.749 0 0 0-.326-1.275.75.75 0 0 0-.734.215L8 6.94Z"/></svg></span>)</li>
 <li>You can <a href="#where-to-get-help-with-browser-build">ask a mentor for help</a></li>
 </ul>
@@ -5807,7 +5807,7 @@
 <p>If you previously disabled building manually, then follow the instructions <a href="../automatic/#disable-automatic-actions">here</a> but select (rather than unselect) the <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> scope in order to enable automated builds.  </p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is no automatic build, so you always start <code>4. Build Loop</code> by hand. If it shows as disabled, enable it first, as shown above. If a run fails and its summary says "<abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> was too busy to run this", nothing is wrong with your setup; try again later. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a>.</p>
+<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is no automatic build, so you always start <code>4. Build Loop</code> by hand. If it shows as disabled, enable it first, as shown above. See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a>.</p>
 </div>
 <h3 id="rebuild-create-certificates-error">Rebuild: Create Certificates Error<a class="headerlink" href="#rebuild-create-certificates-error" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>These should be a thing of the past - but you must do this step <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a>.</p>
@@ -5815,10 +5815,10 @@
 <p>Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.</p>
 </blockquote>
 <h3 id="rebuild-build-error">Rebuild: Build Error<a class="headerlink" href="#rebuild-build-error" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>The Create Certificates Action is incorporated into the Build Action. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.</p>
-<div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>4. Build Loop</code> builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then <code>Check certificates after a failed build</code> and <code>Build again after fixing certificates</code> succeed. That is a good result: your app was built. See <a href="../automatic/#automatic-certificates" target="_blank">Automatic Certificates</a>.</p>
+<p>The Build Action takes care of your certificates. So for rebuilders, if you completed the manual sync and added the new variable, you should not get an error when building.</p>
+<div class="admonition info">
+<p class="admonition-title">First Build Failed, Second Build Worked?</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> builds first and fixes certificates only if the build fails because of them. So you may see the first build fail, then <code>Check certificates after a failed build</code> and <code>Build again after fixing certificates</code> succeed. That is a good result: your app was built. See <a href="../automatic/#automatic-certificates" target="_blank">Automatic Certificates</a>.</p>
 </div>
 <blockquote>
 <p>Caveat - your Apple Developer account must be in good standing with a valid credit card attached and all agreements signed.</p>
@@ -5862,7 +5862,7 @@
 <p align="center"><img alt="graphic showing failure to validate secrets" src="../img/error-validate-secrets.png" width="500" /></p>
 <p>But there are so many reasons why this could happen. The first step is to click on the link highlighted by the red rectangle in the graphic above. This opens a new detailed view. The <abbr title="Graphics Interchange Format (GIF) can be used for small animations and low-resolution video clips">GIF</abbr> below shows two different error messages. The first frame shows the error in the Annotation box at the bottom (you may need to scroll down to see this), and you may need to click on "Show More" to see the full message as seen in the second frame. The third frame of the <abbr title="Graphics Interchange Format (GIF) can be used for small animations and low-resolution video clips">GIF</abbr> shows a different message. Each one these messages is designed to make it easier for you to diagnose your own problem.</p>
 <p align="center"><img alt="graphic showing validate secret error messages" src="../img/error-annotations-validate-secrets.gif" width="800" /></p>
-<p>Notice that&nbsp;<span translate="no"><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Action: 1. Validate <abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></span>&nbsp;is broken into three jobs each of which will either pass and show a green check or fail and show a red check. The secrets are validated with each action.</p>
+<p>Notice that&nbsp;<span translate="no"><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Action: 1. Validate <abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></span>&nbsp;is broken into three jobs each of which will either pass and show a green check or fail and show a red check. The secrets are also checked when you run <code>2. Add Identifiers</code> or <code>3. Create Certificates</code>. With v3.14.16 or newer, <code>4. Build Loop</code> runs this full check only if the build fails early.</p>
 <h3 id="annotation-without-clear-message-certificates">Annotation without Clear Message (<em>Certificates</em>)<a class="headerlink" href="#annotation-without-clear-message-certificates" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This section is left here for those who have an older version (3.4 or older) in their <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>.</p>
 <blockquote>
@@ -5878,9 +5878,9 @@
 </blockquote>
 <p>If your certificates expired and you do not have the <code>ENABLE_NUKE_VARIABLE</code> configured, you might see this error when you try to build. It does not have a clear annotation. The error string starts with: <code>No code signing identity found and</code>. The phrase ends with <code>can not create a new one because you enabled readonly</code> but the <code>readonly</code> has backquotes around it. Sometimes, the phrase uses <code>cannot</code> and in other cases <code>can not</code>.</p>
 <p>Please follow the directions in <a href="#revoke-distribution-certificate">Revoke Distribution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr></a> and build again.</p>
-<div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, if your certificate expired and <code>ENABLE_NUKE_CERTS</code> is not <code>true</code>, <code>4. Build Loop</code> stops with this message: <code>No valid distribution certificate found. Automated renewal of certificates was skipped because the repository variable ENABLE_NUKE_CERTS is not set to 'true'.</code> Follow <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a> and build again.</p>
+<div class="admonition info">
+<p class="admonition-title">Newer Versions Have a Clear Message</p>
+<p>With v3.14.16 or newer, if your certificate expired and <code>ENABLE_NUKE_CERTS</code> is not <code>true</code>, <code>4. Build Loop</code> stops with this message: <code>No valid distribution certificate found. Automated renewal of certificates was skipped because the repository variable ENABLE_NUKE_CERTS is not set to 'true'.</code> Follow <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a> and build again.</p>
 </div>
 <p align="center"><img alt="graphic showing missing distribution certificate" src="../img/missing-distribution-certificate.png" width="800" /></p>
 <h3 id="annotation-without-clear-message-build">Annotation without Clear Message (<em>Build</em>)<a class="headerlink" href="#annotation-without-clear-message-build" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5960,9 +5960,9 @@
 <h2 id="instructions-to-diagnose-your-errors">Instructions to Diagnose Your Errors<a class="headerlink" href="#instructions-to-diagnose-your-errors" title="Anchor link to this Header on this Page">&para;</a></h2>
 <h2 id="action-validate-secrets-errors">Action: <code>Validate Secrets</code> Errors<a class="headerlink" href="#action-validate-secrets-errors" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>For Version 3.4 and later - use <a href="#examine-annotation">Examine Annotation</a> and read the annotation.</p>
-<div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>4. Build Loop</code> no longer checks your secrets before every build. It checks them only if the build fails early, in a job named <code>Validate secrets after a failed build</code>. If you see that job, read its annotation to find out which secret to fix.</p>
+<div class="admonition info">
+<p class="admonition-title"><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr> Check After a Failed Build</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> does not run the full secrets check before every build. It runs it only if the build fails early, in a job named <code>Validate secrets after a failed build</code>. If you see that job, read its annotation to find out which secret to fix.</p>
 </div>
 <h2 id="action-add-identifiers-errors">Action: <code>Add Identifiers</code> Errors<a class="headerlink" href="#action-add-identifiers-errors" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>We used to be able to say that if <code>Validate Secrets</code> worked then so did <code>Add Identifiers</code>. That is still typically true for new builders. But we are finding many experienced builders have to revoke their old <code>FastLane API Key</code> and generate a new one to be able to continue building. We don't know why, but it is happening a lot. If you are one of those experienced builders, head over to the <a href="#handle-the-fastlane-api-key-error">Handle the <code>FastLane API Key</code> Error</a>.</p>
@@ -6391,13 +6391,13 @@
 </li>
 </ul>
 <p>You will get an email informing you the certificate was revoked.</p>
-<p>Run the Build action and a new Distribution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr> will be created along with the profiles and build credentials needed.</p>
+<p>Run <code>3. Create Certificates</code> first, then run the Build action. A new Distribution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr> will be created along with the profiles and build credentials needed.</p>
 <ul>
 <li>This is true for <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>, <abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr>, <abbr title="An app you can build to provide extra alarms and views of important information - can use Dexcom Share or `Nightscout` to include `Loop` information">LoopFollow</abbr> and Trio if you have the <abbr title="The Variable that gets added to GitHub, along with your 6 Secrets: renews your Apple Developer Certificate after it expires">ENABLE_NUKE_CERTS</abbr> variable set to true</li>
 </ul>
-<div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, run <code>3. Create Certificates</code> first, then <code>4. Build Loop</code>. <code>4. Build Loop</code> fixes certificates only when a build fails, and a build can still work with the certificate you just revoked. So <code>4. Build Loop</code> alone would not replace it; <code>3. Create Certificates</code> does.</p>
+<div class="admonition info">
+<p class="admonition-title">Why Run <code>3. Create Certificates</code> First?</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> fixes certificates only when a build fails, and a build can still work with the certificate you just revoked. So <code>4. Build Loop</code> alone would not replace it; <code>3. Create Certificates</code> does.</p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">But my Build Action Failed Again</p>
@@ -6481,13 +6481,13 @@
 <p>Starting with v3.14.12, <code>Create Certificates</code> stops with this error when your stored certificate cannot be used and no automatic renewal will run:</p>
 <p><code>Fastlane Match could not use the Distribution certificate in your Match-Secrets repository, and automated renewal will not run because another valid certificate exists.</code></p>
 <p>In that case, deleting <code>Match-Secrets</code> and running the action again is the expected fix.</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4), <code>4. Build Loop</code> can stop with the same error, because it now does the work of <code>3. Create Certificates</code> when a build fails.</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> can stop with the same error, because it now does the work of <code>3. Create Certificates</code> when a build fails.</p>
 </div>
 <p>Make sure you really need to do this - please <a href="#where-to-get-help-with-browser-build">ask a mentor for help</a>.</p>
 <p>Make sure you only delete <code>Match-Secrets</code>. Do NOT delete the <abbr title="contains project files and each file's revision history">repository</abbr> of the app you are trying to build.</p>
 <p>When building <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>, <abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr>, <abbr title="An app you can build to provide extra alarms and views of important information - can use Dexcom Share or `Nightscout` to include `Loop` information">LoopFollow</abbr> or Trio:</p>
 <ul>
-<li>If you just revoked a <a href="#revoke-distribution-certificate">Distrbution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr></a> - try building first before you delete your <code>Match-Secrets</code></li>
+<li>If you just revoked a <a href="#revoke-distribution-certificate">Distrbution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr></a> - run <code>3. Create Certificates</code> and then build, before you decide to delete your <code>Match-Secrets</code></li>
 <li>Make sure you have <code>ENABLE_NUKE_CERTS</code> set to true</li>
 <li>The next time you try to build, the information in <abbr title="a private repository that is automatically created for you in your GitHub account, stores keys required to build with GitHub Build Actions.  There is no need for you to interact with this repository">Match-Secrets</abbr> is used to remove invalid profiles<ul>
 <li>A new Distribution <abbr title="Apple certificate is used to sign your iOS or Mac apps - tied to but different from your permanent Developer ID">Certificate</abbr> and new profiles will be generated and your <abbr title="a private repository that is automatically created for you in your GitHub account, stores keys required to build with GitHub Build Actions.  There is no need for you to interact with this repository">Match-Secrets</abbr> will be updated</li>

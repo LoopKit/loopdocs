@@ -4884,9 +4884,9 @@
 <li>If you do not have a <code>Match-Secrets</code> <abbr title="contains project files and each file's revision history">repository</abbr> yet, it is created for you, as a private <abbr title="contains project files and each file's revision history">repository</abbr></li>
 </ul>
 <p>You can still run <code>3. Create Certificates</code> by hand.</p>
-<div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, <code>4. Build Loop</code> checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one build computer (<em><abbr title="operating system for Mac computer">macOS</abbr></em> runner) instead of three, so it is less likely to fail when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is busy. Steps such as <code>Check certificates after a failed build</code> show as skipped in a normal run; that is expected.</p>
+<div class="admonition info">
+<p class="admonition-title">Certificates Are Checked Only When Needed</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one Mac from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> instead of three, so it has a better chance when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is busy. Steps such as <code>Check certificates after a failed build</code> show as skipped in a normal run; that is expected.</p>
 </div>
 <details class="abstract">
 <summary>Force New Certificates (rarely needed, click to open)</summary>
