@@ -45,9 +45,10 @@ The *Loop* app is one of several automated insulin delivery (AID) systems. Compa
 ## What are my next steps?
 
 1. **Learn about the app first.** Read the [Intro](intro/overview-intro.md){: target="_blank" } pages to check what you need. Then read [Set Up](setup/overview.md){: target="_blank" } and [Operate](operation/loop/open-loop.md){: target="_blank" } to learn how the *Loop* app works and what it asks of you.
-1. **Then build the app.** *LoopDocs* gives you **step-by-step directions** for building. You do not need a technical background. Choose one way to build:
-    * With a [browser](browser/bb-overview.md){: target="_blank" } on any computer or tablet; the app installs on your iPhone with *TestFlight*
+1. **Then build the app.** *LoopDocs* gives you **step-by-step directions** for building. You do not need a technical background. [Choose one way to build](build/build-overview.md){: target="_blank" }:
+    * With [*Xcode* Cloud](build/xcode-cloud.md){: target="_blank" }: *Apple* builds the app, and you set it up on your iPhone. It is new, but it is the best choice for most people right now
     * With an **up-to-date** [*Mac*](build/overview.md){: target="_blank" }; the app installs directly on your iPhone
+    * With a [browser](browser/bb-overview.md){: target="_blank" } on any computer or tablet; the app installs on your iPhone with *TestFlight*. Most of these builds fail right now
 
 Come back to *LoopDocs* often. Expect to test and adjust your settings. If you get stuck, [ask the volunteer community](intro/loopdocs-how-to.md), and [tell us](faqs/improve-loopdocs.md) which page confused you.
 

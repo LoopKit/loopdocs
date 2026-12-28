@@ -1,0 +1,69 @@
+## Choose How to Build
+
+You build the *Loop* app yourself. There are three ways to do it. **Right now, start with [*Xcode* Cloud](#build-with-xcode-cloud).** It is new, but it is much easier to set up than building with a browser, and it works while *GitHub* is short of Macs.
+
+!!! success "Same App, Different Method"
+    * You get the same *Loop* app with every method
+    * You can change to another method later. If you use the same *Apple Developer* account and install over the app on your phone, your settings and history are kept, and your pump and CGM stay connected
+
+### Which One Is for Me?
+
+1. **Most people: [Build with *Xcode* Cloud](#build-with-xcode-cloud).** You need an iPhone, a paid *Apple Developer* account and a free *GitHub* account. You do not need a Mac
+1. **You have an up-to-date *Mac*: [Build with *Mac*](#build-with-mac)** is also a good choice. The app lasts a year instead of 90 days
+1. **Not now: [Build with Browser](#build-with-browser).** Most of these builds fail, because *GitHub* does not have enough Macs. We hope this improves in the new year
+
+If you already use the *Loop* app and your method works for you, you do not need to change.
+
+### Compare the Methods
+
+| | *Xcode* Cloud | *Mac* | Browser |
+|:--|:--|:--|:--|
+| **Status** | New; works, still in testing | Works | Most builds fail right now |
+| **What you need** | An iPhone | A *Mac* with recent *macOS* and *Xcode* | Any computer or tablet |
+| ***Apple Developer* account** | Paid | Paid, or free if you build every 7 days | Paid |
+| ***GitHub* account** | Yes | No | Yes |
+| **First setup** | One guide, on your iPhone | Install *Xcode*, then build | Many steps, spread over several days |
+| **Where the app is built** | On a Mac at *Apple* | On your *Mac* | On a Mac at *GitHub* |
+| **How it gets to your phone** | *TestFlight*, after you add the build to your group | Directly from your *Mac* | *TestFlight* |
+| **The app expires after** | 90 days | 1 year (7 days with a free account) | 90 days |
+
+Whichever method you use, check every month whether there is a new version of the *Loop* app.
+
+## Build with *Xcode* Cloud
+
+*Apple* builds the app from your copy of *Loop* at *GitHub* and sends it to *TestFlight*. It is included with your paid *Apple Developer* account.
+
+!!! warning "This Method Is New"
+    Only a few people have used it so far, and the steps may change. Know this before you start:
+
+    * The app expires after 90 days, so set a reminder to build every month
+    * You may have to add each build to your *TestFlight* group by hand
+    * No build starts by itself
+    * Customizations are used only if they are in the `patches` folder of your fork
+
+**Start here:** [Build with *Xcode* Cloud](xcode-cloud.md){: target="_blank" }
+
+## Build with *Mac*
+
+You use *Apple*'s free *Xcode* app on your own *Mac*. The shortage at *GitHub* does not affect you.
+
+* You must keep *macOS* and *Xcode* up to date, so an older *Mac* may not work
+* Your iPhone must be with you when you build
+* With a paid account, the app lasts a year
+
+**Start here:** [Mac Overview](overview.md){: target="_blank" }
+
+## Build with Browser
+
+You use a web browser to start the build at *GitHub*. The app comes to your phone with *TestFlight*.
+
+!!! warning "Most Builds Fail Right Now"
+    *GitHub* does not have enough Macs, at any time of day. This is temporary. We do not suggest that you set up this method now. See [Browser Builds Are Failing Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
+
+**More about this method:** [Browser Overview](../browser/bb-overview.md){: target="_blank" }
+
+## Before You Build
+
+* Check the [Requirements](../intro/requirements.md){: target="_blank" }: your phone, pump, CGM and accounts
+* Learn how the app works: read [Set Up](../setup/overview.md){: target="_blank" } and [Operate](../operation/loop/open-loop.md){: target="_blank" }
+* If you get confused, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" }

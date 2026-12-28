@@ -1,2 +1,2 @@
 !!! warning "Actions Often Fail Right Now"
-    *GitHub* does not have enough Macs, so any action may fail, at any time of day. If you are new to *Loop*, please wait a little before you start; we hope this improves soon. If you already use *Loop*, try again later when an action fails. It may take many tries. See [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
+    *GitHub* does not have enough Macs, so any action may fail, at any time of day. We suggest [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead. If you keep using this method, try again later when an action fails. It may take many tries. See [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
