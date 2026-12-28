@@ -10,18 +10,22 @@ Most pumps talk to the iPhone directly with Bluetooth. Only older *Medtronic Min
 
 ## Getting Ready to Build
 
-### Two Ways to Build the App
+### Ways to Build the App
 
-You get the same app either way:
+You get the same app either way. [Choose How to Build](../build/build-overview.md) compares them:
 
-* [Build with Browser](../browser/bb-overview.md)
-    * Build with a browser on any computer or tablet
+* [Build with *Xcode* Cloud](../build/xcode-cloud.md)
+    * *Apple* builds the app; you set it up on your iPhone
     * The app installs on your iPhone with *TestFlight*
-    * Most new builders choose this method
+    * This method is new, but it is the best choice for most people right now
 * [Build with *Mac*](../build/overview.md)
     * Build on a *Mac* with *Xcode*, with your iPhone connected
     * You must keep *macOS* and *Xcode* up to date
     * Consider this method if you already own a *Mac*
+* [Build with Browser](../browser/bb-overview.md)
+    * Build with a browser on any computer or tablet
+    * The app installs on your iPhone with *TestFlight*
+    * Most of these builds fail right now, because *GitHub* does not have enough Macs
 
 !!! warning "Best Practice: Learn to Build"
     Build the&nbsp;<span translate="no">Loop</span>&nbsp;app yourself.
@@ -32,7 +36,7 @@ You get the same app either way:
 
 ### *Apple* Developer Membership Required to Build
 
-* Build with Browser needs a paid account
+* Build with *Xcode* Cloud and Build with Browser need a paid account
 * Build with *Mac* can use a free account, but you must rebuild every 7 days
 * Details: [Apple Developer Program](apple-developer.md)
 
@@ -41,6 +45,10 @@ You get the same app either way:
     * The **Apple Developer** membership belongs to the adult who builds the app. One membership can build the *Loop* app for everyone in the family.
 
     Building for a child? Read [Loopers Need Their Own Apple ID](apple-developer.md#loopers-need-their-own-apple-id).
+
+### Added Requirements to [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }
+
+* A free *GitHub* account
 
 ### Added Requirements to [Build with Browser](../browser/bb-overview.md){: target="_blank" }
 
@@ -65,7 +73,7 @@ Beyond your pump, CGM, supplies and insulin, plan for these costs:
 
 | Item | Cost | Notes |
 |---|---|---|
-| *Apple* Developer Program | $99 per year | Required for Build with Browser; Build with *Mac* can use a free account if you rebuild every 7 days |
+| *Apple* Developer Program | $99 per year | Required for Build with *Xcode* Cloud and Build with Browser; Build with *Mac* can use a free account if you rebuild every 7 days |
 | *GitHub* account and *Xcode* | Free | |
 | *Nightscout* (optional) | Free or a small cost if you build it yourself, or a monthly fee from a provider | See [Loop Data](loop-data.md) |
 
@@ -81,4 +89,4 @@ Beyond your pump, CGM, supplies and insulin, plan for these costs:
 
 ## Next Step
 
-Start with [Compatible iPhone](phone.md), then use Next (or the `n` key) to go through the rest of the Intro pages. If you have already reviewed them, go to [Build with Browser](../browser/bb-overview.md) or [Build with *Mac*](../build/overview.md).
+Start with [Compatible iPhone](phone.md), then use Next (or the `n` key) to go through the rest of the Intro pages. If you have already reviewed them, go to [Choose How to Build](../build/build-overview.md).

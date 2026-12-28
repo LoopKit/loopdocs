@@ -3,6 +3,7 @@
 <span translate="no">Loop</span>&nbsp;can be built with a web browser using <span translate="no">GitHub Actions</span> and installed on your phone using the *TestFlight* app. This method works on any device with a browser (PC, Mac, tablet, or iPad) - no Mac computer required.
 
 !!! success "Same App, Different Method"
+    * Not sure which method to use? See [Choose How to Build](../build/build-overview.md){: target="_blank" }
     * If you prefer to use *Xcode* on your *Mac*, see [Build with *Mac*](../build/overview.md){: target="_blank" }
     * As long as you use the same *Apple Developer* account, the app you build is identical regardless of build method
     * When you install the app on your phone, settings and history are preserved; pump and CGM remain attached; selected Services are maintained
@@ -66,7 +67,7 @@ If you're comfortable with GitHub and Apple Developer portals, use the condensed
 
 You build the *Loop* app by starting *GitHub* actions: `1. Validate Secrets`, `2. Add Identifiers`, `3. Create Certificates` and `4. Build Loop`. Each one needs a Mac from *GitHub*, and *GitHub* does not have enough of them right now.
 
-* If you are new to *Loop*, please wait a little before you start an action; we hope this improves soon
+* If you are new to *Loop*, use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead
 * If you already use *Loop*, start an action whenever you like; no time of day is better than another
 * If it fails because no Mac was free, try again later; it may take many tries
 * You can do the other steps, like collecting secrets, at any time

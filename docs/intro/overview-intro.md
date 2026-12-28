@@ -7,7 +7,7 @@ The tabs across the top of each page (or the menu on a phone) are:
 
 * **Intro**: what you need before you start
 * **Set Up**, **Operate** and **Troubleshoot**: how to set up and use the *Loop* app, and what to do when something goes wrong
-* **Build with Browser** and **Build with *Mac***: two ways to build the app; pick one
+* **Build**: the ways to build the app, and help to pick one
 * **Version**, ***Nightscout*** and **FAQs**: reference information
 * **Translation**: read *LoopDocs* in another language
 
