@@ -24,7 +24,7 @@ If you already use the *Loop* app and your method works for you, you do not need
 | ***GitHub* account** | Yes | No | Yes |
 | **First setup** | One guide, on your iPhone | Install *Xcode*, then build | Many steps, spread over several days |
 | **Where the app is built** | On a Mac at *Apple* | On your *Mac* | On a Mac at *GitHub* |
-| **How it gets to your phone** | *TestFlight*, after you add the build to your group | Directly from your *Mac* | *TestFlight* |
+| **How it gets to your phone** | *TestFlight* | Directly from your *Mac* | *TestFlight* |
 | **The app expires after** | 90 days | 1 year (7 days with a free account) | 90 days |
 
 Whichever method you use, check every month whether there is a new version of the *Loop* app.
@@ -37,7 +37,6 @@ Whichever method you use, check every month whether there is a new version of th
     Only a few people have used it so far, and the steps may change. Know this before you start:
 
     * The app expires after 90 days, so set a reminder to build every month
-    * You may have to add each build to your *TestFlight* group by hand
     * No build starts by itself
     * Customizations are used only if they are in the `patches` folder of your fork
 

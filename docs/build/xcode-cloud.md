@@ -13,7 +13,7 @@
     To check your app, open the *Loop* app, tap Settings and scroll to the bottom. If you do not see TestFlight Expiration, your app does not have the fix yet. Until it does, look in the *TestFlight* app to see how many days are left.
 
 * **The app expires 90 days after it was built.** Put a reminder in your calendar to build again every month
-* **You may have to add each build to your *TestFlight* group.** Until it is in the group, it does not show up on your phone. See [Add the Build to Your TestFlight Group](#add-the-build-to-your-testflight-group)
+* **Each build goes to everyone in your *TestFlight* group.** A phone with Automatic Updates turned on can install it without asking. Turn that off in the *TestFlight* app on every phone that gets your builds
 * **No build starts by itself.** You update your fork and start each build
 * **Customizations may be left out.** Only those in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork are used. If you added customizations by editing `build_loop.yml`, your app is built without them, and nothing tells you. This can change how the *Loop* app doses
 * **If you already build with a browser, do not keep using both methods.** Two builds could get the same number, and *TestFlight* refuses the second one. The setup guide tells you how to turn off the *GitHub* build
@@ -53,6 +53,22 @@ The button on the right is also the "menu button beside the address" in the guid
 * After you tap Add Shortcut, you may see a list of actions. Tap **Done** and do not change anything
 * When the guide sends you to App Store Connect, stay on the Apps page while you run the shortcut. Do not open your *Loop* app there
 
+### Replace an Old Shortcut
+
+The shortcut on your iPhone does not update itself. When the setup guide changes, you need to delete the old shortcut and download the new one. Do this when an announcement tells you to, or when the form does not match the guide.
+
+Deleting the shortcut is safe. It does not change your *Loop* app, your builds, or what you set up at *Apple* and *GitHub*.
+
+1. Open the Shortcuts app and find **Set Up Loop Builds** or **Set Up New Loop**
+1. Touch and hold the shortcut, tap **Delete**, then tap **Delete Shortcut**
+1. Open the Files app, then Downloads. Delete any file with the same name, so you do not add the old shortcut again by mistake
+1. Open the guide you used before and follow only its step called "Add the shortcut":
+    * You build with a browser, or did before: [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
+    * You had never built the *Loop* app: [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
+1. Open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" } in Safari, run the new shortcut and tap **Check**. Read what the form says before you start a build
+
+If you use the same *Apple* Account on an iPad or another iPhone, the old shortcut is deleted there too.
+
 ### Connect *GitHub*
 
 After you tap **Connect GitHub**, you go through a few pages at *GitHub*:
@@ -78,9 +94,22 @@ On App Store Connect, tap **Check** in the form. When everything is ready, it lo
 
 If Check cannot look something up, tap **Check** again before you type a number yourself.
 
-## Add the Build to Your TestFlight Group
+## Find the Build in *TestFlight*
 
-A build takes 15 to 30 minutes. The form says the app then appears in *TestFlight*. In our tests, **each build had to be added to a group first**. If a new build is not in the *TestFlight* app on your phone, do this:
+A build takes 15 to 30 minutes. Then it appears in the *TestFlight* app on your phone. Install it when you are ready.
+
+!!! warning "Is the Build Not in *TestFlight*?"
+    You probably have an old shortcut. Shortcuts downloaded before December 29, 2026 did not send builds to your *TestFlight* group.
+
+    1. [Replace the old shortcut](#replace-an-old-shortcut)
+    1. Run the new shortcut on App Store Connect and tap **Check**
+    1. Tap **Send builds to my TestFlight group**. You only do this once
+
+    This works for the builds you start from then on. To get a build you already made, [add it by hand](#add-a-build-by-hand).
+
+### Add a Build by Hand
+
+Do this for a build you made with an old shortcut, or if the form says it could not send builds to your group. That can happen if you have more than one group.
 
 1. Open [App Store Connect / Apps](https://appstoreconnect.apple.com/apps){: target="_blank" } and select your *Loop* app
 1. Select the **TestFlight** tab. When the build is done, it says Ready to Test, and its place under Groups is empty
@@ -91,7 +120,7 @@ A build takes 15 to 30 minutes. The form says the app then appears in *TestFligh
 1. In the list on the left, under **Internal Testing**, select your group
 1. Next to **Builds**, click the plus button and add the new build
 
-After a few minutes, the build is in the *TestFlight* app on your phone. Install it when you are ready. Everyone in the group is offered the build.
+After a few minutes, the build is in the *TestFlight* app on your phone.
 
 ## Build Again
 
@@ -99,7 +128,8 @@ Build once a month, and when there is a new version:
 
 1. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**
 1. In Safari, open App Store Connect, run the shortcut, tap **Check**, then **Start a build**
-1. [Add the build to your TestFlight group](#add-the-build-to-your-testflight-group)
+    * If the shortcut has changed since your last build, [replace the old shortcut](#replace-an-old-shortcut) first
+1. Wait for the build to appear in the *TestFlight* app. If it does not, see [Find the Build in TestFlight](#find-the-build-in-testflight)
 1. Install it, and set your next reminder
 
 !!! info "*Loop* 4"
