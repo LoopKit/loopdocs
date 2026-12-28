@@ -1712,15 +1712,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-a-running-preset" class="md-nav__link">
+  <a href="#change-an-active-preset" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Change a Running Preset
+        Change an Active Preset
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Change a Running Preset">
+    <nav class="md-nav" aria-label="Change an Active Preset">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -4793,15 +4793,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-a-running-preset" class="md-nav__link">
+  <a href="#change-an-active-preset" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Change a Running Preset
+        Change an Active Preset
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Change a Running Preset">
+    <nav class="md-nav" aria-label="Change an Active Preset">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -4924,8 +4924,8 @@
 <p>The Presets screen lists all your presets:</p>
 <p align="center"><img alt="Loop 4 Presets screen with activity presets and Pre-Meal" src="../img/loop4-presets-list.png" width="300" /></p>
 <ul>
-<li>A change in insulin needs applies only while the preset is running. When the preset ends, basal rates, <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> and <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> all return to your scheduled values, also for insulin and carbs that are still active</li>
-<li>While the preset is running, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> aims for the preset's correction range over its whole prediction</li>
+<li>A change in insulin needs applies only while the preset is active. When the preset ends, basal rates, <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> and <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> all return to your scheduled values, also for insulin and carbs that are still active</li>
+<li>While the preset is active, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> aims for the preset's correction range over its whole prediction</li>
 </ul>
 <div class="admonition important">
 <p class="admonition-title">Check Your <abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr> Presets</p>
@@ -4953,7 +4953,7 @@
 <li><strong>Saved preset</strong>: has a name and an icon. You can use it again, and you can schedule it</li>
 <li><strong>Custom preset</strong>: is used only once</li>
 </ul>
-<p>You can change either kind while it is running.</p>
+<p>You can change either kind while it is active.</p>
 </div>
 <div class="tabbed-block">
 <p><strong>Activity presets</strong></p>
@@ -5058,9 +5058,9 @@
 <div class="tabbed-block">
 <p>Insulin needs can be set from 15% to 200%. The number changes color as a warning when it is above 165%.</p>
 <p><strong>Low insulin needs</strong></p>
-<p>A low number is not the same as a low temporary basal. It also raises your <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> and <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> numbers, so if you enter carbs while the preset is running, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.</p>
+<p>A low number is not the same as a low temporary basal. It also raises your <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> and <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> numbers, so if you enter carbs while the preset is active, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.</p>
 <p><strong>High insulin needs</strong></p>
-<p>When insulin needs are above 165%, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> protects you from lows while the preset is running:</p>
+<p>When insulin needs are above 165%, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> protects you from lows while the preset is active:</p>
 <ul>
 <li>The correction range is raised to 110 mg/dL (6.1 mmol/L) or higher, even if the preset has a lower range</li>
 <li>The <abbr title="Loop will not suggest insulin delivery when glucose prediction (in next 3 hours) goes below this limit; in Loop 2 this was called Suspend Threshold">Glucose Safety Limit</abbr> is raised to 110 mg/dL in the same way</li>
@@ -5083,7 +5083,7 @@
 <li><strong>Target range</strong>: if you leave it empty, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> uses your scheduled correction range</li>
 </ul>
 </li>
-<li>Choose how long the preset lasts, or let it run with no end time</li>
+<li>Choose how long the preset lasts, or let it stay on with no end time</li>
 </ul>
 <p>Tap <strong>Save</strong> in the upper right corner.</p>
 </div>
@@ -5103,7 +5103,7 @@
 <li><strong>Review</strong>: check the values, then tap <strong>Start <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> or <strong>Save for Later</strong>. With a schedule, the button is <strong>Save and Schedule for Later</strong></li>
 </ol>
 <p align="center"><img alt="four Loop 4 screens to create a preset: insulin needs, correction range, name and schedule, review" src="../img/loop4-preset-create.png" width="750" /></p>
-<p>To change a saved preset, tap it in the list and then tap <strong>Edit <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong>. Changes are saved as you make them. You cannot edit a preset while it is running.</p>
+<p>To change a saved preset, tap it in the list and then tap <strong>Edit <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong>. Changes are saved as you make them. You cannot edit a preset while it is active.</p>
 </div>
 </div>
 </div>
@@ -5137,20 +5137,20 @@
 <li>The <a href="../../../setup/displays/#hud-status-row"><abbr title="Heads-Up Display at top of Loop main screen, phone in portrait mode">HUD</abbr> Status Row</a> shows the name of the preset</li>
 <li>The <abbr title="Display of measured and predicted glucose values">Glucose Chart</abbr> has a darker blue bar that shows the preset's range and how long it lasts</li>
 </ul>
-<p align="center"><img alt="Loop 3 main screen with a preset running" src="../img/override-enacted.PNG" width="300" /></p>
+<p align="center"><img alt="Loop 3 main screen with an active preset" src="../img/override-enacted.PNG" width="300" /></p>
 </div>
 <div class="tabbed-block">
 <p>Tap <strong>Presets</strong> in the toolbar, tap the preset you want and then tap <strong>Start <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> (left side of the graphic below).</p>
-<p>Only one preset can run at a time. If <strong>Start <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> is grey, end the running preset first.</p>
+<p>Only one preset can be active at a time. If <strong>Start <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> is grey, end the active preset first.</p>
 <p align="center"><img alt="Loop 4 Start Preset screen on the left and End Preset screen on the right" src="../img/loop4-preset-start-end.png" width="500" /></p>
-<p>While a preset is running:</p>
+<p>While a preset is active:</p>
 <ul>
 <li>A blue banner at the top of the main screen shows its name and when it ends</li>
 <li>The <strong>Presets</strong> icon in the toolbar is highlighted</li>
 <li>The <abbr title="Display of measured and predicted glucose values">Glucose Chart</abbr> shows the preset's correction range as a darker blue bar</li>
 <li>The carb and bolus screens show the same banner</li>
 </ul>
-<p align="center"><img alt="Loop 4 main screen with the Biking preset running" src="../img/loop4-preset-active.png" width="300" /></p>
+<p align="center"><img alt="Loop 4 main screen with the Biking preset active" src="../img/loop4-preset-active.png" width="300" /></p>
 </div>
 </div>
 </div>
@@ -5164,10 +5164,10 @@
 <div class="tabbed-block">
 <p>Choose <strong>Until I turn off</strong> as the duration of a custom preset. Activity presets and Pre-Meal always have an end.</p>
 <ul>
-<li>While the preset is running, the banner says <code>on until turned off</code></li>
+<li>While the preset is active, the banner says <code>on until turned off</code></li>
 <li>Once a day, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> shows a message that the preset is still active, so you can decide whether you still want it</li>
 <li>If you tap <strong>OK</strong>, or do nothing, the preset stays on. To turn it off, see <a href="#end-a-preset">End a <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></a></li>
-<li>To give it an end time while it is running, see <a href="#change-a-running-preset">Change a Running <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></a></li>
+<li>To give it an end time while it is active, see <a href="#change-an-active-preset">Change an Active <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></a></li>
 </ul>
 </div>
 </div>
@@ -5200,7 +5200,7 @@
 <li>To repeat it, set <strong>Repeat</strong> to <strong>Weekly</strong> and tap <strong>Selected days</strong> to choose the days of the week</li>
 </ul>
 <p>A scheduled preset has a small alarm clock in the Presets list. It has no effect on your insulin until you start it. If you want a higher range to act before you exercise, start the preset early or schedule the reminder for an earlier time. The training suggests at least 1 hour before an activity that often makes you go low.</p>
-<p>If another preset is running when you tap <strong>Yes, Start Now</strong>, that preset ends.</p>
+<p>If another preset is active when you tap <strong>Yes, Start Now</strong>, that preset ends.</p>
 </div>
 </div>
 </div>
@@ -5213,17 +5213,17 @@
 <p>A preset with an end time turns off by itself.</p>
 </div>
 <div class="tabbed-block">
-<p>Tap the blue banner on the main screen, then tap <strong>End <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> (right side of the graphic in <a href="#start-a-preset">Start a <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></a>). You can also tap <strong>Presets</strong> in the toolbar and then the running preset at the top of the list.</p>
+<p>Tap the blue banner on the main screen, then tap <strong>End <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> (right side of the graphic in <a href="#start-a-preset">Start a <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></a>). You can also tap <strong>Presets</strong> in the toolbar and then the active preset at the top of the list.</p>
 <p>A preset with a duration ends by itself when the time is over. A preset set to <strong>Until I turn off</strong> ends only when you end it.</p>
 </div>
 </div>
 </div>
 <p><a id="editing-an-active-override"></a></p>
-<h2 id="change-a-running-preset">Change a Running <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr><a class="headerlink" href="#change-a-running-preset" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="change-an-active-preset">Change an Active <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr><a class="headerlink" href="#change-an-active-preset" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="10:2"><input checked="checked" id="__tabbed_10_1" name="__tabbed_10" type="radio" /><input id="__tabbed_10_2" name="__tabbed_10" type="radio" /><div class="tabbed-labels"><label for="__tabbed_10_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_10_2"><abbr title="the next major version of the Loop app, being tested in the dev branch">Loop 4</abbr></label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>Hold your phone upright and tap the preset name in the <a href="../../../setup/displays/#hud-status-row"><abbr title="Heads-Up Display at top of Loop main screen, phone in portrait mode">HUD</abbr> Status Row</a>. You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only to this run. The saved preset stays the same.</p>
+<p>Hold your phone upright and tap the preset name in the <a href="../../../setup/displays/#hud-status-row"><abbr title="Heads-Up Display at top of Loop main screen, phone in portrait mode">HUD</abbr> Status Row</a>. You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only this time. The saved preset stays the same.</p>
 <p>If you change insulin needs, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> also recalculates some past effects, such as <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr>. See <a href="#recalculate-when-needs-change">Recalculate When Needs Change</a>.</p>
 <div class="admonition info">
 <p class="admonition-title">If You Don't See the <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr> Name</p>
@@ -5242,8 +5242,8 @@
 <li>Tap <strong>Adjust <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr> Duration</strong></li>
 <li>Choose a new time and tap <strong>Save</strong></li>
 </ul>
-<p>Check the time before you save. If you choose a time that has already passed today, the preset runs until that time tomorrow.</p>
-<p>The new end time applies only to this run. The saved preset keeps its usual duration.</p>
+<p>Check the time before you save. If you choose a time that has already passed today, the preset stays on until that time tomorrow.</p>
+<p>The new end time applies only this time. The saved preset keeps its usual duration.</p>
 <p>To change insulin needs or the correction range, end the preset, edit it and start it again.</p>
 </div>
 </div>
@@ -5252,7 +5252,7 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="11:2"><input checked="checked" id="__tabbed_11_1" name="__tabbed_11" type="radio" /><input id="__tabbed_11_2" name="__tabbed_11" type="radio" /><div class="tabbed-labels"><label for="__tabbed_11_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_11_2"><abbr title="the next major version of the Loop app, being tested in the dev branch">Loop 4</abbr></label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>This is a tip for experienced Loopers. Suppose a preset is running and you notice that its insulin needs value isn't quite right. When you change the value, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> recalculates from the start of the preset. You may see your <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr> change right away.</p>
+<p>This is a tip for experienced Loopers. Suppose a preset is active and you notice that its insulin needs value isn't quite right. When you change the value, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> recalculates from the start of the preset. You may see your <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr> change right away.</p>
 <p>To recalculate everything, including how your carbs were absorbed, also quit and restart the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
 <p>The graphics below, shared by a user, show this. Look at the change in the <abbr title="Insulin Counteraction Effect - Refers to the difference between observed change in blood glucose and the change in blood glucose that Loop models based on the effects of insulin.">ICE</abbr> graph, which shows the carbs absorbed. The changes are much larger than you would normally make, so the effect is easy to see.</p>
 <p>In the first graphic, insulin needs was changed to a much lower value (the user needs much less insulin).</p>
@@ -5266,7 +5266,7 @@
 </div>
 </div>
 <div class="tabbed-block">
-<p>This does not apply to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. You cannot change the insulin needs of a running preset.</p>
+<p>This does not apply to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. You cannot change the insulin needs of an active preset.</p>
 </div>
 </div>
 </div>
@@ -5277,10 +5277,10 @@
 <p>Performance History is new in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4.</p>
 </div>
 <div class="tabbed-block">
-<p>To see how your presets worked out, tap <strong>Presets</strong> in the toolbar, scroll down and tap <strong>Performance History</strong>. It lists the presets you used in the last 7 days. Each one is shown with the name and settings it had when it ran, even if you changed or deleted the preset later. A preset you did not save is listed as <code>Single Use Preset</code>.</p>
+<p>To see how your presets worked out, tap <strong>Presets</strong> in the toolbar, scroll down and tap <strong>Performance History</strong>. It lists the presets you used in the last 7 days. Each one is shown with the name and settings it had when it was active, even if you changed or deleted the preset later. A preset you did not save is listed as <code>Single Use Preset</code>.</p>
 <p>Tap one to see a summary: starting and average glucose, time in range, total carbs, total bolus and time in automation.</p>
 <ul>
-<li><strong>During <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> covers the time the preset was running</li>
+<li><strong>During <abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr></strong> covers the time the preset was active</li>
 <li><strong><abbr title="a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.">Preset</abbr> +6 Hours</strong> also includes the 6 hours after the preset ended, so it is ready 6 hours after the end</li>
 </ul>
 <p align="center"><img alt="four Loop 4 screens: Performance History on the Presets screen, the list, a summary during the preset, a summary with 6 more hours" src="../img/loop4-preset-history.png" width="750" /></p>
@@ -5294,7 +5294,7 @@
 <p>Tap the blue heart icon on your watch to turn a saved preset on or off.</p>
 </div>
 <div class="tabbed-block">
-<p>Open the presets on your watch, tap the one you want and turn the Digital Crown to start it. To end a running preset, open it and turn the Digital Crown again.</p>
+<p>Open the presets on your watch, tap the one you want and turn the Digital Crown to start it. To end an active preset, open it and turn the Digital Crown again.</p>
 <p align="center"><img alt="Loop 4 watch screen for a preset, with Turn Digital Crown to Start" src="../img/loop4-watch-preset.png" width="200" /></p>
 <p>If you turned off <strong>Show Activity Presets</strong> on your phone, they are not on your watch either.</p>
 </div>
@@ -5321,7 +5321,7 @@
 <p>What you see in <em><abbr title="a personal website used to view your glucose and diabetes management data, `Loop` can upload to `Nightscout`">Nightscout</abbr></em>:</p>
 <ul>
 <li>The list shows the word "undefined" in front of an activity preset, for example "undefined Biking". You can ignore that word; the preset works</li>
-<li>The override <abbr title="on Nightscout, small boxes with information, tap for extra details">pill</abbr> does not appear while a preset is running. Look for the entry with the name of the preset on the graph instead</li>
+<li>The override <abbr title="on Nightscout, small boxes with information, tap for extra details">pill</abbr> does not appear while a preset is active. Look for the entry with the name of the preset on the graph instead</li>
 </ul>
 </div>
 </div>
