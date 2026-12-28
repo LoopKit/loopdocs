@@ -65,8 +65,8 @@ A preset can change your correction range, your overall insulin needs, or both. 
     ![Loop 4 Presets screen with activity presets and Pre-Meal](img/loop4-presets-list.png){width="300"}
     {align="center"}
 
-    * A change in insulin needs applies only while the preset is running. When the preset ends, basal rates, ISF and CR all return to your scheduled values, also for insulin and carbs that are still active
-    * While the preset is running, *Loop* aims for the preset's correction range over its whole prediction
+    * A change in insulin needs applies only while the preset is active. When the preset ends, basal rates, ISF and CR all return to your scheduled values, also for insulin and carbs that are still active
+    * While the preset is active, *Loop* aims for the preset's correction range over its whole prediction
 
     !!! important "Check Your Loop 3 Presets"
         Presets you made in *Loop* 3 are still there after you update. Because insulin needs work differently, the same numbers can give a different result. Review each preset before you rely on it.
@@ -93,7 +93,7 @@ A preset can change your correction range, your overall insulin needs, or both. 
     * **Saved preset**: has a name and an icon. You can use it again, and you can schedule it
     * **Custom preset**: is used only once
 
-    You can change either kind while it is running.
+    You can change either kind while it is active.
 
 === "Loop 4"
 
@@ -182,11 +182,11 @@ A preset works only while you are Looping. Its changes are not saved to your pum
 
     **Low insulin needs**
 
-    A low number is not the same as a low temporary basal. It also raises your ISF and CR numbers, so if you enter carbs while the preset is running, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.
+    A low number is not the same as a low temporary basal. It also raises your ISF and CR numbers, so if you enter carbs while the preset is active, the recommended bolus is much smaller than usual. The bolus screen tells you when a preset changed the recommendation.
 
     **High insulin needs**
 
-    When insulin needs are above 165%, *Loop* protects you from lows while the preset is running:
+    When insulin needs are above 165%, *Loop* protects you from lows while the preset is active:
 
     * The correction range is raised to 110 mg/dL (6.1 mmol/L) or higher, even if the preset has a lower range
     * The Glucose Safety Limit is raised to 110 mg/dL in the same way
@@ -205,7 +205,7 @@ A preset works only while you are Looping. Its changes are not saved to your pum
     * Change insulin needs, the correction range, or both:
         * **Insulin needs**: starts at 100%, which means no change. Use the picker wheel, or see [Select 1% Insulin Needs](#select-1-insulin-needs)
         * **Target range**: if you leave it empty, *Loop* uses your scheduled correction range
-    * Choose how long the preset lasts, or let it run with no end time
+    * Choose how long the preset lasts, or let it stay on with no end time
 
     Tap **Save** in the upper right corner.
 
@@ -229,7 +229,7 @@ A preset works only while you are Looping. Its changes are not saved to your pum
     ![four Loop 4 screens to create a preset: insulin needs, correction range, name and schedule, review](img/loop4-preset-create.png){width="750"}
     {align="center"}
 
-    To change a saved preset, tap it in the list and then tap **Edit Preset**. Changes are saved as you make them. You cannot edit a preset while it is running.
+    To change a saved preset, tap it in the list and then tap **Edit Preset**. Changes are saved as you make them. You cannot edit a preset while it is active.
 
 ### Select 1% Insulin Needs
 
@@ -264,26 +264,26 @@ A preset works only while you are Looping. Its changes are not saved to your pum
     * The [HUD Status Row](../../setup/displays.md#hud-status-row) shows the name of the preset
     * The Glucose Chart has a darker blue bar that shows the preset's range and how long it lasts
 
-    ![Loop 3 main screen with a preset running](img/override-enacted.PNG){width="300"}
+    ![Loop 3 main screen with an active preset](img/override-enacted.PNG){width="300"}
     {align="center"}
 
 === "Loop 4"
 
     Tap **Presets** in the toolbar, tap the preset you want and then tap **Start Preset** (left side of the graphic below).
 
-    Only one preset can run at a time. If **Start Preset** is grey, end the running preset first.
+    Only one preset can be active at a time. If **Start Preset** is grey, end the active preset first.
 
     ![Loop 4 Start Preset screen on the left and End Preset screen on the right](img/loop4-preset-start-end.png){width="500"}
     {align="center"}
 
-    While a preset is running:
+    While a preset is active:
 
     * A blue banner at the top of the main screen shows its name and when it ends
     * The **Presets** icon in the toolbar is highlighted
     * The Glucose Chart shows the preset's correction range as a darker blue bar
     * The carb and bolus screens show the same banner
 
-    ![Loop 4 main screen with the Biking preset running](img/loop4-preset-active.png){width="300"}
+    ![Loop 4 main screen with the Biking preset active](img/loop4-preset-active.png){width="300"}
     {align="center"}
 
 ### Keep a Preset On
@@ -298,10 +298,10 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
     Choose **Until I turn off** as the duration of a custom preset. Activity presets and Pre-Meal always have an end.
 
-    * While the preset is running, the banner says `on until turned off`
+    * While the preset is active, the banner says `on until turned off`
     * Once a day, *Loop* shows a message that the preset is still active, so you can decide whether you still want it
     * If you tap **OK**, or do nothing, the preset stays on. To turn it off, see [End a Preset](#end-a-preset)
-    * To give it an end time while it is running, see [Change a Running Preset](#change-a-running-preset)
+    * To give it an end time while it is active, see [Change an Active Preset](#change-an-active-preset)
 
 <a id="schedule-an-override"></a>
 ### Schedule a Preset
@@ -336,7 +336,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
     A scheduled preset has a small alarm clock in the Presets list. It has no effect on your insulin until you start it. If you want a higher range to act before you exercise, start the preset early or schedule the reminder for an earlier time. The training suggests at least 1 hour before an activity that often makes you go low.
 
-    If another preset is running when you tap **Yes, Start Now**, that preset ends.
+    If another preset is active when you tap **Yes, Start Now**, that preset ends.
 
 <a id="deactivating-an-override"></a>
 ## End a Preset
@@ -349,16 +349,16 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 4"
 
-    Tap the blue banner on the main screen, then tap **End Preset** (right side of the graphic in [Start a Preset](#start-a-preset)). You can also tap **Presets** in the toolbar and then the running preset at the top of the list.
+    Tap the blue banner on the main screen, then tap **End Preset** (right side of the graphic in [Start a Preset](#start-a-preset)). You can also tap **Presets** in the toolbar and then the active preset at the top of the list.
 
     A preset with a duration ends by itself when the time is over. A preset set to **Until I turn off** ends only when you end it.
 
 <a id="editing-an-active-override"></a>
-## Change a Running Preset
+## Change an Active Preset
 
 === "Loop 3"
 
-    Hold your phone upright and tap the preset name in the [HUD Status Row](../../setup/displays.md#hud-status-row). You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only to this run. The saved preset stays the same.
+    Hold your phone upright and tap the preset name in the [HUD Status Row](../../setup/displays.md#hud-status-row). You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only this time. The saved preset stays the same.
 
     If you change insulin needs, *Loop* also recalculates some past effects, such as IOB. See [Recalculate When Needs Change](#recalculate-when-needs-change).
 
@@ -377,9 +377,9 @@ A preset does not need an end time. You can set it to stay on until you turn it 
     * Tap **Adjust Preset Duration**
     * Choose a new time and tap **Save**
 
-    Check the time before you save. If you choose a time that has already passed today, the preset runs until that time tomorrow.
+    Check the time before you save. If you choose a time that has already passed today, the preset stays on until that time tomorrow.
 
-    The new end time applies only to this run. The saved preset keeps its usual duration.
+    The new end time applies only this time. The saved preset keeps its usual duration.
 
     To change insulin needs or the correction range, end the preset, edit it and start it again.
 
@@ -387,7 +387,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    This is a tip for experienced Loopers. Suppose a preset is running and you notice that its insulin needs value isn't quite right. When you change the value, *Loop* recalculates from the start of the preset. You may see your IOB change right away.
+    This is a tip for experienced Loopers. Suppose a preset is active and you notice that its insulin needs value isn't quite right. When you change the value, *Loop* recalculates from the start of the preset. You may see your IOB change right away.
 
     To recalculate everything, including how your carbs were absorbed, also quit and restart the *Loop* app.
 
@@ -411,7 +411,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 4"
 
-    This does not apply to *Loop* 4. You cannot change the insulin needs of a running preset.
+    This does not apply to *Loop* 4. You cannot change the insulin needs of an active preset.
 
 ## Performance History
 
@@ -421,11 +421,11 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 4"
 
-    To see how your presets worked out, tap **Presets** in the toolbar, scroll down and tap **Performance History**. It lists the presets you used in the last 7 days. Each one is shown with the name and settings it had when it ran, even if you changed or deleted the preset later. A preset you did not save is listed as `Single Use Preset`.
+    To see how your presets worked out, tap **Presets** in the toolbar, scroll down and tap **Performance History**. It lists the presets you used in the last 7 days. Each one is shown with the name and settings it had when it was active, even if you changed or deleted the preset later. A preset you did not save is listed as `Single Use Preset`.
 
     Tap one to see a summary: starting and average glucose, time in range, total carbs, total bolus and time in automation.
 
-    * **During Preset** covers the time the preset was running
+    * **During Preset** covers the time the preset was active
     * **Preset +6 Hours** also includes the 6 hours after the preset ended, so it is ready 6 hours after the end
 
     ![four Loop 4 screens: Performance History on the Presets screen, the list, a summary during the preset, a summary with 6 more hours](img/loop4-preset-history.png){width="750"}
@@ -439,7 +439,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 4"
 
-    Open the presets on your watch, tap the one you want and turn the Digital Crown to start it. To end a running preset, open it and turn the Digital Crown again.
+    Open the presets on your watch, tap the one you want and turn the Digital Crown to start it. To end an active preset, open it and turn the Digital Crown again.
 
     ![Loop 4 watch screen for a preset, with Turn Digital Crown to Start](img/loop4-watch-preset.png){width="200"}
     {align="center"}
@@ -468,4 +468,4 @@ You can also start and stop a preset from your *Nightscout* site. You need:
     What you see in *Nightscout*:
 
     * The list shows the word "undefined" in front of an activity preset, for example "undefined Biking". You can ignore that word; the preset works
-    * The override pill does not appear while a preset is running. Look for the entry with the name of the preset on the graph instead
+    * The override pill does not appear while a preset is active. Look for the entry with the name of the preset on the graph instead

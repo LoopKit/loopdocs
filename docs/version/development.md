@@ -163,7 +163,7 @@ The `dev` branch will eventually be released as *Loop* version 4. The preset (ov
 
     The new code no longer does that. As soon as the preset is cancelled, the ISF and CR return to their scheduled values. The old, often repeated, do not use extreme overrides because they mess up predictions, is no longer true.  You may need to adjust your preset values when you switch to the `dev` branch.
 
-    In particular - tricks like changing the insulin needs factor of a currently running override, no longer work and should be forgotten.
+    In particular - tricks like changing the insulin needs factor of a currently active override, no longer work and should be forgotten.
 
 ### Status for Pod Keep Alive Support
 
