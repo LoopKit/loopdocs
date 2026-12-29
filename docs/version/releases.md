@@ -8,7 +8,7 @@ For information about version 2 releases and compatibility between version 2 and
 
 ## Current Release
 
-The current released version for the *Loop* app is v3.14.16 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
+The current released version for the *Loop* app is v3.14.17 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
 
 ### What Version Do I Have?
 
@@ -26,6 +26,46 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 - - -
 
 ## Loop 3 Version History
+
+- - -
+
+## Loop v3.14.17
+
+[*Loop* v3.14.17](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.17) was released on 29 December 2026.
+
+This is the first release you can build with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }. The *Loop* app has one change from v3.14.16: it shows the correct expiration date when you install it with *TestFlight*.
+
+#### v3.14.17 Highlights
+
+**Xcode Cloud Users**
+
+* The *Loop* app now shows when it expires, and warns you before it stops working
+    * Apps built with *Xcode* Cloud before this release do neither
+    * If you have one of those, [build again](../build/xcode-cloud-update.md#build-again){: target="_blank" } and install the new build
+* The build script is ready for automatic builds, but you cannot turn them on yet; they are coming soon
+
+**Browser Build Users**
+
+* There is no need to hurry; your app works the same, so build again before it expires in *TestFlight*
+* Building with a browser is not recommended right now
+    * You can change to *Xcode* Cloud, see [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }
+
+**Mac Xcode Users**
+
+* If you install the app directly from *Xcode*, there is no change; you do not need to update from v3.14.16
+* If you send your build to *TestFlight*, the expiration date in the *Loop* app could be wrong before this release; it is now 90 days after the build
+
+#### v3.14.17 PRs Included
+
+??? abstract "PRs included in v3.14.17 (click to open)"
+
+    [LoopWorkspace PR 644](https://github.com/LoopKit/LoopWorkspace/pull/644) added the changes in v3.14.17 to `main`, except for LoopWorkspace PR 639, which was added to `main` on 28 December 2026. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | For *TestFlight* builds, the expiration date is the build time plus 90 days; builds installed from *Xcode* still use the date in the provisioning profile<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
+    | Xcode Cloud | [LoopWorkspace PR 639](https://github.com/LoopKit/LoopWorkspace/pull/639) | Prepare *Loop* for building with *Xcode* Cloud |
+    | Xcode Cloud | [LoopWorkspace PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641) | Optional automatic updates: when `LOOP_AUTO_UPDATE` is `1`, each build adds the newest code without changing the fork; first made in the `dev` branch |
 
 - - -
 

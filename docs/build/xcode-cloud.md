@@ -16,7 +16,7 @@ New to *Loop*? Read the rest of this page first, then go to [Set Up *Xcode* Clou
 
 ## Know This Before You Start
 
-**The app expires 90 days after it was built.** Put a reminder in your calendar to build again every month. For now, the *Loop* app may not warn you before it stops working. See [The App Does Not Show When It Expires](xcode-cloud-errors.md#the-app-does-not-show-when-it-expires){: target="_blank" }.
+**The app expires 90 days after it was built.** Put a reminder in your calendar to build again every month. With v3.14.17 or newer, the *Loop* app shows the expiration date at the bottom of Settings. If you built an older version with *Xcode* Cloud, build again, because that app does not warn you before it stops working. See [The App Does Not Show When It Expires](xcode-cloud-errors.md#the-app-does-not-show-when-it-expires){: target="_blank" }.
 
 **Each build goes to everyone in your *TestFlight* group.** A phone with Automatic Updates turned on can install it without asking. Turn that off in the *TestFlight* app on every phone that gets your builds.
 

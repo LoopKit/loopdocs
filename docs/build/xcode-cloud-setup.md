@@ -117,6 +117,21 @@ When Check shows that everything is ready, finish in the same form:
 
 If you built with a browser before, go back to the last step of the setup guide and turn off your *GitHub* build.
 
+### Watch the Build
+
+You do not need to watch the build, but you can see how far it is:
+
+1. In Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
+    * Do not open your *Loop* app there
+1. Tap the menu with two bars at the upper left, then **Xcode Cloud**
+    * On a computer, click **Xcode Cloud** at the top of the page
+1. Under your app, you see the newest build and whether it is in progress or has succeeded
+
+![the Xcode Cloud page in App Store Connect: a Loop build in progress, and a LoopFollow build that succeeded](img/xcode-cloud-watch-build.png){width="350"}
+{align="center"}
+
+If your new build is not there, it has not started. Run the shortcut again, tap **Check**, then **Start a build**.
+
 ## Install the App with *TestFlight*
 
 *TestFlight* is *Apple*'s app for installing apps that are not in the App Store. If you do not have it on your phone, get it from the App Store.

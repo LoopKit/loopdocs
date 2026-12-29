@@ -11,6 +11,7 @@ Build once a month, and when there is a new version:
     * If the shortcut has changed since your last build, [replace the old shortcut](#replace-an-old-shortcut) first
 1. Wait for the build to appear in the *TestFlight* app
     * If it does not, see [The Build Is Not in TestFlight](xcode-cloud-errors.md#the-build-is-not-in-testflight){: target="_blank" }
+    * To see how far it is, see [Watch the Build](xcode-cloud-setup.md#watch-the-build){: target="_blank" }
 1. Install it, and set your next reminder
 
 ## Replace an Old Shortcut

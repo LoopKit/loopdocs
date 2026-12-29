@@ -22,7 +22,7 @@
         * *Apple* builds the app, so it does not use *GitHub*'s Macs
         * Read the overview page before you start
     * If you want to keep trying with a browser, [update your fork](bb-update.md#up-to-date-or-behind){: target="_blank" } before you build
-        * With v3.14.16, a normal build needs one Mac instead of three; this gives you a better chance, but builds can still fail
+        * With v3.14.16 or newer, a normal build needs one Mac instead of three; this gives you a better chance, but builds can still fail
         * Start trying well before your app expires, and try again each time it fails; it may take many tries
     * If you can use a Mac, you can [Build with *Mac*](../build/overview.md){: target="_blank" } instead
         * Use the same *Apple Developer* account to keep your settings
