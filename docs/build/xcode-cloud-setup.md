@@ -119,12 +119,16 @@ If you built with a browser before, go back to the last step of the setup guide 
 
 ### Watch the Build
 
-You do not need to watch the build, but you can see how far it is:
+You do not need to watch the build, but you can see how far it is.
+
+!!! tip "You Can Also Use a Computer"
+    The steps below are for your phone. You can also use a browser on your computer: open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" } and click **Xcode Cloud** at the top of the page.
+
+On your phone:
 
 1. In Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
     * Do not open your *Loop* app there
 1. Tap the menu with two bars at the upper left, then **Xcode Cloud**
-    * On a computer, click **Xcode Cloud** at the top of the page
 1. Under your app, you see the newest build and whether it is in progress or has succeeded
 
 ![the Xcode Cloud page in App Store Connect: a Loop build in progress, and a LoopFollow build that succeeded](img/xcode-cloud-watch-build.png){width="350"}
@@ -154,7 +158,7 @@ After you install the app, open its page in *TestFlight* and turn off **Automati
 
 ### The Newest Build Does Not Show
 
-Close the *TestFlight* app and open it again. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Versions & Build Groups**.
+Quit the *TestFlight* app and restart it. This forces it to refresh, so the new build can appear. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Versions & Build Groups**.
 
 *TestFlight* shows the highest version first. If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Versions & Build Groups**.
 
