@@ -12,7 +12,7 @@ Most pumps talk to the iPhone directly with Bluetooth. Only older *Medtronic Min
 
 ### Ways to Build the App
 
-You get the same app either way. [Choose How to Build](../build/build-overview.md) compares them:
+You get the same app with every method. [Choose How to Build](../build/build-overview.md) compares them:
 
 * [Build with *Xcode* Cloud](../build/xcode-cloud.md)
     * *Apple* builds the app; you set it up on your iPhone
@@ -25,7 +25,7 @@ You get the same app either way. [Choose How to Build](../build/build-overview.m
 * [Build with Browser](../browser/bb-overview.md)
     * Build with a browser on any computer or tablet
     * The app installs on your iPhone with *TestFlight*
-    * Most of these builds fail right now, because *GitHub* does not have enough Macs
+    * This method is not recommended right now (December 2026)
 
 !!! warning "Best Practice: Learn to Build"
     Build the&nbsp;<span translate="no">Loop</span>&nbsp;app yourself.
@@ -41,8 +41,9 @@ You get the same app either way. [Choose How to Build](../build/build-overview.m
 * Details: [Apple Developer Program](apple-developer.md)
 
 !!! warning "Apple ID and Apple Developer ID Are Different"
-    * The **Apple ID** on the *Loop* phone belongs to the person who uses the *Loop* app. Each Looper needs their own, so their *Apple Health* data is never mixed with anyone else's.
-    * The **Apple Developer** membership belongs to the adult who builds the app. One membership can build the *Loop* app for everyone in the family.
+    The **Apple ID** on the *Loop* phone belongs to the person who uses the *Loop* app. Each Looper needs their own, so their *Apple Health* data is never mixed with anyone else's.
+
+    The **Apple Developer** membership belongs to the adult who builds the app. One membership can build the *Loop* app for everyone in the family.
 
     Building for a child? Read [Loopers Need Their Own Apple ID](apple-developer.md#loopers-need-their-own-apple-id).
 

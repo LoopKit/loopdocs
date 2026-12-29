@@ -383,9 +383,9 @@ This section provides detailed instructions if you want to choose a previous bui
 
 First open the *TestFlight* app on your phone and select the *Loop* app.
 
-Near the bottom of the screen is a row labeled previous builds.
+Near the bottom of the screen is a row labeled **Versions & Build Groups**.
 
-* Tap on the previous builds row
+* Tap on the **Versions & Build Groups** row
 * The available builds are grouped by app version number, choose your desired version
 * Typically you choose the most recent build for that version and click Install and then Open after installation completes
 * All your settings should remain

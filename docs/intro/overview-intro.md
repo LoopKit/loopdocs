@@ -15,8 +15,10 @@ The tabs across the top of each page (or the menu on a phone) are:
 
 ### Using Links
 
-* A link with an arrow pointing up and to the right opens in a new tab or window. It goes to another website or to another page in *LoopDocs*. For example, the [What is Loop?](https://youtu.be/64qhgnmkyAE) video opens on *YouTube*, and the [Glossary](../faqs/glossary.md){: target="_blank" } opens in a new tab.
-* A link without the arrow typically goes to another section of the same page, for example [Using Tooltips](#using-tooltips).
+* A link with an arrow pointing up and to the right opens in a new tab or window
+    * It goes to another website or to another page in *LoopDocs*
+    * For example, the [What is Loop?](https://youtu.be/64qhgnmkyAE) video opens on *YouTube*, and the [Glossary](../faqs/glossary.md){: target="_blank" } opens in a new tab
+* A link without the arrow typically goes to another section of the same page, for example [Using Tooltips](#using-tooltips)
 
 ### Using Tooltips
 

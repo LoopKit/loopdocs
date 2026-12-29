@@ -39,7 +39,7 @@ This release is for people who build with a browser. It changes only the *GitHub
 
 **Browser Build Users**
 
-*GitHub* does not have enough Macs right now, and many builds fail with "The job was not acquired by Runner of type hosted even after multiple attempts". This message does not mean there is a problem with your setup or your secrets. See [Browser Builds Are Failing Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
+*GitHub* does not have enough Macs right now, and many builds fail with "The job was not acquired by Runner of type hosted even after multiple attempts". This message does not mean there is a problem with your setup or your secrets. See [Browser Build Is Not Recommended Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
 
 * A normal build now needs one Mac instead of three, which gives each build a better chance
     * Certificates are checked only if the build fails because of them

@@ -1,16 +1,20 @@
 ## Choose How to Build
 
-You build the *Loop* app yourself. There are three ways to do it. **Right now, start with [*Xcode* Cloud](#build-with-xcode-cloud).** It is new, but it is much easier to set up than building with a browser, and it works while *GitHub* is short of Macs.
+You build the *Loop* app yourself. There are three ways to do it. **Right now, start with [*Xcode* Cloud](#build-with-xcode-cloud).** It is new, but it is much easier to set up than building with a browser.
 
 !!! success "Same App, Different Method"
-    * You get the same *Loop* app with every method
-    * You can change to another method later. If you use the same *Apple Developer* account and install over the app on your phone, your settings and history are kept, and your pump and CGM stay connected
+    You get the same *Loop* app with every method.
+
+    You can change to another method later. If you use the same *Apple Developer* account and install over the app on your phone, your settings and history are kept, and your pump and CGM stay connected.
 
 ### Which One Is for Me?
 
-1. **Most people: [Build with *Xcode* Cloud](#build-with-xcode-cloud).** You need an iPhone, a paid *Apple Developer* account and a free *GitHub* account. You do not need a Mac
-1. **You have an up-to-date *Mac*: [Build with *Mac*](#build-with-mac)** is also a good choice. The app lasts a year instead of 90 days
-1. **Not now: [Build with Browser](#build-with-browser).** Most of these builds fail, because *GitHub* does not have enough Macs. We hope this improves in the new year
+1. **Most people: [Build with *Xcode* Cloud](#build-with-xcode-cloud)**
+    * You need an iPhone, a paid *Apple Developer* account and a free *GitHub* account
+    * You do not need a Mac
+1. **You have an up-to-date *Mac*: [Build with *Mac*](#build-with-mac)** is also a good choice
+    * The app lasts a year instead of 90 days
+1. **Not recommended right now (December 2026): [Build with Browser](#build-with-browser)**
 
 If you already use the *Loop* app and your method works for you, you do not need to change.
 
@@ -18,7 +22,7 @@ If you already use the *Loop* app and your method works for you, you do not need
 
 | | *Xcode* Cloud | *Mac* | Browser |
 |:--|:--|:--|:--|
-| **Status** | New; works, still in testing | Works | Most builds fail right now |
+| **Status** | New; works, still in testing | Works | Not recommended right now |
 | **What you need** | An iPhone | A *Mac* with recent *macOS* and *Xcode* | Any computer or tablet |
 | ***Apple Developer* account** | Paid | Paid, or free if you build every 7 days | Paid |
 | ***GitHub* account** | Yes | No | Yes |
@@ -34,17 +38,17 @@ Whichever method you use, check every month whether there is a new version of th
 *Apple* builds the app from your copy of *Loop* at *GitHub* and sends it to *TestFlight*. It is included with your paid *Apple Developer* account.
 
 !!! warning "This Method Is New"
-    Only a few people have used it so far, and the steps may change. Know this before you start:
+    A few people have tested it successfully. The steps may still change. Know this before you start:
 
     * The app expires after 90 days, so set a reminder to build every month
-    * No build starts by itself
-    * Customizations are used only if they are in the `patches` folder of your fork
+    * For now, no build starts by itself; automatic builds are coming soon
+    * [Customizations](https://www.loopandlearn.org/custom-code/){: target="_blank" } are used only if they are in the `patches` folder of your fork; developers are working to improve this
 
 **Start here:** [Build with *Xcode* Cloud](xcode-cloud.md){: target="_blank" }
 
 ## Build with *Mac*
 
-You use *Apple*'s free *Xcode* app on your own *Mac*. The shortage at *GitHub* does not affect you.
+You use *Apple*'s free *Xcode* app on your own *Mac*.
 
 * You must keep *macOS* and *Xcode* up to date, so an older *Mac* may not work
 * Your iPhone must be with you when you build
@@ -56,8 +60,10 @@ You use *Apple*'s free *Xcode* app on your own *Mac*. The shortage at *GitHub* d
 
 You use a web browser to start the build at *GitHub*. The app comes to your phone with *TestFlight*.
 
-!!! warning "Most Builds Fail Right Now"
-    *GitHub* does not have enough Macs, at any time of day. This is temporary. We do not suggest that you set up this method now. See [Browser Builds Are Failing Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
+!!! warning "Not Recommended Right Now, December 2026"
+    Use [Build with *Xcode* Cloud](#build-with-xcode-cloud) instead.
+
+    Do you already build with a browser, and your builds fail? See [Browser Build Is Not Recommended Right Now](../browser/bb-overview.md#github-mac-shortage){: target="_blank" }.
 
 **More about this method:** [Browser Overview](../browser/bb-overview.md){: target="_blank" }
 
