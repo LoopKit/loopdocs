@@ -220,7 +220,13 @@ nav:
     - 'Dana (RS/-i) FAQ': 'troubleshooting/dana-faq.md'
 - Build:
     - 'Choose How to Build': 'build/build-overview.md'
-    - 'Build with Xcode Cloud': 'build/xcode-cloud.md'
+    - 'Build with Xcode Cloud':
+        - 'Xcode Cloud Overview': 'build/xcode-cloud.md'
+        - 'Set Up Xcode Cloud': 'build/xcode-cloud-setup.md'
+        - 'Update with Xcode Cloud': 'build/xcode-cloud-update.md'
+        - 'Errors with Xcode Cloud': 'build/xcode-cloud-errors.md'
+        - 'Steps for a Larger Screen': 'build/xcode-cloud-steps.md'
+        - 'Set Up from a Mac': 'build/xcode-cloud-mac.md'
     - 'Build with Mac':
         - 'Mac Overview': 'build/overview.md'
         - 'Compatible Computer': 'build/computer.md'

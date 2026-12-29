@@ -26,7 +26,7 @@ If you are having trouble:
 
 ### Where to Get Help with Browser Build
 
-**For now, please ask for build help only if your app expires within one week, or your CGM or pump needs a critical update to the *Loop* app.** See [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
+**For now, please ask for build help only if your app expires within one week, or your CGM or pump needs a critical update to the *Loop* app.** See [Browser Build Is Not Recommended Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
 
 These are two places to ask for help, but please choose only one. You may get a faster response from Facebook, but there are mentors on both sites:
 
@@ -93,7 +93,7 @@ If an action waited about 15 minutes and then failed with "The job was not acqui
 * Nothing is wrong with your setup or your secrets
 * Do not change or delete your secrets or certificates
 * Try again later; it may take many tries
-* Before you ask a mentor for help, read [Browser Builds Are Failing Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }
+* Before you ask a mentor for help, read [Browser Build Is Not Recommended Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }
 
 ### Rebuild or New Builder
 
