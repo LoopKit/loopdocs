@@ -251,11 +251,11 @@ When you build the `main` (v3.14.2 or newer) or `dev` branch over an older build
 * Some new labels
 * Some reworked sub-menus with added information or features
 * Omnipod 5 Support provided along with Classic and DASH support
-    * Released version v3.14.7 or newer (please build the latest v3.14.17 for important updates)
+    * Released version v3.14.7 or newer (please build v3.14.14 or newer for important updates)
     * Starting with development versions v3.14.3
 
 !!! warning "Update to v3.14.14 or later"
-    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.17 as soon as possible. 
+    The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.14 or newer as soon as possible.
     
     Even if you do not use an iPhone 16/17e model with Atlas DASH Pods, it is still worth updating.
 
