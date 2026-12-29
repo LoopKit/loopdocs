@@ -31,14 +31,17 @@ This is for you if you have a `LoopWorkspace` fork in your *GitHub* account.
 
 ### Use a Larger Screen
 
-Is the text on your iPhone hard to read? Open the same setup guide on an iPad or a computer too, and read the steps there.
+Is the text on your iPhone hard to read? Open your setup guide on an iPad or a computer too, and read the steps there:
+
+* Never built *Loop*: [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
+* Have built *Loop* with Browser Build: [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
 
 **Read on the larger screen, but do the steps on your iPhone.** Open every link and tap every button in Safari on your iPhone.
 
 * To make the text larger on a computer, hold Ctrl (Command on a *Mac*) and press the plus key
 * To make the text larger on an iPad, open the menu beside the address in Safari and tap the larger letter A
 
-If you have built the *Loop* app with Browser Build, you can also do the setup on a computer. At the bottom of your setup guide, open "No iPhone handy, or the shortcut doesn't work?". Use the shortcut on your iPhone if you can, because it checks that your fork is ready.
+If you have built the *Loop* app with Browser Build, you can also do the setup on a computer. At the bottom of [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }, open "No iPhone handy, or the shortcut doesn't work?". Use the shortcut on your iPhone if you can, because it checks that your fork is ready.
 
 ## Help with the Steps
 
@@ -130,9 +133,9 @@ After you install the app, open its page in *TestFlight* and turn off **Automati
 
 ### The Newest Build Does Not Show
 
-Close the *TestFlight* app and open it again. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Previous Builds**.
+Close the *TestFlight* app and open it again. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Versions & Build Groups**.
 
-*TestFlight* shows the highest version first. If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Previous Builds**.
+*TestFlight* shows the highest version first. If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Versions & Build Groups**.
 
 ### Install on a Child's Phone
 

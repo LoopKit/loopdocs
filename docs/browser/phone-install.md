@@ -58,7 +58,7 @@ If you already have the&nbsp;_<span translate="no">Loop</span>_&nbsp;app on the 
 * Open the *TestFlight* app and find the name you used for your *Loop* app in the [Create *Loop* App in App Store Connect](../browser/prepare-app.md#create-loop-app-in-app-store-connect) step
 * If you have previously used *TestFlight* on this phone and don't see the latest build, sometimes quitting and restarting *TestFlight* will bring that new build into the list of available apps
 * Most people will just tap install to get the most recent build
-    * If you have more than one version number available in *TestFlight* you can choose which version to install by tapping on the `Previous Builds` row and then selecting the desired version
+    * If you have more than one version number available in *TestFlight* you can choose which version to install by tapping on the **Versions & Build Groups** row and then selecting the desired version
 * Tap on Install
     * If you already have the *Loop* app installed on this phone, you will be warned that the app already exists on your phone and that you might lose data
     * Click Install again (your pump connection and all your data will be fine)
@@ -106,7 +106,7 @@ If you are running the development code, you may prefer to turn off the automati
 
 Once the app is available in *TestFlight*, you can adjust whether it is automatically installed when updated versions are available. We recommend you disable automatic installation so you can choose when to switch to a newer build, which in some cases, may be a newer version.
 
-Go back to the *TestFlight* app on your phone and tap on your app name in the list to see an expanded screen similar to the graphic below. The row to enable or disable automatic updates is highlighted in the graphic, which shows the feature disabled. This is recommended for all users.
+Go back to the *TestFlight* app on your phone and tap on your app name in the list to see an expanded screen. Scroll down to the part shown in the graphic below. The row to enable or disable automatic updates is highlighted in the graphic, which shows the feature disabled. This is recommended for all users.
 
 * If you leave automatic update enabled (default), then whenever a new build is created and uploaded to *TestFlight* , it will be installed immediately (see [Unexpected *TestFlight* Beta Expiration](#unexpected-testflight-beta-expiration))
 * WARNING: If you switch between Building with Browser and *Mac*, you must disable automatic update or Xcode will not be able to install to your phone
@@ -116,12 +116,12 @@ Go back to the *TestFlight* app on your phone and tap on your app name in the li
 
 When you are ready to install, just open the *TestFlight* app and click Install to get the most recent build and then click Open when it completes the installation. All your settings and connections to CGM and Pump are maintained.
 
-### Previous Builds
+### Versions & Build Groups {#previous-builds}
 
-If you tap on the row that says `Previous Builds`, highlighted by the dashed-green rectangle in the graphic above, you can view and choose an older (or lower version number) build (as long as it has not expired). 
+If you tap on the row that says **Versions & Build Groups**, highlighted by the dashed-green rectangle in the graphic above, you can view and choose an older (or lower version number) build (as long as it has not expired).
 
 * In some cases, you need to do this to see the newest build
-* For example, if you built version 3.5.0 (`dev` branch) and then switched to 3.4.x (`main` branch), *TestFlight* shows you the most recent 3.5.0 version as the default build to install and you need to go to previous builds to find your newer 3.4.x build
+* For example, if you built version 3.5.0 (`dev` branch) and then switched to 3.4.x (`main` branch), *TestFlight* shows you the most recent 3.5.0 version as the default build to install and you need to go to **Versions & Build Groups** to find your newer 3.4.x build
 
 ### Unexpected *TestFlight* Beta Expiration
 
