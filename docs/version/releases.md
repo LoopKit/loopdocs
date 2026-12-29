@@ -46,14 +46,8 @@ This is the first release you can build with [*Xcode* Cloud](../build/xcode-clou
 
 **Browser Build Users**
 
-* There is no need to hurry; your app works the same, so build again before it expires in *TestFlight*
-* Building with a browser is not recommended right now
-    * You can change to *Xcode* Cloud, see [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }
-
-**Mac Xcode Users**
-
-* If you install the app directly from *Xcode*, there is no change; you do not need to update from v3.14.16
-* If you send your build to *TestFlight*, the expiration date in the *Loop* app could be wrong before this release; it is now 90 days after the build
+* If your app expires soon, use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }; building with a browser is not recommended right now
+* Otherwise, you do not need to build again yet
 
 #### v3.14.17 PRs Included
 
@@ -63,7 +57,7 @@ This is the first release you can build with [*Xcode* Cloud](../build/xcode-clou
 
     | Area | PR | Change |
     |:--|:--|:--|
-    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | For *TestFlight* builds, the expiration date is the build time plus 90 days; builds installed from *Xcode* still use the date in the provisioning profile<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
+    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | For *TestFlight* builds, the expiration date is the build time plus 90 days<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
     | Xcode Cloud | [LoopWorkspace PR 639](https://github.com/LoopKit/LoopWorkspace/pull/639) | Prepare *Loop* for building with *Xcode* Cloud |
     | Xcode Cloud | [LoopWorkspace PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641) | Optional automatic updates: when `LOOP_AUTO_UPDATE` is `1`, each build adds the newest code without changing the fork; first made in the `dev` branch |
 
