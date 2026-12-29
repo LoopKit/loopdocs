@@ -31,5 +31,5 @@ Deleting the shortcut is safe. It does not change your *Loop* app, your builds, 
 
 If you use the same *Apple* Account on an iPad or another iPhone, the old shortcut is deleted there too.
 
-!!! info "*Loop* 4"
+!!! info "`dev` Branch (*Loop* 4)"
     To build the `dev` branch, choose `dev` when the shortcut asks. You do not need to set up *Xcode* Cloud a second time. Read [Loop Development](../version/development.md){: target="_blank" } first.

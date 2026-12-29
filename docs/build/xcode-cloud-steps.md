@@ -15,8 +15,8 @@ This copy matches the setup guides of December 29, 2026. The guides can change. 
 
 ## Which Steps Do I Need?
 
-* You have never built the *Loop* app: use [First-Time Steps](#first-time-steps)
-* You build with a browser, and the *Loop* app is in your *TestFlight* app: use [Steps If You Build with a Browser](#steps-if-you-build-with-a-browser)
+* You have never built the *Loop* app, or you do not have a `LoopWorkspace` fork at *GitHub*: use [First-Time Steps](#first-time-steps)
+* You have built the *Loop* app with Browser Build, and you have a `LoopWorkspace` fork in your *GitHub* account: use [Steps If You Build with a Browser](#steps-if-you-build-with-a-browser)
 
 Before you start, read [Know This Before You Start](xcode-cloud.md#know-this-before-you-start){: target="_blank" }. Have another way to manage your diabetes ready.
 
