@@ -33,7 +33,11 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 
 [*Loop* v3.14.17](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.17) was released on 29 December 2026.
 
-This is the first release you can build with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }. The *Loop* app has one change from v3.14.16: it shows the correct expiration date when you install it with *TestFlight*.
+This is the first numbered release that includes building with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }. With *Xcode* Cloud, *Apple* builds the *Loop* app for you and sends it to *TestFlight*. You set it up once on your iPhone, and you do not need a Mac.
+
+*Xcode* Cloud was first added to the released code on 28 December 2026, without a new version number. If you built the released code with *Xcode* Cloud before v3.14.17, your app shows v3.14.16.
+
+The *Loop* app has one change from v3.14.16: it shows the correct expiration date when you install it with *TestFlight*.
 
 #### v3.14.17 Highlights
 
