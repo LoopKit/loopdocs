@@ -8,9 +8,9 @@
 ## Find the Page You Need
 
 * **[Set Up *Xcode* Cloud](xcode-cloud-setup.md){: target="_blank" }**: set it up once, start your first build and install the app
+    * If the text on your iPhone is hard to read, see [Use a Larger Screen](xcode-cloud-setup.md#use-a-larger-screen){: target="_blank" }
 * **[Update with *Xcode* Cloud](xcode-cloud-update.md){: target="_blank" }**: build again every month, and replace the shortcut when it changes
 * **[Errors with *Xcode* Cloud](xcode-cloud-errors.md){: target="_blank" }**: what to do when something goes wrong
-* **[Steps for a Larger Screen](xcode-cloud-steps.md){: target="_blank" }**: a copy of the iPhone steps to read on an iPad or computer
 
 New to *Loop*? Read the rest of this page first, then go to [Set Up *Xcode* Cloud](xcode-cloud-setup.md){: target="_blank" }.
 

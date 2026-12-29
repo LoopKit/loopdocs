@@ -31,7 +31,14 @@ This is for you if you have a `LoopWorkspace` fork in your *GitHub* account.
 
 ### Use a Larger Screen
 
-Is the text on your iPhone hard to read? You can read a copy of the steps on an iPad or a computer while you do them on your iPhone. Open [Steps for a Larger Screen](xcode-cloud-steps.md){: target="_blank" } on the iPad or computer. That page is only for reading: you must open the links on your iPhone.
+Is the text on your iPhone hard to read? Open the same setup guide on an iPad or a computer too, and read the steps there.
+
+**Read on the larger screen, but do the steps on your iPhone.** Open every link and tap every button in Safari on your iPhone.
+
+* To make the text larger on a computer, hold Ctrl (Command on a *Mac*) and press the plus key
+* To make the text larger on an iPad, open the menu beside the address in Safari and tap the larger letter A
+
+If you have built the *Loop* app with Browser Build, you can also do the setup on a computer. At the bottom of your setup guide, open "No iPhone handy, or the shortcut doesn't work?". Use the shortcut on your iPhone if you can, because it checks that your fork is ready.
 
 ## Help with the Steps
 
@@ -83,20 +90,59 @@ If *Xcode* Cloud is already connected for another app, you see a settings page a
 
 ### Check Before You Set Up
 
-On App Store Connect, tap **Check** in the form. When everything is ready, it looks like this. Then tap **Set up Xcode Cloud**.
+On App Store Connect, tap **Check** in the form. When everything is ready, it looks like this.
 
 ![the setup form after Check, showing that everything needed is there](img/xcode-cloud-check.png){width="350"}
 {align="center"}
 
-## Find the Build in *TestFlight*
+### Start Your First Build
 
-A build takes 15 to 40 minutes. Then it appears in the *TestFlight* app on your phone. Install it when you are ready.
+When Check shows that everything is ready, finish in the same form:
+
+1. Tap **Set up Xcode Cloud** and wait for **Done**
+1. If you see **Add me to TestFlight**, tap it
+    * If *Apple* refuses, the form tells you how to do it by hand
+1. Tap **Start a build**
+
+*Apple* now builds the app. You can close the form.
+
+If you built with a browser before, go back to the last step of the setup guide and turn off your *GitHub* build.
+
+## Install the App with *TestFlight*
+
+*TestFlight* is *Apple*'s app for installing apps that are not in the App Store. If you do not have it on your phone, get it from the App Store.
+
+After you tap **Start a build**, a build takes 15 to 40 minutes. Then it appears in the *TestFlight* app on your phone. Install it when you are ready.
 
 If the build does not appear, see [The Build Is Not in TestFlight](xcode-cloud-errors.md#the-build-is-not-in-testflight){: target="_blank" }.
 
 ### Accept the Invitation
 
 Is this your first build? *Apple* emails you an invitation to test the *Loop* app. Open that email on your iPhone and accept the invitation, or the app does not appear in *TestFlight*.
+
+### Install over the App You Have
+
+If the *Loop* app is already on your phone, do not delete it. *TestFlight* warns you that you might lose data. Tap **Install** again to continue. Your settings and history are kept, and your pump and CGM stay connected.
+
+### Turn Off Automatic Updates
+
+After you install the app, open its page in *TestFlight* and turn off **Automatic Updates**. Then a new build is installed only when you choose, not while you are busy or asleep. Do this on every phone that gets your builds.
+
+### The Newest Build Does Not Show
+
+Close the *TestFlight* app and open it again. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Previous Builds**.
+
+*TestFlight* shows the highest version first. If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Previous Builds**.
+
+### Install on a Child's Phone
+
+Children cannot use *TestFlight* with their own *Apple* Account. An adult signs in on the child's phone, only under Media & Purchases, and installs the app. Follow the steps in [*TestFlight* for a Child](../browser/phone-install.md#testflight-for-a-child){: target="_blank" }; they are the same for *Xcode* Cloud.
+
+### Install on Another Phone or a Watch
+
+* **Another phone with your *Apple* Account**: open *TestFlight* on that phone and install the app
+* **Another adult's phone**: add that person to your [App Store Connect user list](../browser/tf-users.md#your-app-store-connect-user-list){: target="_blank" }, then to your [*TestFlight* group](../browser/tf-users.md#configure-testflight-group-for-the-app){: target="_blank" }
+* ***Apple* Watch**: install the app on your phone first, then use the Watch app on your phone to install it on the watch
 
 ## Next Step
 

@@ -225,7 +225,6 @@ nav:
         - 'Set Up Xcode Cloud': 'build/xcode-cloud-setup.md'
         - 'Update with Xcode Cloud': 'build/xcode-cloud-update.md'
         - 'Errors with Xcode Cloud': 'build/xcode-cloud-errors.md'
-        - 'Steps for a Larger Screen': 'build/xcode-cloud-steps.md'
     - 'Build with Mac':
         - 'Mac Overview': 'build/overview.md'
         - 'Compatible Computer': 'build/computer.md'
