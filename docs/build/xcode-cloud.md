@@ -11,6 +11,7 @@
     * If the text on your iPhone is hard to read, see [Use a Larger Screen](xcode-cloud-setup.md#use-a-larger-screen){: target="_blank" }
 * **[Update with *Xcode* Cloud](xcode-cloud-update.md){: target="_blank" }**: build again every month, and replace the shortcut when it changes
 * **[Errors with *Xcode* Cloud](xcode-cloud-errors.md){: target="_blank" }**: what to do when something goes wrong
+* **[Set Up from a *Mac*](xcode-cloud-mac.md){: target="_blank" }**: another way to set it up, for people who already know *Xcode*
 
 New to *Loop*? Read the rest of this page first, then go to [Set Up *Xcode* Cloud](xcode-cloud-setup.md){: target="_blank" }.
 
