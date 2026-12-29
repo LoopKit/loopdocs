@@ -2226,9 +2226,23 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../build/xcode-cloud/" class="md-nav__link">
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -2242,7 +2256,135 @@
   
   
 
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build with Xcode Cloud
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Xcode Cloud Overview
+  
+
+    
+  </span>
+  
+  
+
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set Up Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Errors with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -3162,7 +3304,7 @@
   <a href="#previous-builds" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Previous Builds
+        Versions &amp; Build Groups
       
     </span>
   </a>
@@ -4727,7 +4869,7 @@
   <a href="#previous-builds" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Previous Builds
+        Versions &amp; Build Groups
       
     </span>
   </a>
@@ -4795,7 +4937,7 @@
 <p><strong>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app must be built at least every 90 days when using a browser to build.</strong> </p>
 <blockquote>
 <p>The automatic build actions are timed to occur every Sunday. They do for all <abbr title="Open-Source Automated Insulin Delivery, such as the Loop, Trio and AAPS apps">OS-AID</abbr> apps except for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>.  (<a href="https://github.com/orgs/community/discussions/181236">We do not know why.</a>)</p>
-<p>As a <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>. Many builds fail right now, so this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Builds Are Failing Right Now</a>.</p>
+<p>As a <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> user, you should set a calendar reminder to enable and run your build action monthly so you always have a valid build in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>. Right now this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
 <ul>
 <li>See <a href="../bb-errors/#manual-enable-for-build-action-may-be-required" target="_blank">Manual Enable for Build Action</a></li>
 </ul>
@@ -4847,7 +4989,7 @@
 <li>Open the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app and find the name you used for your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app in the <a href="../prepare-app/#create-loop-app-in-app-store-connect">Create <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App in App Store Connect</a> step</li>
 <li>If you have previously used <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> on this phone and don't see the latest build, sometimes quitting and restarting <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> will bring that new build into the list of available apps</li>
 <li>Most people will just tap install to get the most recent build<ul>
-<li>If you have more than one version number available in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> you can choose which version to install by tapping on the <code>Previous Builds</code> row and then selecting the desired version</li>
+<li>If you have more than one version number available in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> you can choose which version to install by tapping on the <strong>Versions &amp; Build Groups</strong> row and then selecting the desired version</li>
 </ul>
 </li>
 <li>Tap on Install<ul>
@@ -4898,18 +5040,18 @@
 <p>If you are running the development code, you may prefer to turn off the automatic update, but keep the automatic build. To read more about modifying automatic update and build options, please read <a href="../automatic/" target="_blank">Automatic Update &amp; Build</a>.</p>
 <h2 id="disable-automatic-install-from-testflight">Disable Automatic Install from <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em><a class="headerlink" href="#disable-automatic-install-from-testflight" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Once the app is available in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>, you can adjust whether it is automatically installed when updated versions are available. We recommend you disable automatic installation so you can choose when to switch to a newer build, which in some cases, may be a newer version.</p>
-<p>Go back to the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app on your phone and tap on your app name in the list to see an expanded screen similar to the graphic below. The row to enable or disable automatic updates is highlighted in the graphic, which shows the feature disabled. This is recommended for all users.</p>
+<p>Go back to the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app on your phone and tap on your app name in the list to see an expanded screen. Scroll down to the part shown in the graphic below. The row to enable or disable automatic updates is highlighted in the graphic, which shows the feature disabled. This is recommended for all users.</p>
 <ul>
 <li>If you leave automatic update enabled (default), then whenever a new build is created and uploaded to <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> , it will be installed immediately (see <a href="#unexpected-testflight-beta-expiration">Unexpected <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Beta Expiration</a>)</li>
 <li>WARNING: If you switch between Building with Browser and <em>Mac</em>, you must disable automatic update or <abbr title="program used to build an app">Xcode</abbr> will not be able to install to your phone</li>
 </ul>
 <p align="center"><img alt="enable or disable automatic update for Loop" src="../img/testflight-auto-update.png" width="300" /></p>
 <p>When you are ready to install, just open the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app and click Install to get the most recent build and then click Open when it completes the installation. All your settings and connections to <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> and Pump are maintained.</p>
-<h3 id="previous-builds">Previous Builds<a class="headerlink" href="#previous-builds" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>If you tap on the row that says <code>Previous Builds</code>, highlighted by the dashed-green rectangle in the graphic above, you can view and choose an older (or lower version number) build (as long as it has not expired). </p>
+<h3 id="previous-builds">Versions &amp; Build Groups<a class="headerlink" href="#previous-builds" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>If you tap on the row that says <strong>Versions &amp; Build Groups</strong>, highlighted by the dashed-green rectangle in the graphic above, you can view and choose an older (or lower version number) build (as long as it has not expired).</p>
 <ul>
 <li>In some cases, you need to do this to see the newest build</li>
-<li>For example, if you built version 3.5.0 (<code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>) and then switched to 3.4.x (<code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>), <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> shows you the most recent 3.5.0 version as the default build to install and you need to go to previous builds to find your newer 3.4.x build</li>
+<li>For example, if you built version 3.5.0 (<code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>) and then switched to 3.4.x (<code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>), <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> shows you the most recent 3.5.0 version as the default build to install and you need to go to <strong>Versions &amp; Build Groups</strong> to find your newer 3.4.x build</li>
 </ul>
 <h3 id="unexpected-testflight-beta-expiration">Unexpected <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Beta Expiration<a class="headerlink" href="#unexpected-testflight-beta-expiration" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition important">

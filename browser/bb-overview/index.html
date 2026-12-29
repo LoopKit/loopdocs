@@ -2226,9 +2226,23 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../build/xcode-cloud/" class="md-nav__link">
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -2242,7 +2256,135 @@
   
   
 
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build with Xcode Cloud
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Xcode Cloud Overview
+  
+
+    
+  </span>
+  
+  
+
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set Up Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Errors with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -2773,7 +2915,7 @@
   <a href="#github-mac-shortage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Browser Builds Are Failing Right Now
+        Browser Build Is Not Recommended Right Now
       
     </span>
   </a>
@@ -4725,7 +4867,7 @@
   <a href="#github-mac-shortage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Browser Builds Are Failing Right Now
+        Browser Build Is Not Recommended Right Now
       
     </span>
   </a>
@@ -4950,17 +5092,16 @@
 <div class="admonition success">
 <p class="admonition-title">Same App, Different Method</p>
 <ul>
-<li>Not sure which method to use? See <a href="../../build/build-overview/" target="_blank">Choose How to Build</a></li>
+<li>If you are not sure which method to use, see <a href="../../build/build-overview/" target="_blank">Choose How to Build</a></li>
 <li>If you prefer to use <em><abbr title="program used to build an app">Xcode</abbr></em> on your <em>Mac</em>, see <a href="../../build/overview/" target="_blank">Build with <em>Mac</em></a></li>
 <li>As long as you use the same <em>Apple Developer</em> account, the app you build is identical regardless of build method</li>
 <li>When you install the app on your phone, settings and history are preserved; pump and <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> remain attached; selected Services are maintained</li>
 </ul>
 </div>
-<h2 id="github-mac-shortage">Browser Builds Are Failing Right Now<a class="headerlink" href="#github-mac-shortage" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>? Do not start with this method right now.</strong> Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead. It is new, but it is much easier to set up, and it does not use <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s Macs.</p>
+<h2 id="github-mac-shortage">Browser Build Is Not Recommended Right Now<a class="headerlink" href="#github-mac-shortage" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>?</strong> Building with a browser is not recommended right now (December 2026). Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead. It is new, but it is much easier to set up.</p>
 <div class="admonition warning">
-<p class="admonition-title">Temporary Notice, December 27, 2026</p>
-<p><strong>If you already use the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</strong></p>
+<p class="admonition-title">Do You Already Build with a Browser? (December 2026)</p>
 <p>Most builds have failed since about December 21, at all hours and on weekends.</p>
 <p><strong>What you see</strong></p>
 <p>The action waits about 15 minutes, then fails with this message: "The job was not acquired by Runner of type hosted even after multiple attempts".</p>
@@ -4968,13 +5109,23 @@
 <p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> had no Mac free for you. This message does not mean there is a problem with your secrets, certificates or <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>.</p>
 <p><strong>What to do</strong></p>
 <ul>
-<li>Keep the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app that is on your phone. Do not delete it.</li>
-<li>Do not change or delete your secrets or certificates because of this message.</li>
-<li>Check when your app expires. In the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, tap Settings and scroll to the bottom.</li>
-<li><strong>Best choice: change to <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a>.</strong> <em>Apple</em> builds the app, so it does not use <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s Macs. Read the whole page before you start.</li>
-<li>If you want to keep trying with a browser, <a href="../bb-update/#up-to-date-or-behind" target="_blank">update your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr></a> before you build. With v3.14.16, a normal build needs one Mac instead of three. This gives you a better chance, but builds can still fail.</li>
-<li>Start trying to build well before that date. Try again each time it fails. It may take many tries.</li>
-<li>If you can use a Mac, you can <a href="../../build/overview/" target="_blank">Build with <em>Mac</em></a> instead. This does not use <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s Macs. Use the same <em>Apple Developer</em> account to keep your settings.</li>
+<li>Keep the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app that is on your phone; do not delete it</li>
+<li>Do not change or delete your secrets or certificates because of this message</li>
+<li>Check when your app expires: in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, tap Settings and scroll to the bottom</li>
+<li><strong>Best choice: change to <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a></strong><ul>
+<li><em>Apple</em> builds the app, so it does not use <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>'s Macs</li>
+<li>Read the overview page before you start</li>
+</ul>
+</li>
+<li>If you want to keep trying with a browser, <a href="../bb-update/#up-to-date-or-behind" target="_blank">update your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr></a> before you build<ul>
+<li>With v3.14.16, a normal build needs one Mac instead of three; this gives you a better chance, but builds can still fail</li>
+<li>Start trying well before your app expires, and try again each time it fails; it may take many tries</li>
+</ul>
+</li>
+<li>If you can use a Mac, you can <a href="../../build/overview/" target="_blank">Build with <em>Mac</em></a> instead<ul>
+<li>Use the same <em>Apple Developer</em> account to keep your settings</li>
+</ul>
+</li>
 </ul>
 <p><strong>When to ask for help</strong></p>
 <p>Mentors can help only a few people at a time. For now, please ask for build help only if:</p>
@@ -5033,14 +5184,14 @@
 </ul>
 <hr />
 <h2 id="when-to-run-actions">When to Run <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><a class="headerlink" href="#when-to-run-actions" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>You build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app by starting <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> actions: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>. Each one needs a Mac from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> does not have enough of them right now.</p>
+<p>You build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app by starting <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> actions: <code>1. Validate Secrets</code>, <code>2. Add Identifiers</code>, <code>3. Create Certificates</code> and <code>4. Build Loop</code>.</p>
 <ul>
-<li>If you are new to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead</li>
+<li>If you are new to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, building with a browser is not recommended right now (December 2026); use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead</li>
 <li>If you already use <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, start an action whenever you like; no time of day is better than another</li>
 <li>If it fails because no Mac was free, try again later; it may take many tries</li>
 <li>You can do the other steps, like collecting secrets, at any time</li>
 </ul>
-<p>See <a href="#github-mac-shortage">Browser Builds Are Failing Right Now</a>.</p>
+<p>See <a href="#github-mac-shortage">Browser Build Is Not Recommended Right Now</a>.</p>
 <hr />
 <h2 id="step-by-step-build-process">Step-by-Step Build Process<a class="headerlink" href="#step-by-step-build-process" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The following pages guide you through the complete browser build process:</p>
@@ -5096,7 +5247,7 @@
 <p class="admonition-title"><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> disables automatic update</p>
 <p><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is very likely to disable your <a href="../automatic/#manual-action-for-automatic-build" target="_blank">automatic build</a> for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. The automatic build still works for other apps that use the same method, although the disable issue appears to be happening for some <em>Trio</em> builders (November 2026).</p>
 <ul>
-<li>Builders of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app should just set a calendar reminder to do a manual build once a month so you always have a fresh build available in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>.</li>
+<li>Builders of the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app should just set a calendar reminder to do a manual build once a month so you always have a fresh build available in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
 </ul>
 </div>
 <h3 id="customization">Customization<a class="headerlink" href="#customization" title="Anchor link to this Header on this Page">&para;</a></h3>

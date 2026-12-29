@@ -2415,9 +2415,23 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../build/xcode-cloud/" class="md-nav__link">
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -2431,7 +2445,135 @@
   
   
 
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build with Xcode Cloud
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Xcode Cloud Overview
+  
+
+    
+  </span>
+  
+  
+
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set Up Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Errors with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -4809,7 +4951,7 @@
 <p>Most pumps talk to the iPhone directly with Bluetooth. Only older <em>Medtronic MiniMed</em> pumps and <abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> Eros pods also need a <a href="../rileylink/"><abbr title="radio-frequency device Loop uses to control Eros pods (aka. Gen 3) and older Medtronic pumps">RileyLink</abbr> Compatible Device</a>.</p>
 <h2 id="getting-ready-to-build">Getting Ready to Build<a class="headerlink" href="#getting-ready-to-build" title="Anchor link to this Header on this Page">&para;</a></h2>
 <h3 id="ways-to-build-the-app">Ways to Build the App<a class="headerlink" href="#ways-to-build-the-app" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>You get the same app either way. <a href="../../build/build-overview/">Choose How to Build</a> compares them:</p>
+<p>You get the same app with every method. <a href="../../build/build-overview/">Choose How to Build</a> compares them:</p>
 <ul>
 <li><a href="../../build/xcode-cloud/">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a><ul>
 <li><em>Apple</em> builds the app; you set it up on your iPhone</li>
@@ -4826,7 +4968,7 @@
 <li><a href="../../browser/bb-overview/">Build with Browser</a><ul>
 <li>Build with a browser on any computer or tablet</li>
 <li>The app installs on your iPhone with <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
-<li>Most of these builds fail right now, because <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> does not have enough Macs</li>
+<li>This method is not recommended right now (December 2026)</li>
 </ul>
 </li>
 </ul>
@@ -4847,10 +4989,8 @@
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Apple ID and Apple Developer ID Are Different</p>
-<ul>
-<li>The <strong>Apple ID</strong> on the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> phone belongs to the person who uses the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. Each Looper needs their own, so their <em>Apple Health</em> data is never mixed with anyone else's.</li>
-<li>The <strong>Apple Developer</strong> membership belongs to the adult who builds the app. One membership can build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app for everyone in the family.</li>
-</ul>
+<p>The <strong>Apple ID</strong> on the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> phone belongs to the person who uses the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app. Each Looper needs their own, so their <em>Apple Health</em> data is never mixed with anyone else's.</p>
+<p>The <strong>Apple Developer</strong> membership belongs to the adult who builds the app. One membership can build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app for everyone in the family.</p>
 <p>Building for a child? Read <a href="../apple-developer/#loopers-need-their-own-apple-id">Loopers Need Their Own Apple ID</a>.</p>
 </div>
 <h3 id="added-requirements-to-build-with-xcode-cloud">Added Requirements to <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a><a class="headerlink" href="#added-requirements-to-build-with-xcode-cloud" title="Anchor link to this Header on this Page">&para;</a></h3>

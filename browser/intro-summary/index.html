@@ -2226,9 +2226,23 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../build/xcode-cloud/" class="md-nav__link">
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -2242,7 +2256,135 @@
   
   
 
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build with Xcode Cloud
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Xcode Cloud Overview
+  
+
+    
+  </span>
+  
+  
+
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set Up Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../build/xcode-cloud-errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Errors with Xcode Cloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -4751,7 +4893,8 @@
 <li>Request and get an <span><em>Apple Developer</em> Account</span>: 1-2 days</li>
 <li>Create and configure your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account and <code>repositories</code>: 1-2 hours</li>
 <li>Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> (requires <em>Apple Developer</em> Account): 1 hour</li>
-<li>Perform the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <code>Action</code> steps: normally 30 minutes to 2 hours. These actions often fail right now, so we suggest <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Builds Are Failing Right Now</a></li>
+<li>Perform the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <code>Action</code> steps: normally 30 minutes to 2 hours</li>
+<li>Building with a browser is not recommended right now (December 2026); use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead</li>
 </ul>
 </li>
 <li>If you have previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="program used to build an app">Xcode</abbr></em> you have fewer steps and are probably familiar with some of the concepts<ul>
@@ -4785,12 +4928,12 @@
 <li><a href="../secrets/#make-up-a-password" target="_blank">Make up a Password</a> and save it as your sixth <code>Secret</code></li>
 </ul>
 <p>Now it's time to use those <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to build the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app.</p>
-<p>The steps below that start with <code>Action</code> often fail right now, because <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> does not have enough Macs. We suggest <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Builds Are Failing Right Now</a>. You can do the steps that come before the first <code>Action</code> now.</p>
+<p>Building with a browser is not recommended right now (December 2026). Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead.</p>
 <ul>
 <li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>:<ul>
 <li><a href="../prepare-fork/#fork-loopworkspace" target="_blank"><code>Fork</code> the <abbr title="contains project files and each file's revision history">repository</abbr> (make your copy of <code>LoopWorkspace</code>)</a><ul>
-<li>Using an organization? Add <code>Secrets</code> and <code>Variables</code> to your Organization and all your apps can use them</li>
-<li>Not using an organization? You have to add <code>Secrets</code> and <code>Variables</code> to each <abbr title="contains project files and each file's revision history">repository</abbr> individually</li>
+<li>If you use an organization, add <code>Secrets</code> and <code>Variables</code> to your Organization and all your apps can use them</li>
+<li>If you do not use an organization, you have to add <code>Secrets</code> and <code>Variables</code> to each <abbr title="contains project files and each file's revision history">repository</abbr> individually</li>
 </ul>
 </li>
 <li><a href="../prepare-fork/#configure-secrets" target="_blank">Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to your <code>organization</code> or a single <code>fork</code></a></li>
@@ -4816,14 +4959,12 @@
 </details>
 <details class="question" open="open">
 <summary>FAQs (click to open/close)</summary>
-<ul>
-<li><strong>Do I need a Mac computer?</strong> No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.</li>
-<li><strong>Isn't it hard to build every 90 days?</strong> The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> action failed - read the error and take action. For more information, see <a href="../automatic/" target="_blank">Update &amp; Build</a>.</li>
-<li><strong>When do I have to kick off my build?</strong> Starting in May 2025, <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> disables the automatic build feature for <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> so you need to take an extra action after 60 days with no updates to the app: <a href="../automatic/#what-manual-action-is-required" target="_blank">What Manual Action is Required?</a>. Many builds fail right now, so this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Builds Are Failing Right Now</a>.</li>
-<li><strong>Can I use this for my child?</strong> You, as the adult, can install using <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> on your child's phone. The explicit steps are provided at <a href="../phone-install/#testflight-for-a-child" target="_blank">Install on Phone: <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for a Child</a>.</li>
-<li><strong>Can I still use my customizations?</strong> Yes. <a href="../custom-browser/" target="_blank">Customize using Browser</a></li>
-<li><strong>Is there a build video?</strong> Yes. <a href="https://www.youtube.com/watch?v=kiu5ho0MTW8">How to Build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App With a Web Browser</a></li>
-</ul>
+<p><strong>Do I need a Mac computer?</strong> No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.</p>
+<p><strong>Isn't it hard to build every 90 days?</strong> The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> action failed - read the error and take action. For more information, see <a href="../automatic/" target="_blank">Update &amp; Build</a>.</p>
+<p><strong>When do I have to kick off my build?</strong> Starting in May 2025, <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> disables the automatic build feature for <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> so you need to take an extra action after 60 days with no updates to the app: <a href="../automatic/#what-manual-action-is-required" target="_blank">What Manual Action is Required?</a>. Right now this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
+<p><strong>Can I use this for my child?</strong> You, as the adult, can install using <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> on your child's phone. The explicit steps are provided at <a href="../phone-install/#testflight-for-a-child" target="_blank">Install on Phone: <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for a Child</a>.</p>
+<p><strong>Can I still use my customizations?</strong> Yes. <a href="../custom-browser/" target="_blank">Customize using Browser</a>.</p>
+<p><strong>Is there a build video?</strong> Yes. <a href="https://www.youtube.com/watch?v=kiu5ho0MTW8">How to Build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App With a Web Browser</a>.</p>
 </details>
 <h2 id="tips-and-tricks">Tips and Tricks<a class="headerlink" href="#tips-and-tricks" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The steps to configure for building with a browser require a lot of focused attention. Take it in steps and take breaks as needed. Some people prefer a video. Some people prefer more detailed steps on a webpage and others only high-level steps.</p>
@@ -4831,7 +4972,7 @@
 <p class="admonition-title">How to Ask for Help</p>
 <p>First time setup should take several hours, but if you are having trouble don't get frustrated:</p>
 <ul>
-<li><a href="../bb-errors/#help-with-errors" target="_blank">Click here to find help</a>.</li>
+<li><a href="../bb-errors/#help-with-errors" target="_blank">Click here to find help</a></li>
 </ul>
 </div>
 <details class="tips" open="open">
@@ -5056,15 +5197,10 @@ choose-something-hard-to-guess
 </code></pre></div>
 <h2 id="new-terms-with-github-browser-build">New Terms with <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code><a class="headerlink" href="#new-terms-with-github-browser-build" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code> may use new and unfamiliar <strong>terms</strong>.</p>
-<p>These instructions can be used without knowing what any of these terms mean. But if you are curious:</p>
-<p>Some of these <strong>terms</strong> have ToolTips, so hover your mouse over those - or review them in the <a href="../../faqs/glossary/" target="_blank">Glossary</a>.</p>
-<ul>
-<li>
+<p>These instructions can be used without knowing what any of these terms mean. But if you are curious, some of these <strong>terms</strong> have ToolTips, so hover your mouse over those - or review them in the <a href="../../faqs/glossary/" target="_blank">Glossary</a>.</p>
 <p>Some terms in the Glossary are not in alphabetical order to improve logical grouping. All the individual <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> are listed after <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> in the Glossary.</p>
-</li>
-<li>
-<p><code>Actions</code>: available in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> repositories to build your app</p>
 <ul>
+<li><code>Actions</code>: available in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> repositories to build your app<ul>
 <li>You must be logged in to <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> to run the actions manually</li>
 <li>The build action is automatically run for you once your <abbr title="contains project files and each file's revision history">repository</abbr> is configured</li>
 </ul>
