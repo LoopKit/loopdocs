@@ -62,8 +62,9 @@ Keep the guide open on your iPhone. You tap its links in the steps below.
 
 1. In the guide, tap **Open Apple's developer site**
 1. Sign in, and stay on that page
-1. Tap the menu button beside the address, then **Share**
-    * On older iPhones, Share is at the bottom of the screen
+1. Tap **Share** at the bottom of the screen: a square with an arrow pointing up
+    * If you do not see it on iOS 27, tap the button with lines, to the left of the address, then **Share**
+    * If you do not see it on iOS 26, tap the button with three dots, to the right of the address, then **Share**
 1. Tap **View More** if you see it, scroll to the bottom, and tap **Set Up New Loop**
 1. Choose `main`, the released version
 1. Tap **Allow** each time your iPhone asks whether the shortcut can connect
@@ -76,14 +77,15 @@ Keep the guide open on your iPhone. You tap its links in the steps below.
 
 1. In the guide, tap **Open App Store Connect**
 1. Sign in, and stay on that page
-1. Run **Set Up New Loop** again the same way: menu button, **Share**, **Set Up New Loop**
+1. Run **Set Up New Loop** again the same way: **Share**, then **Set Up New Loop**
 1. Tap **Check**
     * It suggests a name for your app; you can change it, but every app at *Apple* needs a different name
 1. Tap **Check** again
 1. If it shows **Connect GitHub**, tap that and allow your `LoopWorkspace` copy only
     * Tap **Authorize**; if you see a list of accounts, tap the one that has your `LoopWorkspace` copy
     * Choose **Only select repositories**, tap **Select repositories**, choose `LoopWorkspace`, then tap **Install**
-    * When it says it is connected, or keeps loading for more than half a minute, use Safari's tabs button to go back to the form
+    * When it says it is connected, or keeps loading for more than half a minute, use Safari's tabs button (two squares) to go back to the form
+    * If you see three dots instead of the tabs button, tap them, then **All Tabs**
     * Tap **Check** again
 1. Tap **Set up Xcode Cloud** and wait for **Done**
     * If *Apple* first wants you to accept an agreement or give a company name, the form says so
@@ -142,8 +144,9 @@ Keep the guide open on your iPhone. You tap its links in the steps below.
 
 ### Browser Builders, Step 4: Run the Shortcut
 
-1. Tap the menu button beside the address, then **Share**
-    * On older iPhones, Share is at the bottom of the screen
+1. Tap **Share** at the bottom of the screen: a square with an arrow pointing up
+    * If you do not see it on iOS 27, tap the button with lines, to the left of the address, then **Share**
+    * If you do not see it on iOS 26, tap the button with three dots, to the right of the address, then **Share**
 1. Tap **View More** if you see it, scroll to the bottom, and tap **Set Up Loop Builds**
     * If it is not there, the shortcut has not been added yet; go back to step 2
 1. Choose `main`, the released version
@@ -154,7 +157,8 @@ Keep the guide open on your iPhone. You tap its links in the steps below.
 1. If it shows **Connect GitHub**, tap that and allow your `LoopWorkspace` fork only
     * Tap **Authorize**; if you see a list of accounts, tap the one that has your `LoopWorkspace` fork
     * Choose **Only select repositories**, tap **Select repositories**, choose `LoopWorkspace`, then tap **Install**
-    * When it says it is connected, use Safari's tabs button to go back to the form
+    * When it says it is connected, use Safari's tabs button (two squares) to go back to the form
+    * If you see three dots instead of the tabs button, tap them, then **All Tabs**
     * Tap **Check** again
 1. Tap **Set up Xcode Cloud** and wait for **Done**
 

@@ -24,12 +24,17 @@ Keep this page open too. The sections below help with steps where testers got st
 
 ### Find Share in Safari
 
-The guide asks you to tap Share. Where it is depends on your iPhone software:
+The guide asks you to tap Share. In Safari, look at the bottom of the screen for the Share button: a square with an arrow pointing up.
 
-![where to find Share in Safari, on older and newer iPhone software](img/xcode-cloud-share.png){width="750"}
+* **If you see it**, tap it
+* **If you do not see it**, it is in a menu, which the guide calls the "menu button beside the address":
+    * iOS 27: tap the button with lines, to the left of the address, then **Share**
+    * iOS 26: tap the button with three dots, to the right of the address, then **Share**
+
+![the button to tap in Safari: the Share button if you see it, or the menu button on iOS 27 or iOS 26](img/xcode-cloud-share.png){width="750"}
 {align="center"}
 
-The button on the right is also the "menu button beside the address" in the guide.
+A list opens. Tap **Set Up New Loop** or **Set Up Loop Builds**. If you do not see it, tap **View More** and scroll to the bottom. If it is still not there, [add the shortcut](#add-the-shortcut) first.
 
 ### Add the Shortcut
 
@@ -53,7 +58,7 @@ After you tap **Connect GitHub**, you go through a few pages at *GitHub*:
 ![GitHub page with Only select repositories chosen and LoopWorkspace in the list](img/xcode-cloud-github.png){width="350"}
 {align="center"}
 
-When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). Do not use the back button. If the form is gone, run the shortcut again; *GitHub* stays connected.
+When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). If you see a button with three dots there instead, tap it, then **All Tabs**. Do not use the back button. If the form is gone, run the shortcut again; *GitHub* stays connected.
 
 If *Xcode* Cloud is already connected for another app, you see a settings page instead. Scroll down to **Repository access**, add `LoopWorkspace`, keep what is already there, and tap **Save**.
 
