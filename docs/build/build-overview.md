@@ -43,7 +43,6 @@ Whichever method you use, check every month whether there is a new version of th
     * The app expires after 90 days, so set a reminder to build every month
     * For now, no build starts by itself; automatic builds are coming soon
     * [Customizations](https://www.loopandlearn.org/custom-code/){: target="_blank" } are used only if they are in the `patches` folder of your fork; developers are working to improve this
-    * At this time, the shortcuts can build only the `main` branch (the released version) and the `dev` branch (the development version)
 
 **Start here:** [Build with *Xcode* Cloud](xcode-cloud.md){: target="_blank" }
 

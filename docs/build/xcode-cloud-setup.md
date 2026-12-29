@@ -17,7 +17,10 @@ This is for you if you have never built the *Loop* app, or you do not have a `Lo
 
 1. Get a paid [*Apple Developer* account](../intro/apple-developer.md){: target="_blank" }; *Apple* can take a few days to approve it
 1. Get a free [*GitHub* account](../browser/secrets.md#new-github-account){: target="_blank" }
-1. Open the setup guide on your iPhone and follow its steps: [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
+1. On your iPhone, open *LoopDocs* in the Safari browser and find this page
+    * Type `loopdocs.org` in Safari to open *LoopDocs*
+    * In the menu, choose **Build**, then **Build with Xcode Cloud**, then **Set Up Xcode Cloud**
+1. Tap this link on your iPhone to open the setup guide, then follow its steps: [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
     * Choose `main` when it asks which version to build
 
 ### Have Built *Loop* with Browser Build
@@ -27,7 +30,10 @@ This is for you if you have a `LoopWorkspace` fork in your *GitHub* account.
 1. In the *TestFlight* app, open your *Loop* app and turn off **Automatic Updates**
     * Do this on every phone that gets your builds
 1. Sign in to [App Store Connect](https://appstoreconnect.apple.com){: target="_blank" }, open **Business**, and accept any agreement that is waiting, or you may be stopped later
-1. Open the setup guide on your iPhone and follow its steps: [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
+1. On your iPhone, open *LoopDocs* in the Safari browser and find this page
+    * Type `loopdocs.org` in Safari to open *LoopDocs*
+    * In the menu, choose **Build**, then **Build with Xcode Cloud**, then **Set Up Xcode Cloud**
+1. Tap this link on your iPhone to open the setup guide, then follow its steps: [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
 
 ### Use a Larger Screen
 

@@ -24,8 +24,9 @@ New to *Loop*? Read the rest of this page first, then go to [Set Up *Xcode* Clou
 
 **For now, some customizations are left out.** Developers are working to improve this. Until then, only those in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork are used. If you added customizations by editing `build_loop.yml`, your app is built without them, and nothing tells you. This can change how the *Loop* app doses.
 
-**At this time, only the `main` and `dev` branches can be built with the current shortcuts.** `main` is the released version, and the one to choose if you are new to *Loop*. `dev` is the development version.
-
 **If you already build with a browser, do not keep using both methods.** Two builds could get the same number, and *TestFlight* refuses the second one. The setup guide tells you how to turn off the *GitHub* build.
 
 **If you already use the *Loop* app, install over it.** Do not delete the app first. Your settings and history are kept, and your pump and CGM stay connected.
+
+!!! info "For Experienced Loopers"
+    At this time, only the `main` and `dev` branches can be built with the current shortcuts. `main` is the released version, and `dev` is the development version.
