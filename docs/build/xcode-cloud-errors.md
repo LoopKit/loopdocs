@@ -39,6 +39,8 @@ A build takes 15 to 40 minutes, so wait that long first.
 1. [Replace the old shortcut](xcode-cloud-update.md#replace-an-old-shortcut){: target="_blank" }
 1. Run the new shortcut on App Store Connect and tap **Check**
 1. Tap **Send builds to my TestFlight group** (you only do this once)
+1. Tap **Start a build**
+    * Sending builds to your group does not start one
 
 This works for the builds you start from then on. To get a build you already made, [add it by hand](#add-a-build-by-hand).
 
@@ -74,7 +76,7 @@ This can happen if you build with *Xcode* Cloud and with a browser. Two builds c
 
 ### The App Does Not Show When It Expires
 
-The first apps built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. This should be fixed soon. After the fix is released, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build.
+This is fixed in v3.14.17. Older versions built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. If you have one, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build. The `dev` branch does not have the fix yet.
 
 To check your app, open the *Loop* app, tap Settings and scroll to the bottom. If you do not see TestFlight Expiration, your app does not have the fix yet. Until it does, look in the *TestFlight* app to see how many days are left.
 

@@ -253,7 +253,7 @@ The bullets below show typical messages when you are building the `main` branch.
 ## Build the *Loop* App
 
 !!! tip "Update Your Fork First"
-    Before your first build of v3.14.16, make sure your `fork` is [up to date](#up-to-date-or-behind). A normal build then needs one Mac from *GitHub* instead of three, so it has a better chance. If you skip the update, that first build still needs three.
+    Before your first build of v3.14.16 or newer, make sure your `fork` is [up to date](#up-to-date-or-behind). A normal build then needs one Mac from *GitHub* instead of three, so it has a better chance. If you skip the update, that first build still needs three.
 
 > This is Step 3 of 5 - this is always required.
 
