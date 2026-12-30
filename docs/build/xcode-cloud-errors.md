@@ -105,7 +105,7 @@ This can happen if you build with *Xcode* Cloud and with a browser. Two builds c
 
 ### The App Does Not Show When It Expires
 
-This is fixed in v3.14.17. Older versions built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. If you have one, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build from *TestFlight* onto your phone. The `dev` branch does not have the fix yet.
+This is fixed in v3.14.17, and in the `dev` branch for builds made after December 30, 2026. Older versions built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. If you have one, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build from *TestFlight* onto your phone.
 
 To check your app, open the *Loop* app, tap Settings and scroll to the bottom. If you do not see TestFlight Expiration, your app does not have the fix yet. Until it does, look in the *TestFlight* app to see how many days are left.
 
