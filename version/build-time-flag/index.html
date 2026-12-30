@@ -4781,21 +4781,21 @@
 <p>The <code>Build Time Flags</code> are available for both build methods:</p>
 <ul>
 <li><strong>Build with Browser</strong><ul>
-<li>Edit the LoopConfigOverride.xcconfig file in your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr></li>
-<li>Use the pencil icon in that file to make the modification shown below and <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> the change to your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr></li>
+<li>Edit the LoopConfigOverride.xcconfig file in your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr></li>
+<li>Use the pencil icon in that file to make the modification shown below and <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> the change to your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr></li>
 <li>Do not try to open a pull request to LoopKit/LoopWorkspace - only modify your-github-username/LoopWorkspace version</li>
 </ul>
 </li>
 <li><strong>Build with <em>Mac</em> Method</strong><ul>
 <li>You edit the file used to automatically sign all your targets</li>
-<li>You can edit the version in your LoopWorkspace folder (it shows up as the top item in the <abbr title="program used to build an app">Xcode</abbr> folder view) - or - if you use the build script, you can edit the copy found in ~/Downloads/BuildLoop after the first time you use the script. <ul>
+<li>You can edit the version in your LoopWorkspace folder (it shows up as the top item in the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> folder view) - or - if you use the build script, you can edit the copy found in ~/Downloads/BuildLoop after the first time you use the script. <ul>
 <li>If you edit <code>~/Downloads/BuildLoop/LoopConfigOverride.xcconfig</code>, the "flags" you add are applied to this download and all subsequent downloads created with the script.</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<p>These flags are always capital letters with underscore separating words for clarity, for example <code>MY_EXAMPLE_FLAG</code>. If you have more than one flag, they are separated by a space. Do not enter a line break between selections; in other words, do not hit return or enter. <abbr title="program used to build an app">Xcode</abbr> will automatically word-wrap the line for clarity. All values need to be on a single line.</p>
+<p>These flags are always capital letters with underscore separating words for clarity, for example <code>MY_EXAMPLE_FLAG</code>. If you have more than one flag, they are separated by a space. Do not enter a line break between selections; in other words, do not hit return or enter. <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> will automatically word-wrap the line for clarity. All values need to be on a single line.</p>
 <p>Copy the text below, add it to the end of your LoopConfigOverride.xcconfig file and then insert the desired flags in place of <code>MY_EXAMPLE_FLAG</code>. If you want more than one flag, separate them by a space.</p>
 <div class="copy highlight"><span class="filename">Lines to add to end of file</span><pre><span></span><code>// Add Build-Time features to compilation conditions
 SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(SWIFT_ACTIVE_COMPILATION_CONDITIONS) MY_EXAMPLE_FLAG
@@ -4823,7 +4823,7 @@ SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(SWIFT_ACTIVE_COMPILATION_CONDITIONS) SIR
 <tbody>
 <tr>
 <td>SIRI_DISABLED</td>
-<td>Required to build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> from <abbr title="program used to build an app">Xcode</abbr> with a free developer account</td>
+<td>Required to build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> from <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> with a free developer account</td>
 </tr>
 <tr>
 <td>ADULT_CHILD_INSULIN_MODEL_SELECTION_ENABLED</td>

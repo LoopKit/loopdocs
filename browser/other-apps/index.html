@@ -5352,14 +5352,14 @@
 </ul>
 </li>
 </ul>
-<p>If you want to build another open-source app that is not included here, look for the file <code>fastlane/testflight.md</code> in the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <abbr title="contains project files and each file's revision history">repository</abbr> associated with that app and open it in a browser. The instructions for that app should be located in that file.</p>
+<p>If you want to build another open-source app that is not included here, look for the file <code>fastlane/testflight.md</code> in the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> <abbr title="contains project files and each file's revision history">repository</abbr> associated with that app and open it in a browser. The instructions for that app should be located in that file.</p>
 <p>The same technique is used and the same six <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> are used for many Open-Source apps. Over time, it is expected that more apps will use the <code>variable</code> <abbr title="The Variable that gets added to GitHub, along with your 6 Secrets: renews your Apple Developer Certificate after it expires">ENABLE_NUKE_CERTS</abbr> to allow automatic creation and update of the required certificates.</p>
 <ul>
-<li>Did you start building with your personal account and want to switch to the recommended organization account for buiding?: <a href="#switch-to-a-github-organization-account">Switch to a <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Organization Account</a></li>
+<li>Did you start building with your personal account and want to switch to the recommended organization account for buiding?: <a href="#switch-to-a-github-organization-account">Switch to a <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Organization Account</a></li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title"><abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> Often Fail Right Now</p>
-<p>An action may fail because <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
+<p>An action may fail because <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
 </div>
 <h3 id="updating-rebuilding-other-apps">Updating / Rebuilding Other Apps<a class="headerlink" href="#updating-rebuilding-other-apps" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>If you are coming to this page to update one of the other apps, follow the <a href="../bb-update/#how-to-update-or-rebuild" target="_blank">How to Update or Rebuild</a> instructions provided for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, but substitute the <abbr title="contains project files and each file's revision history">repository</abbr> name for the app you want to rebuild for all references to&nbsp;<em><span translate="no">LoopWorkspace</span></em>.</p>
@@ -5386,7 +5386,7 @@
 </blockquote>
 <p>You will return to this page after reviewing (but not doing) this step <a href="../prepare-fork/#fork-loopworkspace" target="_blank">Configure to Use Browser: <span translate="no">Fork LoopWorkspace</span></a></p>
 <ul>
-<li>Use the same method as that section, but <span><code>fork</code> the <code>repository</code> for the app</span> you plan to build to your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization</li>
+<li>Use the same method as that section, but <span><code>fork</code> the <code>repository</code> for the app</span> you plan to build to your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization</li>
 <li><em><span translate="no"><abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></span></em>, expect the <code>dev branch</code></li>
 </ul>
 <h3 id="table-of-app-repositories">Table of App <code>Repositories</code><a class="headerlink" href="#table-of-app-repositories" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5401,26 +5401,26 @@
 <tbody>
 <tr>
 <td><span translate="no"><abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></span></td>
-<td><a href="https://github.com/LoopKit/LoopCaregiver">https://<abbr title="an online service for storing repositories, accessible from a browser">github.com</abbr>/LoopKit/<abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></a></td>
+<td><a href="https://github.com/LoopKit/LoopCaregiver">https://<abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">github.com</abbr>/LoopKit/<abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></a></td>
 <td><a href="../../nightscout/loop-caregiver/">LoopDocs: <span translate="no"><abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></span></a></td>
 </tr>
 </tbody>
 </table>
 <h2 id="configure-secrets-for-this-app">Configure <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> for this App<a class="headerlink" href="#configure-secrets-for-this-app" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><strong>When using a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization, you skip this section</strong>:</p>
+<p><strong>When using a <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization, you skip this section</strong>:</p>
 <ul>
-<li>All <code>repositories</code> in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization use the organization <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr> and Variables</code></li>
-<li>If you have not already completed <a href="#add-secrets-to-your-github-organization">Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization</a>, do it now</li>
+<li>All <code>repositories</code> in your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization use the organization <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr> and Variables</code></li>
+<li>If you have not already completed <a href="#add-secrets-to-your-github-organization">Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization</a>, do it now</li>
 <li>Skip ahead to <a href="#add-identifiers">Add <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></a></li>
 </ul>
-<h3 id="using-a-personal-github-account">Using a Personal <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Account<a class="headerlink" href="#using-a-personal-github-account" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>After successfully creating your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> of the <abbr title="contains project files and each file's revision history">repository</abbr> for this app:</p>
+<h3 id="using-a-personal-github-account">Using a Personal <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Account<a class="headerlink" href="#using-a-personal-github-account" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>After successfully creating your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> of the <abbr title="contains project files and each file's revision history">repository</abbr> for this app:</p>
 <ul>
 <li>
 <p>If you have already built <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> using the Browser Build method, skip ahead to <a href="#add-existing-secrets">Add Existing <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></a></p>
 </li>
 <li>
-<p>If this is the first <abbr title="contains project files and each file's revision history">repository</abbr> you have built with <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em></p>
+<p>If this is the first <abbr title="contains project files and each file's revision history">repository</abbr> you have built with <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em></p>
 <ul>
 <li>You should follow the detailed steps at <a href="../prepare-fork/#configure-secrets" target="_blank">Configure to Use Browser: Configure <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></a>, except you will apply the <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to the <abbr title="contains project files and each file's revision history">repository</abbr> for the app you are planning to build</li>
 <li>Once your 6 secrets have been added, return to this page and skip ahead to <a href="#validate-secrets">Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></a> on this page.</li>
@@ -5453,7 +5453,7 @@
 <p>Be sure to <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a> to the <abbr title="contains project files and each file's revision history">repository</abbr> as well as <code>Secrets</code> to enable automatic certificate creation.</p>
 <p>Once the <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> and <code>Variable</code> are added, proceed to the first Action to validate your secrets.</p>
 <h2 id="validate-secrets">Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code><a class="headerlink" href="#validate-secrets" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The first action step is to Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code>. Near the top middle of your Repository <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>, click on the <code>Actions</code> tab.</p>
+<p>The first action step is to Validate <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code>. Near the top middle of your Repository <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>, click on the <code>Actions</code> tab.</p>
 <ul>
 <li>The first time you click on <code>Actions</code> with this <abbr title="contains project files and each file's revision history">repository</abbr> you'll be informed that <code>Workflows aren't being run on this forked repository</code></li>
 <li>Tap on the green button that says: <code>I understand my workflows, go ahead and enable them</code></li>
@@ -5467,7 +5467,7 @@
 <li>Click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab of your <em><abbr title="An app you can build to provide remote commands to `Loop` using `Nightscout`">LoopCaregiver</abbr></em> <abbr title="contains project files and each file's revision history">repository</abbr> and enable workflows if needed</li>
 <li>On the left side, click on 1. <code>Validate <abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></li>
 <li>On the right side, click <code>Run Workflow</code> to show a dropdown menu<ul>
-<li>You will see your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<code>dev</code>)</li>
+<li>You will see your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (<code>dev</code>)</li>
 </ul>
 </li>
 <li>Tap the green button that says <code>Run workflow</code>.</li>
@@ -5483,7 +5483,7 @@
 </li>
 </ul>
 <h2 id="add-identifiers">Add <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr><a class="headerlink" href="#add-identifiers" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>Near the top middle of your Repository <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>, click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab.</p>
+<p>Near the top middle of your Repository <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>, click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab.</p>
 <ul>
 <li>If this is the first <code>Action</code> you run with this <abbr title="contains project files and each file's revision history">repository</abbr> you'll be informed that <code>Workflows aren't being run on this forked repository</code><ul>
 <li>Tap on the green button that says: <code>I understand my workflows, go ahead and enable them</code></li>
@@ -5496,7 +5496,7 @@
 <li>Click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab of your <abbr title="contains project files and each file's revision history">repository</abbr></li>
 <li>On the left side, click on "Add <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr>"</li>
 <li>On the right side, click "Run Workflow" to show a dropdown menu<ul>
-<li>You will see your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<code>dev</code>)</li>
+<li>You will see your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (<code>dev</code>)</li>
 </ul>
 </li>
 <li>
@@ -5515,7 +5515,7 @@
 </ul>
 <h2 id="review-app-identifier">Review App Identifier<a class="headerlink" href="#review-app-identifier" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Open this link: <a href="https://developer.apple.com/account/resources/identifiers/list" target="_blank">Certificates, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> &amp; Profiles: <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> List</a> on the apple developer site.</p>
-<p>After successfully performing the <code>Add Identifiers Action</code>, you will see the identifier for your app with a Name and Bundle ID matching that in the table below. You will see your unique <abbr title="One of 6 Secrets: Apple Developer account member number">TEAMID</abbr> embedded in the identifier. (If you previously built this App with <abbr title="program used to build an app">Xcode</abbr>, the name may start with XC but the ending should match.)</p>
+<p>After successfully performing the <code>Add Identifiers Action</code>, you will see the identifier for your app with a Name and Bundle ID matching that in the table below. You will see your unique <abbr title="One of 6 Secrets: Apple Developer account member number">TEAMID</abbr> embedded in the identifier. (If you previously built this App with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, the name may start with XC but the ending should match.)</p>
 <table>
 <thead>
 <tr>
@@ -5555,8 +5555,8 @@
 <h3 id="add-app-group-to-identifiers">Add <code>App Group</code> to <code>Identifiers</code><a class="headerlink" href="#add-app-group-to-identifiers" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Click to open this link in a new tab: <a href="https://developer.apple.com/account/resources/identifiers/list" target="_blank"><code>Certificates, Identifiers &amp; Profiles: Identifiers List</code></a> on the <em>Apple Developer</em> site.</p>
 <h4 id="table-with-name-and-identifier-for-loopcaregiver">Table with Name and Identifier for <code>LoopCaregiver</code><a class="headerlink" href="#table-with-name-and-identifier-for-loopcaregiver" title="Anchor link to this Header on this Page">&para;</a></h4>
-<p>All five of these identifiers should be found after running the <code>Add Identifier</code> action on <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>.</p>
-<p>If you do not see them, please sync your <code>LoopCaregiver</code> <abbr title="contains project files and each file's revision history">repository</abbr> and then run the <a href="../identifiers/#add-identifiers"><code>Add Identifier</code> action</a>. The <strong><code>NAME</code></strong> might begin with an <code>XC</code> if you previously built with <abbr title="program used to build an app">Xcode</abbr>. However, the <strong><code>IDENTIFIER</code></strong> column value should match.</p>
+<p>All five of these identifiers should be found after running the <code>Add Identifier</code> action on <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em>.</p>
+<p>If you do not see them, please sync your <code>LoopCaregiver</code> <abbr title="contains project files and each file's revision history">repository</abbr> and then run the <a href="../identifiers/#add-identifiers"><code>Add Identifier</code> action</a>. The <strong><code>NAME</code></strong> might begin with an <code>XC</code> if you previously built with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>. However, the <strong><code>IDENTIFIER</code></strong> column value should match.</p>
 <table>
 <thead>
 <tr>
@@ -5629,7 +5629,7 @@
 </table>
 </details>
 <h3 id="add-loopcaregivergroup-to-each-identifier">Add <code>LoopCaregiverGroup</code> to each Identifier<a class="headerlink" href="#add-loopcaregivergroup-to-each-identifier" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Find and click on the row for the <code>LoopCaregiver</code> on the <a href="https://developer.apple.com/account/resources/identifiers/list" target="_blank">Certificates, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> &amp; Profiles: <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> List</a> page. Look in the <strong><code>IDENTIFIER</code></strong> column to find <code>com.TEAMID.loopkit.LoopCaregiver</code>. The <strong><code>NAME</code></strong> might begin with an <code>XC</code> if you previously built with <abbr title="program used to build an app">Xcode</abbr>. However, the <strong><code>IDENTIFIER</code></strong> column value should match.</p>
+<p>Find and click on the row for the <code>LoopCaregiver</code> on the <a href="https://developer.apple.com/account/resources/identifiers/list" target="_blank">Certificates, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> &amp; Profiles: <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> List</a> page. Look in the <strong><code>IDENTIFIER</code></strong> column to find <code>com.TEAMID.loopkit.LoopCaregiver</code>. The <strong><code>NAME</code></strong> might begin with an <code>XC</code> if you previously built with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>. However, the <strong><code>IDENTIFIER</code></strong> column value should match.</p>
 <table>
 <thead>
 <tr>
@@ -5679,7 +5679,7 @@
 <p>The full list of <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> should be displayed again.</p>
 </li>
 <li>
-<p>Continue down the list until every identifier in the table below has the <code>App Group</code> for <code>LoopCaregiver App Group</code> added to it. (DO NOT SELECT the <code>Loop App Group</code>) If you miss any, the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> action to <code>3. Create Certificates</code> will succeed but the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> action to <code>4. Build LoopCaregiver</code> will fail.</p>
+<p>Continue down the list until every identifier in the table below has the <code>App Group</code> for <code>LoopCaregiver App Group</code> added to it. (DO NOT SELECT the <code>Loop App Group</code>) If you miss any, the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> action to <code>3. Create Certificates</code> will succeed but the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> action to <code>4. Build LoopCaregiver</code> will fail.</p>
 </li>
 </ol>
 <table>
@@ -5712,12 +5712,12 @@
 </tr>
 </tbody>
 </table>
-<h2 id="create-app-in-app-store-connect">Create App in App Store Connect<a class="headerlink" href="#create-app-in-app-store-connect" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="create-app-in-app-store-connect">Create App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr><a class="headerlink" href="#create-app-in-app-store-connect" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition abstract">
 <p class="admonition-title">Same procedure as for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</p>
 <p>You will follow the same procedure as you did with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
 </div>
-<p>You will be following the directions below to create an App in App Store Connect if you don't already have one.</p>
+<p>You will be following the directions below to create an App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> if you don't already have one.</p>
 <p>This requires you to provide some information. Examine the table below for the bundle ID associated with your app.</p>
 <table>
 <thead>
@@ -5735,7 +5735,7 @@
 </table>
 <ol>
 <li>
-<p>Open this link: <a href="https://appstoreconnect.apple.com/apps">App Store Connect / Apps</a> to view your apps; log in if needed.</p>
+<p>Open this link: <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> / Apps</a> to view your apps; log in if needed.</p>
 </li>
 <li>
 <p>If this App already exists, you can continue to <a href="#create-certificates">Create Certificates</a></p>
@@ -5751,9 +5751,9 @@
 <li>Enter a name: this will have to be unique<ul>
 <li>You could start with "App Name ABC" where ABC are your initials</li>
 <li>If that is already taken, you can add a number, for example, "App Name ABC 123"</li>
-<li>This name is what you see on the App Store Connect list and in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app</li>
+<li>This name is what you see on the <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> list and in the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> app</li>
 <li>Once installed on your phone, you will see the actual app name</li>
-<li>You can <a href="../phone-install/#change-the-app-store-connect-name">Change the App Store Connect Name</a> later if you want</li>
+<li>You can <a href="../phone-install/#change-the-app-store-connect-name">Change the <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> Name</a> later if you want</li>
 </ul>
 </li>
 <li>Select your primary language.</li>
@@ -5768,18 +5768,18 @@
 </li>
 </ol>
 <p>You are done with the create app step. </p>
-<p><strong>You will use this same browser location to complete the next step. Tap on the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> tab at the top of the page.</strong></p>
-<h2 id="add-users-to-testflight-for-app">Add Users to <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for App<a class="headerlink" href="#add-users-to-testflight-for-app" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p><strong>You will use this same browser location to complete the next step. Tap on the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> tab at the top of the page.</strong></p>
+<h2 id="add-users-to-testflight-for-app">Add Users to <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> for App<a class="headerlink" href="#add-users-to-testflight-for-app" title="Anchor link to this Header on this Page">&para;</a></h2>
 <blockquote>
-<p>If you are not already on your app page because you just created it, use this link to get there: <a href="https://appstoreconnect.apple.com/apps">App Store Connect / Apps</a>. Find your app and click on it and then select the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> tab at the top of the page.</p>
+<p>If you are not already on your app page because you just created it, use this link to get there: <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> / Apps</a>. Find your app and click on it and then select the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> tab at the top of the page.</p>
 </blockquote>
-<p>You need to configure a <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Internal Testing Group for each app you build and invite the users (including yourself).</p>
+<p>You need to configure a <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Internal Testing Group for each app you build and invite the users (including yourself).</p>
 <ul>
 <li>Each person added to the Internal Testing Group gets an invitation to join the group for this app</li>
-<li>Then after each successful build of the app, group members will get a notification when the new build is transferred to <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> and is available for use</li>
-<li>They open the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app on their phone to install the new build</li>
+<li>Then after each successful build of the app, group members will get a notification when the new build is transferred to <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> and is available for use</li>
+<li>They open the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> app on their phone to install the new build</li>
 </ul>
-<p>If you need detailed instruction, visit <a href="../tf-users/#testflight-overview" target="_blank">Configure to Use Browser: <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Users Overview</a>.</p>
+<p>If you need detailed instruction, visit <a href="../tf-users/#testflight-overview" target="_blank">Configure to Use Browser: <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Users Overview</a>.</p>
 <h2 id="create-certificates">Create Certificates<a class="headerlink" href="#create-certificates" title="Anchor link to this Header on this Page">&para;</a></h2>
 <ul>
 <li>The graphic below is an example from <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>. Your screen will show your app and associated <abbr title="contains project files and each file's revision history">repository</abbr>.</li>
@@ -5789,8 +5789,8 @@
 <li>Click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab of your Repository <abbr title="contains project files and each file's revision history">repository</abbr></li>
 <li>On the left side, click on "Create Certificates"</li>
 <li>On the right side, click "Run Workflow" to show a dropdown menu<ul>
-<li>You will see your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<code>dev</code>)</li>
-<li>You can select a different <abbr title="version of code within a single repository or workspace repository">branch</abbr>, but typically, you run the default</li>
+<li>You will see your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (<code>dev</code>)</li>
+<li>You can select a different <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, but typically, you run the default</li>
 </ul>
 </li>
 <li>
@@ -5818,8 +5818,8 @@
 <li>Click on the "<abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr>" tab of your Repository <abbr title="contains project files and each file's revision history">repository</abbr>.</li>
 <li>On the left side, click on "Build <em>App Name</em>".</li>
 <li>On the right side, click "Run Workflow" to show a dropdown menu<ul>
-<li>You will see your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> (<code>dev</code>)</li>
-<li>You can select a different <abbr title="version of code within a single repository or workspace repository">branch</abbr>, but typically, you run the default</li>
+<li>You will see your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (<code>dev</code>)</li>
+<li>You can select a different <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, but typically, you run the default</li>
 </ul>
 </li>
 <li>
@@ -5841,7 +5841,7 @@
 <li>If there is a late-appearing error, then use <a href="../bb-errors/#quick-reference-for-browser-build-errors" target="_blank">Quick Reference for Browser Build Errors</a></li>
 </ul>
 </li>
-<li>Your app should eventually appear on <a href="https://appstoreconnect.apple.com/apps">App Store Connect</a>.</li>
+<li>Your app should eventually appear on <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></a>.</li>
 </ol>
 <h3 id="build-errors">Build Errors<a class="headerlink" href="#build-errors" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Refer to the <a href="../bb-errors/" target="_blank">Browser Build: Build Errors</a> to find your error.</p>
@@ -5853,18 +5853,18 @@
 </div>
 <h2 id="install-on-phone">Install on Phone<a class="headerlink" href="#install-on-phone" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>The <a href="../phone-install/">Install on Phone</a> walks you through the steps to install the app to a phone. When going through those steps, replace your App Name for&nbsp;<em><span translate="no"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></span></em>. Everything else is the same.</p>
-<h2 id="switch-to-a-github-organization-account">Switch to a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization Account<a class="headerlink" href="#switch-to-a-github-organization-account" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="switch-to-a-github-organization-account">Switch to a <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization Account<a class="headerlink" href="#switch-to-a-github-organization-account" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>If you are already using an Organization account for building, no need to read this section - you are done with this page.</p>
 <p>There are a number of folks who started using the Browser Build method when only the Personal account method was documented. This section is meant to assist them in switching to an Organization account.</p>
-<h3 id="set-up-a-free-github-organization">Set up a Free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization<a class="headerlink" href="#set-up-a-free-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Detailed instructions for creating an organization are found at <a href="../secrets/#create-a-free-github-organization" target="_blank">Create a Free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization</a>.</p>
-<p>The directions below summarize that detailed section. Use your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> username instead of <code>my-name</code>.</p>
+<h3 id="set-up-a-free-github-organization">Set up a Free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization<a class="headerlink" href="#set-up-a-free-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>Detailed instructions for creating an organization are found at <a href="../secrets/#create-a-free-github-organization" target="_blank">Create a Free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization</a>.</p>
+<p>The directions below summarize that detailed section. Use your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> username instead of <code>my-name</code>.</p>
 <blockquote>
-<p>Prerequisite: You need a personal <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account. If you do not already have a personal <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account, click on <a href="../secrets/#new-github-account" target="_blank">New <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Account</a>.</p>
+<p>Prerequisite: You need a personal <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account. If you do not already have a personal <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account, click on <a href="../secrets/#new-github-account" target="_blank">New <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Account</a>.</p>
 </blockquote>
 <ol>
-<li>You will create a new <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization account with a username of <code>my-name-org</code> (of course naming is up to you)<ul>
-<li>Log into your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account (username <code>my-name</code>) and click on your icon (at upper right) and choose Settings</li>
+<li>You will create a new <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization account with a username of <code>my-name-org</code> (of course naming is up to you)<ul>
+<li>Log into your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account (username <code>my-name</code>) and click on your icon (at upper right) and choose Settings</li>
 <li>On the left side-bar, click on Organizations</li>
 <li>In the new view, click on New Organization and choose Free for the plan by clicking on  <code>Create a free organization</code>.</li>
 <li>In the <code>Set up your organization</code> screen:<ul>
@@ -5884,7 +5884,7 @@
 </li>
 <li>Confirm access by entering the same password as you use for <code>my-name</code></li>
 </ol>
-<h3 id="use-the-free-github-organization">Use the Free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization<a class="headerlink" href="#use-the-free-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
+<h3 id="use-the-free-github-organization">Use the Free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization<a class="headerlink" href="#use-the-free-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>There are two steps to using this account moving forward:</p>
 <ol>
 <li>
@@ -5893,7 +5893,7 @@
 <li>
 <p>For each <abbr title="contains project files and each file's revision history">repository</abbr>: you need to <code>fork</code> for each app you wish to build to the new <code>my-name-org</code> account</p>
 <ul>
-<li>When you do the <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>, there will be a dropdown menu under Owner for you to select the account for the <code>fork</code><ul>
+<li>When you do the <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>, there will be a dropdown menu under Owner for you to select the account for the <code>fork</code><ul>
 <li>For detailed directions with a <abbr title="Graphics Interchange Format (GIF) can be used for small animations and low-resolution video clips">GIF</abbr>, see <a href="../prepare-fork/#create-the-fork" target="_blank">Create the Fork</a></li>
 </ul>
 </li>
@@ -5902,7 +5902,7 @@
 </ul>
 </li>
 </ol>
-<h3 id="add-secrets-to-your-github-organization">Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization<a class="headerlink" href="#add-secrets-to-your-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
+<h3 id="add-secrets-to-your-github-organization">Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization<a class="headerlink" href="#add-secrets-to-your-github-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>You use the same <code>Secrets</code> and <code>Variable</code> that you have saved in your <a href="../intro-summary/#make-a-secrets-reference-file" target="_blank"><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr> Reference File</a>.</p>
 <p>Detailed instructions for adding these to an organization are found at <a href="../prepare-fork/#configure-secrets" target="_blank">Configure <abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></a>.</p>
 <p>The directions below may be sufficient for some.</p>
@@ -5917,17 +5917,17 @@
 </li>
 </ul>
 <h3 id="build-with-organization">Build with Organization<a class="headerlink" href="#build-with-organization" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>For every build, you will use the <abbr title="contains project files and each file's revision history">repository</abbr> in your organization account. Your personal account is maintained to give you access to <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> and holds your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> personal access token.</p>
+<p>For every build, you will use the <abbr title="contains project files and each file's revision history">repository</abbr> in your organization account. Your personal account is maintained to give you access to <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> and holds your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> personal access token.</p>
 <p>If you previously built with your personal account, all the <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> and the App are already configured over at <em>Apple</em>. You simply Create Certificates and Build the app.</p>
 <ul>
 <li>If this is your first build of an app, then yes - you must do all the steps</li>
 <li>If this is switching from personal account for building to organization account for building, then you are using your already configured <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> and App</li>
-<li>New certificates must be created because those tie a particular <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> username to the particular <em>Apple</em> developer ID and your organization username differs from your personal username</li>
+<li>New certificates must be created because those tie a particular <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> username to the particular <em>Apple</em> developer ID and your organization username differs from your personal username</li>
 </ul>
 <blockquote>
-<p>WARNING - If you have <code>forks</code> of open-source apps in your original <code>my-name</code> account that are configured to build automatically, you want to disable building and have only the <code>my-name-org</code> account be configured for automatic building. Refer to <a href="#disable-building-for-personal-github-account">Disable Building for Personal <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account</a>.</p>
+<p>WARNING - If you have <code>forks</code> of open-source apps in your original <code>my-name</code> account that are configured to build automatically, you want to disable building and have only the <code>my-name-org</code> account be configured for automatic building. Refer to <a href="#disable-building-for-personal-github-account">Disable Building for Personal <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account</a>.</p>
 </blockquote>
-<h3 id="disable-building-for-personal-github-account">Disable Building for Personal <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account<a class="headerlink" href="#disable-building-for-personal-github-account" title="Anchor link to this Header on this Page">&para;</a></h3>
+<h3 id="disable-building-for-personal-github-account">Disable Building for Personal <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account<a class="headerlink" href="#disable-building-for-personal-github-account" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Once you have your apps building as you expected from the <code>my-name-org</code> organization account, you should configure your personal account to stop any automatic building that may be taking place.</p>
 <h4 id="option-1-disable-build-action">Option 1: Disable Build Action<a class="headerlink" href="#option-1-disable-build-action" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p>You can disable the build actions from the repositories in your personal account</p>
@@ -5935,12 +5935,12 @@
 <li>Pro: You leave any work you previously did alone in your personal account</li>
 <li>Con: You might get confused and try to build in your personal account instead of your organization account</li>
 <li>Here are the instructions to disable the build actions:<ul>
-<li>Click on your icon at upper right of <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> browser</li>
+<li>Click on your icon at upper right of <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> browser</li>
 <li>Select <code>Your Repositories</code></li>
 <li>Notice the github address now says <code>my-name</code> instead of <code>my-name-org</code></li>
 <li>Select the <abbr title="contains project files and each file's revision history">repository</abbr> you wish to disable build actions for and follow these instructions</li>
 <li>It is the Build action that kicks off the update and build steps, so simply disabling the one action is sufficient<ul>
-<li><a href="https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow"><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Directions to Disable and Enable a Workflow</a></li>
+<li><a href="https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow"><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Directions to Disable and Enable a Workflow</a></li>
 </ul>
 </li>
 </ul>
@@ -5956,11 +5956,11 @@
 </ul>
 </li>
 <li>Here are the instructions if you decide to delete the repositories<ul>
-<li>Click on your icon at upper right of <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> browser</li>
+<li>Click on your icon at upper right of <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> browser</li>
 <li>Select <code>Your Repositories</code></li>
 <li>Notice the github address now says <code>my-name</code> instead of <code>my-name-org</code></li>
 <li>Select the <abbr title="contains project files and each file's revision history">repository</abbr> you wish to delete and follow these instructions</li>
-<li><a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository"><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Docs: Delete a <abbr title="contains project files and each file's revision history">repository</abbr></a></li>
+<li><a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository"><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Docs: Delete a <abbr title="contains project files and each file's revision history">repository</abbr></a></li>
 </ul>
 </li>
 </ul>

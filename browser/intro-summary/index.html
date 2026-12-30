@@ -4891,13 +4891,13 @@
 <ul>
 <li>If you have never built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app (allow up to one week elapsed time)<ul>
 <li>Request and get an <span><em>Apple Developer</em> Account</span>: 1-2 days</li>
-<li>Create and configure your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account and <code>repositories</code>: 1-2 hours</li>
+<li>Create and configure your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account and <code>repositories</code>: 1-2 hours</li>
 <li>Add <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> (requires <em>Apple Developer</em> Account): 1 hour</li>
-<li>Perform the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <code>Action</code> steps: normally 30 minutes to 2 hours</li>
-<li>Building with a browser is not recommended right now (December 2026); use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead</li>
+<li>Perform the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> <code>Action</code> steps: normally 30 minutes to 2 hours</li>
+<li>Building with a browser is not recommended right now (December 2026); use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud</a> instead</li>
 </ul>
 </li>
-<li>If you have previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="program used to build an app">Xcode</abbr></em> you have fewer steps and are probably familiar with some of the concepts<ul>
+<li>If you have previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> you have fewer steps and are probably familiar with some of the concepts<ul>
 <li>Expect 1 to 4 hours</li>
 </ul>
 </li>
@@ -4913,24 +4913,24 @@
 <ul>
 <li><a href="https://www.youtube.com/watch?v=kiu5ho0MTW8">How to Build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App With a Web Browser</a></li>
 </ul>
-<p>Once you have <em>Apple Developer</em> and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> accounts, the steps below are a high-level summary with links to the detailed <code>LoopDocs</code> section.</p>
+<p>Once you have <em>Apple Developer</em> and <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> accounts, the steps below are a high-level summary with links to the detailed <code>LoopDocs</code> section.</p>
 <p>You can think of the first part as a scavenger hunt where you find or generate and save six <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code>.</p>
 <ul>
 <li><em><span translate="no">Apple</span></em>:<ul>
 <li><a href="../secrets/#collect-the-four-apple-secrets" target="_blank">Collect the four <em>Apple</em> <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></a></li>
 </ul>
 </li>
-<li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>:<ul>
+<li><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em>:<ul>
 <li><a href="../secrets/#collect-the-gh_pat-secret" target="_blank">Collect the <code><abbr title="One of 6 Secrets: Generated with your GitHub account; set it to never expire">GH_PAT</abbr></code> Secret</a></li>
-<li>(Optional) <a href="../secrets/#create-a-free-github-organization" target="_blank">Create a Free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Organization</a> (strongly recommended)</li>
+<li>(Optional) <a href="../secrets/#create-a-free-github-organization" target="_blank">Create a Free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Organization</a> (strongly recommended)</li>
 </ul>
 </li>
 <li><a href="../secrets/#make-up-a-password" target="_blank">Make up a Password</a> and save it as your sixth <code>Secret</code></li>
 </ul>
 <p>Now it's time to use those <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> to build the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app.</p>
-<p>Building with a browser is not recommended right now (December 2026). Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead.</p>
+<p>Building with a browser is not recommended right now (December 2026). Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud</a> instead.</p>
 <ul>
-<li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>:<ul>
+<li><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em>:<ul>
 <li><a href="../prepare-fork/#fork-loopworkspace" target="_blank"><code>Fork</code> the <abbr title="contains project files and each file's revision history">repository</abbr> (make your copy of <code>LoopWorkspace</code>)</a><ul>
 <li>If you use an organization, add <code>Secrets</code> and <code>Variables</code> to your Organization and all your apps can use them</li>
 <li>If you do not use an organization, you have to add <code>Secrets</code> and <code>Variables</code> to each <abbr title="contains project files and each file's revision history">repository</abbr> individually</li>
@@ -4947,22 +4947,22 @@
 <li><a href="../tf-users/#testflight-overview" target="_blank">Set up <code>Internal TestFlight Group for the App</code></a></li>
 </ul>
 </li>
-<li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>:<ul>
+<li><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em>:<ul>
 <li><a href="../build-yml/#build-the-loop-app" target="_blank"><code>Action: 4 Build Loop</code></a><ul>
 <li>Yes we can count, but Action 3 is included in Action 4</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Phone: <a href="../phone-install/" target="_blank">Install the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app</a></li>
+<li>Phone: <a href="../phone-install/" target="_blank">Install the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> app</a></li>
 </ul>
 </details>
 <details class="question" open="open">
 <summary>FAQs (click to open/close)</summary>
 <p><strong>Do I need a Mac computer?</strong> No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.</p>
-<p><strong>Isn't it hard to build every 90 days?</strong> The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> action failed - read the error and take action. For more information, see <a href="../automatic/" target="_blank">Update &amp; Build</a>.</p>
-<p><strong>When do I have to kick off my build?</strong> Starting in May 2025, <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> disables the automatic build feature for <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> so you need to take an extra action after 60 days with no updates to the app: <a href="../automatic/#what-manual-action-is-required" target="_blank">What Manual Action is Required?</a>. Right now this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
-<p><strong>Can I use this for my child?</strong> You, as the adult, can install using <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> on your child's phone. The explicit steps are provided at <a href="../phone-install/#testflight-for-a-child" target="_blank">Install on Phone: <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for a Child</a>.</p>
+<p><strong>Isn't it hard to build every 90 days?</strong> The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> action failed - read the error and take action. For more information, see <a href="../automatic/" target="_blank">Update &amp; Build</a>.</p>
+<p><strong>When do I have to kick off my build?</strong> Starting in May 2025, <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> disables the automatic build feature for <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> so you need to take an extra action after 60 days with no updates to the app: <a href="../automatic/#what-manual-action-is-required" target="_blank">What Manual Action is Required?</a>. Right now this may take many tries; see <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
+<p><strong>Can I use this for my child?</strong> You, as the adult, can install using <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> on your child's phone. The explicit steps are provided at <a href="../phone-install/#testflight-for-a-child" target="_blank">Install on Phone: <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> for a Child</a>.</p>
 <p><strong>Can I still use my customizations?</strong> Yes. <a href="../custom-browser/" target="_blank">Customize using Browser</a>.</p>
 <p><strong>Is there a build video?</strong> Yes. <a href="https://www.youtube.com/watch?v=kiu5ho0MTW8">How to Build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> App With a Web Browser</a>.</p>
 </details>
@@ -4976,8 +4976,8 @@
 </ul>
 </div>
 <details class="tips" open="open">
-<summary>Who should use a free <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Organization option (click to close/open)</summary>
-<p>There are several places where you see a recommendation to use a free <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Organization instead of building directly from your personal free <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> account.</p>
+<summary>Who should use a free <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Organization option (click to close/open)</summary>
+<p>There are several places where you see a recommendation to use a free <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Organization instead of building directly from your personal free <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> account.</p>
 <p>When you use an organization, you don't have to add 6 <abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr> to each <abbr title="contains project files and each file's revision history">repository</abbr> for every app you build. It can save a lot of time in the long run.</p>
 <ul>
 <li>Even if you just build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> and nothing else, using an organization is pretty easy and your build works just the same as using only a personal account - but there is no particular advantage (until you decide maybe you do want to build another app)</li>
@@ -4991,9 +4991,9 @@
 </ul>
 </details>
 <h3 id="the-short-version">The Short Version<a class="headerlink" href="#the-short-version" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Complete instructions are found at this link for those comfortable with using <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> and navigating the <em>Apple Developer</em> and <em>Apple App Connect</em> pages.</p>
+<p>Complete instructions are found at this link for those comfortable with using <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> and navigating the <em>Apple Developer</em> and <em>Apple App Connect</em> pages.</p>
 <ul>
-<li><a href="https://github.com/LoopKit/LoopWorkspace/blob/main/fastlane/testflight.md" target="_blank">Using <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> + FastLane to deploy to <abbr title="a method to distribute apps without direct connection">TestFlight</abbr></a></li>
+<li><a href="https://github.com/LoopKit/LoopWorkspace/blob/main/fastlane/testflight.md" target="_blank">Using <abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> + FastLane to deploy to <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></a></li>
 </ul>
 <h3 id="the-video-version">The Video Version<a class="headerlink" href="#the-video-version" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>If you prefer watching your instructions, there is a narrated video of each step needed to build using a browser. This video was created for version 3.2.x and some steps have been simplified with version 3.4.x.</p>
@@ -5195,24 +5195,24 @@ choose-something-hard-to-guess
 *<span class="w"> </span>hint:<span class="w"> </span>don’t<span class="w"> </span>make<span class="w"> </span>it<span class="w"> </span>too<span class="w"> </span>long,<span class="w"> </span>best<span class="w"> </span>to<span class="w"> </span>use<span class="w"> </span>letters<span class="w"> </span>and<span class="w"> </span>numbers,
 <span class="w">  </span>best<span class="w"> </span>to<span class="w"> </span>avoid<span class="w"> </span>special<span class="w"> </span>characters
 </code></pre></div>
-<h2 id="new-terms-with-github-browser-build">New Terms with <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code><a class="headerlink" href="#new-terms-with-github-browser-build" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code> may use new and unfamiliar <strong>terms</strong>.</p>
+<h2 id="new-terms-with-github-browser-build">New Terms with <code><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser Build</code><a class="headerlink" href="#new-terms-with-github-browser-build" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>The <code><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser Build</code> may use new and unfamiliar <strong>terms</strong>.</p>
 <p>These instructions can be used without knowing what any of these terms mean. But if you are curious, some of these <strong>terms</strong> have ToolTips, so hover your mouse over those - or review them in the <a href="../../faqs/glossary/" target="_blank">Glossary</a>.</p>
 <p>Some terms in the Glossary are not in alphabetical order to improve logical grouping. All the individual <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> are listed after <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> in the Glossary.</p>
 <ul>
-<li><code>Actions</code>: available in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> repositories to build your app<ul>
-<li>You must be logged in to <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> to run the actions manually</li>
+<li><code>Actions</code>: available in your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> repositories to build your app<ul>
+<li>You must be logged in to <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> to run the actions manually</li>
 <li>The build action is automatically run for you once your <abbr title="contains project files and each file's revision history">repository</abbr> is configured</li>
 </ul>
 </li>
-<li><code>Fork</code>: you make a copy of the code needed to build an app and store it in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account (using a free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization is recommended for storing your <code>forks</code>)</li>
-<li><code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code>: are required to enable <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> to build an app from a <abbr title="contains project files and each file's revision history">repository</abbr> using <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><ul>
+<li><code>Fork</code>: you make a copy of the code needed to build an app and store it in your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account (using a free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization is recommended for storing your <code>forks</code>)</li>
+<li><code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code>: are required to enable <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> to build an app from a <abbr title="contains project files and each file's revision history">repository</abbr> using <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><ul>
 <li>Six <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> must be entered to enable your app (or apps) to build</li>
-<li>These <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> work for any <abbr title="version of code within a single repository or workspace repository">branch</abbr> in your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> (<code>main</code> or <code>dev</code>, for example) and if you use the recommended free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization to build, they work for any app you <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> to your organization</li>
-<li>If you build <a href="../other-apps/" target="_blank">Other Apps</a>, they use the same <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> and the use of a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization is even more strongly recommended</li>
+<li>These <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> work for any <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> in your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> (<code>main</code> or <code>dev</code>, for example) and if you use the recommended free <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization to build, they work for any app you <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> to your organization</li>
+<li>If you build <a href="../other-apps/" target="_blank">Other Apps</a>, they use the same <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code> and the use of a <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization is even more strongly recommended</li>
 </ul>
 </li>
-<li>Certificates: These are required to enable <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> to build an app from a <abbr title="contains project files and each file's revision history">repository</abbr> using <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><ul>
+<li>Certificates: These are required to enable <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> to build an app from a <abbr title="contains project files and each file's revision history">repository</abbr> using <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr><ul>
 <li>They are manually created with the Create Certificates action</li>
 <li>They expire at the end of one year</li>
 <li>With <code>Loop 3.6.0</code> and newer versions, certificates are automatically renewed as long as you <a href="../prepare-fork/#add-variable" target="_blank">add the required <code>Variable</code></a></li>
@@ -5221,14 +5221,14 @@ choose-something-hard-to-guess
 <li><abbr title="Application Programming Interface">API</abbr> <code>Key</code>:<code>Application Programming Interface Key</code><ul>
 <li>You create an <abbr title="Application Programming Interface">API</abbr> key from the <em>Apple Developer</em> website</li>
 <li>Doing this provides 3 of your <code><abbr title="a method to securely embed personal information into your fork of LoopWorkspace to enable GitHub to have access required to build Loop">Secrets</abbr></code></li>
-<li>These secrets enable your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account to interface with <em>Apple</em> to create your app</li>
+<li>These secrets enable your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account to interface with <em>Apple</em> to create your app</li>
 </ul>
 </li>
-<li><code>Identifiers</code>: are required to build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code> (these are automatically generated for you) when you run <code>Add Identifiers</code></li>
+<li><code>Identifiers</code>: are required to build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <code><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser Build</code> (these are automatically generated for you) when you run <code>Add Identifiers</code></li>
 <li><a href="https://appstoreconnect.apple.com"><code>App Store Connect</code></a>: a website available for <em>Apple Developer</em>s to review apps build with your <em>Apple Developer</em> account<ul>
 <li>Once you purchase an <em>Apple Developer</em> annual account, you are an <em>Apple Developer</em> and have access to this site</li>
-<li>Most Loopers will not have an App until using the <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code></li>
-<li>The instructions walk you through creating and naming your app: <a href="../prepare-app/#create-loop-app-in-app-store-connect" target="_blank">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in App Store Connect</a></li>
+<li>Most Loopers will not have an App until using the <code><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser Build</code></li>
+<li>The instructions walk you through creating and naming your app: <a href="../prepare-app/#create-loop-app-in-app-store-connect" target="_blank">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></a></li>
 </ul>
 </li>
 </ul>

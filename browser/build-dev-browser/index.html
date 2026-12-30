@@ -4932,37 +4932,37 @@
   <h1>Build Loop dev with Browser</h1>
 
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><strong>This page is only relevant when building the <code>dev</code> (or a feature) <abbr title="version of code within a single repository or workspace repository">branch</abbr> with a browser.</strong></p>
+<p><strong>This page is only relevant when building the <code>dev</code> (or a feature) <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> with a browser.</strong></p>
 <p><strong>For <em>Mac</em>, please see: <a href="../../build/build-dev-mac/">Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <code>dev</code> with <em>Mac</em></a></strong></p>
 <p><strong>No matter the method used to build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>-dev, you are testing development code. Please read this link now before continuing.</strong></p>
 <ul>
-<li><strong><a href="../../version/development/#whats-going-on-in-the-dev-branch">What's going on in the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr></a></strong></li>
+<li><strong><a href="../../version/development/#whats-going-on-in-the-dev-branch">What's going on in the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr></a></strong></li>
 </ul>
 <h2 id="build-development-version">Build Development Version<a class="headerlink" href="#build-development-version" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition warning">
 <p class="admonition-title">For Experienced Builders</p>
-<p>Building the development (<code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>) is not typically used for your first attempt at building the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
+<p>Building the development (<code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>) is not typically used for your first attempt at building the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app.</p>
 <p>The instructions on this page assume you are familiar with building the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using a browser as detailed on <a href="../intro-summary/">Configure to use Browser</a></p>
 <ul>
 <li>You should be following along with zulipchat when using the <code>dev branch</code></li>
 <li>Summary build updates can be found under the <a href="#one-time-changes">One-Time Changes</a> section</li>
 </ul>
 </div>
-<p>You can build any desired <abbr title="version of code within a single repository or workspace repository">branch</abbr> (available at LoopKit/LoopWorkspace) using the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser build method. This section is suitable if you have already built either <code>dev</code> or main <abbr title="version of code within a single repository or workspace repository">branch</abbr> using the <a href="../intro-summary/" target="_blank"><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> First-Time</a> instructions.</p>
-<p>The graphics on this page show the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. If you want a different <abbr title="version of code within a single repository or workspace repository">branch</abbr>, just substitute that <abbr title="version of code within a single repository or workspace repository">branch</abbr> name for <code>dev</code>.</p>
+<p>You can build any desired <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (available at LoopKit/LoopWorkspace) using the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser build method. This section is suitable if you have already built either <code>dev</code> or main <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> using the <a href="../intro-summary/" target="_blank"><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> First-Time</a> instructions.</p>
+<p>The graphics on this page show the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>. If you want a different <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, just substitute that <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name for <code>dev</code>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Overview of what you will do</p>
 <ol>
 <li>Your <code>LoopWorkspace fork</code> must have the <code>branch</code> you want<ul>
 <li>You will either add it or make sure it is up to date</li>
-<li>You cannot just rename your existing <abbr title="version of code within a single repository or workspace repository">branch</abbr> to <code>dev</code> - you must get the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> from LoopKit</li>
+<li>You cannot just rename your existing <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> to <code>dev</code> - you must get the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> from LoopKit</li>
 </ul>
 </li>
 <li>When you select the action <code>4. Build Loop</code> and then click on the <code>Run Workflow</code> dropdown, you must select <code>dev</code> there before clicking the green <code>Run workflow</code> button - see <a href="#build-branch">Build <code>Branch</code></a></li>
 </ol>
 </div>
 <h3 id="check-current-branch">Check Current <code>Branch</code><a class="headerlink" href="#check-current-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Your <code>LoopWorkspace fork</code> is at <code>https://github.com/username/LoopWorkspace</code> where you substitute your actual <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> <code>username</code>. You need to be logged into <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>. Review the graphic below as you go through the steps.</p>
+<p>Your <code>LoopWorkspace fork</code> is at <code>https://github.com/username/LoopWorkspace</code> where you substitute your actual <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> <code>username</code>. You need to be logged into <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em>. Review the graphic below as you go through the steps.</p>
 <ol>
 <li>Click on the <code>branch</code> icon to display the <code>branches</code> as shown in the lower half of the graphic below:<ul>
 <li>If the <code>branch</code> you want is not listed, then continue with Step 2</li>
@@ -4970,15 +4970,15 @@
 </ul>
 </li>
 <li>Click on the <code>New branch</code> button<ul>
-<li>To add the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, go to the <a href="#add-branch">Add <code>Branch</code></a> instructions</li>
-<li>To add a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr>, start with <a href="#feature-branch">Feature <code>Branch</code></a> before continuing with the add <code>branch</code> instructions</li>
+<li>To add the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, go to the <a href="#add-branch">Add <code>Branch</code></a> instructions</li>
+<li>To add a feature <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, start with <a href="#feature-branch">Feature <code>Branch</code></a> before continuing with the add <code>branch</code> instructions</li>
 </ul>
 </li>
 </ol>
 <p align="center"><img alt="steps to add a branch" src="../img/add-branch-01.svg" width="700" /></p>
 <h3 id="feature-branch">Feature <code>Branch</code><a class="headerlink" href="#feature-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>If you're building <code>dev</code>, you can skip ahead to <a href="#add-branch">Add <code>Branch</code></a>.  If you're building a feature <abbr title="version of code within a single repository or workspace repository">branch</abbr>, copy the <abbr title="version of code within a single repository or workspace repository">branch</abbr> name into your paste buffer to minimize typographical errors.</p>
-<p>The box below shows a placeholder name. Use the feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> name announced in zulipchat or listed in the <a href="../../version/development/#table-of-active-branches" target="_blank">Table of Active Branches</a>.</p>
+<p>If you're building <code>dev</code>, you can skip ahead to <a href="#add-branch">Add <code>Branch</code></a>.  If you're building a feature <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, copy the <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name into your paste buffer to minimize typographical errors.</p>
+<p>The box below shows a placeholder name. Use the feature <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name announced in zulipchat or listed in the <a href="../../version/development/#table-of-active-branches" target="_blank">Table of Active Branches</a>.</p>
 <div class="copy highlight"><span class="filename">Example Feature Branch Name</span><pre><span></span><code>feat/example-branch
 </code></pre></div>
 <h3 id="add-branch">Add <code>Branch</code><a class="headerlink" href="#add-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -4986,22 +4986,22 @@
 <ol>
 <li>Click on the drop down menu labeled 1 in the graphic and choose LoopKit/LoopWorkspace as show in the top right graphic</li>
 <li>Click on the drop down menu labeled 2 in the graphic and choose <code>dev</code></li>
-<li>Click on the <code>Branch</code> name box labeled 3 in the graphic and type <code>dev</code> or paste the feature <abbr title="version of code within a single repository or workspace repository">branch</abbr> name from your paste buffer<ul>
-<li>The <abbr title="version of code within a single repository or workspace repository">branch</abbr> name in your <code>fork</code> should always match the <abbr title="version of code within a single repository or workspace repository">branch</abbr> name you are adding - it is best to use a paste buffer (to minimize typographical errors)</li>
+<li>Click on the <code>Branch</code> name box labeled 3 in the graphic and type <code>dev</code> or paste the feature <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name from your paste buffer<ul>
+<li>The <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name in your <code>fork</code> should always match the <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name you are adding - it is best to use a paste buffer (to minimize typographical errors)</li>
 <li>See <a href="#feature-branch">Feature Branch</a> if you need to fill your paste buffer</li>
 </ul>
 </li>
-<li>Review the dialog items to make sure everything is correct and then tap on Create <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
+<li>Review the dialog items to make sure everything is correct and then tap on Create <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr></li>
 </ol>
 <p align="center"><img alt="steps to add a branch continued" src="../img/add-branch-02.svg" width="700" /></p>
 <h3 id="update-branch">Update <code>Branch</code><a class="headerlink" href="#update-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
 <blockquote>
-<p><strong>If you normally build released code, but decided to build the <code>dev branch</code> because you want the features and bug fixes found there, please do not update the <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> for the <code>dev branch</code> without first finding out what has changed since your last build.</strong></p>
+<p><strong>If you normally build released code, but decided to build the <code>dev branch</code> because you want the features and bug fixes found there, please do not update the <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> for the <code>dev branch</code> without first finding out what has changed since your last build.</strong></p>
 </blockquote>
-<p>Tap the <code>Code</code> button (upper left) and ensure this <abbr title="version of code within a single repository or workspace repository">branch</abbr> in your <code>fork</code> is up to date.</p>
+<p>Tap the <code>Code</code> button (upper left) and ensure this <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> in your <code>fork</code> is up to date.</p>
 <ul>
-<li>Select the desired <abbr title="version of code within a single repository or workspace repository">branch</abbr> in the dropdown menu (this graphic shows <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>)</li>
-<li>If the message indicates this <abbr title="version of code within a single repository or workspace repository">branch</abbr> is "behind", tap on the sync <code>fork</code> button and then the Update <abbr title="version of code within a single repository or workspace repository">branch</abbr> button</li>
+<li>Select the desired <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> in the dropdown menu (this graphic shows <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>)</li>
+<li>If the message indicates this <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> is "behind", tap on the sync <code>fork</code> button and then the Update <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> button</li>
 </ul>
 <p align="center"><img alt="message displayed when your fork of LoopWorkspace is behind LoopKit version" src="../img/github-build-check-fork-status.svg" width="700" /></p>
 <h3 id="one-time-changes">One-Time Changes<a class="headerlink" href="#one-time-changes" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5009,7 +5009,7 @@
 <p>No one-time changes are required. This assumes you built main after the release of 3.6.</p>
 <div class="admonition info">
 <p class="admonition-title">Browser Build Changes in the <code>dev</code> Branch</p>
-<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> changes how the build actions work. You do not need to do anything, but you will see these differences from <code>main</code> in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list:</p>
+<p>The <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> changes how the build actions work. You do not need to do anything, but you will see these differences from <code>main</code> in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list:</p>
 <ul>
 <li>There is no automatic build; start <code>4. Build Loop</code> by hand at least once a month; see <a href="#automatic-update-build">Automatic Update &amp; Build</a></li>
 <li>The action named <code>zzz Phasing Out</code> (the <code>build_loop_auto.yml</code> file) is gone; most people never changed it, but if you added customization lines to that file, move them to <code>build_loop.yml</code></li>
@@ -5017,51 +5017,51 @@
 </div>
 <h3 id="build-branch">Build <code>Branch</code><a class="headerlink" href="#build-branch" title="Anchor link to this Header on this Page">&para;</a></h3>
 <blockquote>
-<p><strong>We recommend most users leave their default <abbr title="version of code within a single repository or workspace repository">branch</abbr> as <code>main</code>.</strong></p>
+<p><strong>We recommend most users leave their default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> as <code>main</code>.</strong></p>
 </blockquote>
-<p>If you have one <abbr title="version of code within a single repository or workspace repository">branch</abbr> as default, for example <code>main</code>, and choose to build a different <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is an extra step when you <code>Build Loop</code>. In addition to the normal steps 1, 2 and 3 in the graphic below, you must also do the (optional) step. Select the <code>dev branch</code> in the <code>branch dropdown</code> menu before continuing to step 4 and tapping on the green Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> button.</p>
+<p>If you have one <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> as default, for example <code>main</code>, and choose to build a different <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there is an extra step when you <code>Build Loop</code>. In addition to the normal steps 1, 2 and 3 in the graphic below, you must also do the (optional) step. Select the <code>dev branch</code> in the <code>branch dropdown</code> menu before continuing to step 4 and tapping on the green Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> button.</p>
 <p align="center"><img alt="build loop using github actions" src="../img/action-04-build-loop.svg" width="700" /></p>
 <div class="admonition warning">
 <p class="admonition-title">Building with a Browser Is Not Recommended Right Now</p>
-<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>?</strong> Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead (December 2026).</p>
-<p><strong>Do you already build with a browser?</strong> An action may fail because <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
+<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>?</strong> Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud</a> instead (December 2026).</p>
+<p><strong>Do you already build with a browser?</strong> An action may fail because <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
 </div>
 <h4 id="refresh-do-not-repeat">Refresh, Do Not Repeat<a class="headerlink" href="#refresh-do-not-repeat" title="Anchor link to this Header on this Page">&para;</a></h4>
 <div class="admonition tip">
 <p class="admonition-title">Hit Refresh</p>
-<p>After you tap the green Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> button, <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> can be slow to update.</p>
+<p>After you tap the green Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> button, <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> can be slow to update.</p>
 <ul>
 <li>Refresh the browser if you are unsure if the action started</li>
 <li>Do not start a new action until the first one completes</li>
 </ul>
 </div>
 <h2 id="automatic-update-build">Automatic Update &amp; Build<a class="headerlink" href="#automatic-update-build" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The <a href="../automatic/" target="_blank">Automatic Update &amp; Build</a> features are applied to the default <abbr title="version of code within a single repository or workspace repository">branch</abbr> of your <abbr title="contains project files and each file's revision history">repository</abbr>. Normally this is the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> has no automatic build, so making <code>dev</code> your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> does not get you automatic builds of <code>dev</code>. It also means you no longer get automatic updates of released code.</p>
-<p>Most people should keep <code>main</code> as default and make a considered decision when to launch a manual build of the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>. At that time, it will automatically update to the latest <code>dev</code> <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> unless you have modified your settings with special <code>Variables</code>: <a href="../automatic/#modify-automatic-building" target="_blank">Modify Automatic Building</a>.</p>
-<p>Your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is the <abbr title="version of code within a single repository or workspace repository">branch</abbr> your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> shows first. <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> runs automatic builds only from that <abbr title="version of code within a single repository or workspace repository">branch</abbr>, so it decides which automatic build you get:</p>
+<p>The <a href="../automatic/" target="_blank">Automatic Update &amp; Build</a> features are applied to the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> of your <abbr title="contains project files and each file's revision history">repository</abbr>. Normally this is the <code>main</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>. The <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> has no automatic build, so making <code>dev</code> your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> does not get you automatic builds of <code>dev</code>. It also means you no longer get automatic updates of released code.</p>
+<p>Most people should keep <code>main</code> as default and make a considered decision when to launch a manual build of the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>. At that time, it will automatically update to the latest <code>dev</code> <abbr title="a formal change to files in a repository; each commit has an alphanumeric identifier (SHA-1)">commit</abbr> unless you have modified your settings with special <code>Variables</code>: <a href="../automatic/#modify-automatic-building" target="_blank">Modify Automatic Building</a>.</p>
+<p>Your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> is the <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> shows first. <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> runs automatic builds only from that <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, so it decides which automatic build you get:</p>
 <ul>
-<li><strong>Default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is <code>main</code>:</strong> the schedule in <code>4. Build Loop</code> on <code>main</code> is used, and <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> often disables it; see <a href="../bb-errors/#manual-enable-for-build-action-may-be-required" target="_blank">Manual Enable for Build Action</a></li>
-<li><strong>Default <abbr title="version of code within a single repository or workspace repository">branch</abbr> is <code>dev</code>:</strong> there is no automatic build; <code>dev</code> has no schedule<ul>
-<li>Start <code>4. Build Loop</code> by hand at least once a month; it updates your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> to the latest <code>dev</code> code and builds</li>
+<li><strong>Default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> is <code>main</code>:</strong> the schedule in <code>4. Build Loop</code> on <code>main</code> is used, and <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> often disables it; see <a href="../bb-errors/#manual-enable-for-build-action-may-be-required" target="_blank">Manual Enable for Build Action</a></li>
+<li><strong>Default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> is <code>dev</code>:</strong> there is no automatic build; <code>dev</code> has no schedule<ul>
+<li>Start <code>4. Build Loop</code> by hand at least once a month; it updates your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> to the latest <code>dev</code> code and builds</li>
 <li>See <a href="../automatic/#automatic-build" target="_blank">Automatic Build</a></li>
 </ul>
 </li>
 </ul>
 <h2 id="change-default-branch">Change Default <code>Branch</code><a class="headerlink" href="#change-default-branch" title="Anchor link to this Header on this Page">&para;</a></h2>
 <blockquote>
-<p><strong>We recommend most users leave their default <abbr title="version of code within a single repository or workspace repository">branch</abbr> as <code>main</code>.</strong></p>
+<p><strong>We recommend most users leave their default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> as <code>main</code>.</strong></p>
 </blockquote>
-<p>There can be several reasons why you would change your default <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
+<p>There can be several reasons why you would change your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>.</p>
 <ul>
-<li>It can be convenient to have the <abbr title="version of code within a single repository or workspace repository">branch</abbr> you build most be configured as the default <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
-<li>The <abbr title="version of code within a single repository or workspace repository">branch</abbr> you want to build has a different <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> than your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> (not typical)<ul>
-<li>In this case, you <strong>must</strong> modify the default <abbr title="version of code within a single repository or workspace repository">branch</abbr></li>
-<li>Check the zulipchat conversation about the <abbr title="version of code within a single repository or workspace repository">branch</abbr> you are testing to see if it is necessary to make it default</li>
+<li>It can be convenient to have the <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> you build most be configured as the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr></li>
+<li>The <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> you want to build has a different <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> than your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> (not typical)<ul>
+<li>In this case, you <strong>must</strong> modify the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr></li>
+<li>Check the zulipchat conversation about the <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> you are testing to see if it is necessary to make it default</li>
 </ul>
 </li>
 </ul>
-<p>These are the steps to modify the default <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
-<p>For this example, we show how to change from a default <abbr title="version of code within a single repository or workspace repository">branch</abbr> of <code>main</code> to a default <abbr title="version of code within a single repository or workspace repository">branch</abbr> of <code>dev</code>. Note - only the owner of the <abbr title="contains project files and each file's revision history">repository</abbr> can take this action and they must be logged in. Otherwise the Settings tab does not appear.</p>
+<p>These are the steps to modify the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>.</p>
+<p>For this example, we show how to change from a default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> of <code>main</code> to a default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> of <code>dev</code>. Note - only the owner of the <abbr title="contains project files and each file's revision history">repository</abbr> can take this action and they must be logged in. Otherwise the Settings tab does not appear.</p>
 <p>For the numbered steps below, refer to the graphic found under each group of steps.</p>
 <ol>
 <li>
@@ -5073,13 +5073,13 @@
 <p align="center"><img alt="show default branch" src="../img/gh-settings-branch-01.svg" width="700" /></p>
 </li>
 <li>
-<p>To the right of the default <abbr title="version of code within a single repository or workspace repository">branch</abbr> name there is a pencil and a left-right arrow icon</p>
+<p>To the right of the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name there is a pencil and a left-right arrow icon</p>
 <ul>
 <li>Tap on the left-right arrow icon to bring up the <code>Switch default branch to another branch</code> dialog</li>
 </ul>
 </li>
-<li>Click on the dropdown next to the current default <abbr title="version of code within a single repository or workspace repository">branch</abbr>, in this example, <code>main</code></li>
-<li>Select the desired default <abbr title="version of code within a single repository or workspace repository">branch</abbr>, in this example, <code>dev</code></li>
+<li>Click on the dropdown next to the current default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, in this example, <code>main</code></li>
+<li>Select the desired default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, in this example, <code>dev</code></li>
 <li>
 <p>Click on the <code>Update</code> button</p>
 <p align="center"><img alt="modify default branch" src="../img/gh-settings-branch-02.svg" width="700" /></p>
@@ -5092,28 +5092,28 @@
 <p align="center"><img alt="confirm default branch" src="../img/gh-settings-branch-03.svg" width="400" /></p>
 </li>
 </ol>
-<p>Your default <abbr title="version of code within a single repository or workspace repository">branch</abbr> has been changed.</p>
+<p>Your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> has been changed.</p>
 <h2 id="automatic-update-build_1">Automatic Update &amp; Build<a class="headerlink" href="#automatic-update-build_1" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The automatic update and build features are available for both the released (<code>main</code>) and development (<code>dev</code>) <abbr title="version of code within a single repository or workspace repository">branch</abbr>, but only for your default <abbr title="version of code within a single repository or workspace repository">branch</abbr>. For any other <abbr title="version of code within a single repository or workspace repository">branch</abbr> name set as your default <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is no automatic update available but the automatic build will run monthly.</p>
+<p>The automatic update and build features are available for both the released (<code>main</code>) and development (<code>dev</code>) <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, but only for your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>. For any other <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> name set as your default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there is no automatic update available but the automatic build will run monthly.</p>
 <p>Be sure to read this page: <a href="../automatic/" target="_blank">Automatic Update &amp; Build</a>.</p>
-<h2 id="what-happens-in-testflight">What Happens in <abbr title="a method to distribute apps without direct connection">TestFlight</abbr><a class="headerlink" href="#what-happens-in-testflight" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>As soon as you build one version of the app from the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, that version number (which is higher than the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>) will show up at the top of the available builds in <abbr title="a method to distribute apps without direct connection">TestFlight</abbr>.</p>
-<p>Suppose you then return to using the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> after your excursion to the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>.</p>
+<h2 id="what-happens-in-testflight">What Happens in <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr><a class="headerlink" href="#what-happens-in-testflight" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>As soon as you build one version of the app from the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, that version number (which is higher than the <code>main</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>) will show up at the top of the available builds in <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr>.</p>
+<p>Suppose you then return to using the <code>main</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> after your excursion to the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>.</p>
 <blockquote>
-<p><em>For this example, version 3.6.x is the released version from the <code>main</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> and version 3.7.x is the development version you evaluated.</em></p>
+<p><em>For this example, version 3.6.x is the released version from the <code>main</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> and version 3.7.x is the development version you evaluated.</em></p>
 </blockquote>
-<p>Every time you open <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> on your phone and select the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, it will offer the most recent 3.7.x version to be installed if you just tap <strong>Install</strong>. You might be in a situation where that build is about to expire or you decide you don't want to test this on your looping phone.</p>
+<p>Every time you open <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> on your phone and select the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, it will offer the most recent 3.7.x version to be installed if you just tap <strong>Install</strong>. You might be in a situation where that build is about to expire or you decide you don't want to test this on your looping phone.</p>
 <p>You have your choice:</p>
 <ul>
-<li>You can manually go into <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> on your phone each time <code>main</code> is automatically built, select <strong>Versions &amp; Build Groups</strong>, then choose 3.6.x and install the top listing</li>
-<li>You can log in at: <a href="https://appstoreconnect.apple.com/apps">App Store Connect: Apps</a><ul>
+<li>You can manually go into <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> on your phone each time <code>main</code> is automatically built, select <strong>Versions &amp; Build Groups</strong>, then choose 3.6.x and install the top listing</li>
+<li>You can log in at: <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr>: Apps</a><ul>
 <li>Select your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</li>
-<li>Click on the <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> tab</li>
+<li>Click on the <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> tab</li>
 <li>For each 3.7 build, click on the row for a build<ul>
 <li>Select Expire Build on upper right</li>
 </ul>
 </li>
-<li>This leaves only the released version, 3.6.x for this example, available in <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> on your phone</li>
+<li>This leaves only the released version, 3.6.x for this example, available in <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> on your phone</li>
 </ul>
 </li>
 </ul>

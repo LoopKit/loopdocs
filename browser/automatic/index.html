@@ -5044,20 +5044,20 @@
   <h1>Automatic Update & Build</h1>
 
 <h2 id="automatic-build">Automatic Build<a class="headerlink" href="#automatic-build" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> builds expire after 90 days, so the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app must be built at least that often. Plan to build it by hand once a month.</p>
+<p><em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> builds expire after 90 days, so the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app must be built at least that often. Plan to build it by hand once a month.</p>
 <ul>
-<li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> usually disables the automatic build schedule for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, so expect to build by hand</li>
-<li>Some people still get automatic builds; if you are one of them, see <a href="#scheduled-builds">Scheduled Builds</a> and keep checking <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
+<li><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> usually disables the automatic build schedule for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, so expect to build by hand</li>
+<li>Some people still get automatic builds; if you are one of them, see <a href="#scheduled-builds">Scheduled Builds</a> and keep checking <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em></li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, which will become <a href="../../version/development/#status-for-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>, there is no automatic build at all. You always start <code>4. Build Loop</code> by hand.</p>
+<p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, which will become <a href="../../version/development/#status-for-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>, there is no automatic build at all. You always start <code>4. Build Loop</code> by hand.</p>
 </div>
 <h2 id="manual-action-for-automatic-build">Build Each Month<a class="headerlink" href="#manual-action-for-automatic-build" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition warning">
 <p class="admonition-title">Building with a Browser Is Not Recommended Right Now</p>
-<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>?</strong> Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</a> instead (December 2026).</p>
-<p><strong>Do you already build with a browser?</strong> An action may fail because <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
+<p><strong>New to <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>?</strong> Use <a href="../../build/xcode-cloud/" target="_blank">Build with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud</a> instead (December 2026).</p>
+<p><strong>Do you already build with a browser?</strong> An action may fail because <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> has no Mac free. Try again later; it may take many tries. See <a href="../bb-overview/#github-mac-shortage" target="_blank">Browser Build Is Not Recommended Right Now</a>.</p>
 </div>
 <p>Put a monthly calendar reminder to build, for example on the 15th of each month.</p>
 <h3 id="what-manual-action-is-required">How to Build<a class="headerlink" href="#what-manual-action-is-required" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5067,7 +5067,7 @@
 <li>(2) Select the <code>4. Build Loop</code> <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr> on the left</li>
 <li>(3) If the action shows as disabled, click <code>Enable workflow</code>; otherwise skip this step</li>
 <li>(4) Click <code>Run workflow</code> on the right to see the dropdown<ul>
-<li>If you are building a <abbr title="version of code within a single repository or workspace repository">branch</abbr> other than the default <abbr title="version of code within a single repository or workspace repository">branch</abbr> of your <code>fork</code>, select that <abbr title="version of code within a single repository or workspace repository">branch</abbr> here</li>
+<li>If you are building a <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> other than the default <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> of your <code>fork</code>, select that <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> here</li>
 </ul>
 </li>
 <li>(5) Click the green <code>Run workflow</code> button in the dropdown</li>
@@ -5076,27 +5076,27 @@
 <h3 id="updated-build-features">What the Build Does<a class="headerlink" href="#updated-build-features" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Each time you start <code>4. Build Loop</code>, it:</p>
 <ul>
-<li>updates your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> with any new code for that <abbr title="version of code within a single repository or workspace repository">branch</abbr> from <em>LoopKit</em></li>
-<li>builds the app and uploads it to <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
+<li>updates your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> with any new code for that <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> from <em>LoopKit</em></li>
+<li>builds the app and uploads it to <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em></li>
 </ul>
-<p>You can build any <abbr title="version of code within a single repository or workspace repository">branch</abbr> in your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>.</p>
+<p>You can build any <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> in your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>.</p>
 <h2 id="after-each-build">After Each Build<a class="headerlink" href="#after-each-build" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>After each build, open the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app and check that the new build is there, ready for you to install when you choose.</p>
+<p>After each build, open the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> app and check that the new build is there, ready for you to install when you choose.</p>
 <ul>
-<li>Please <a href="../phone-install/#disable-automatic-install-from-testflight" target="_blank">Disable Automatic Installation from <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></a>; you should be alert any time your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is updated<ul>
+<li>Please <a href="../phone-install/#disable-automatic-install-from-testflight" target="_blank">Disable Automatic Installation from <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em></a>; you should be alert any time your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is updated<ul>
 <li>After you install, check that all settings are maintained and pay attention to make sure the app behavior is nominal</li>
 </ul>
 </li>
-<li>If the new build is not there, look at your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> action; if you get an email saying an action failed, see <a href="../bb-errors/" target="_blank">Errors with Browser</a><ul>
+<li>If the new build is not there, look at your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> action; if you get an email saying an action failed, see <a href="../bb-errors/" target="_blank">Errors with Browser</a><ul>
 <li>The most common reasons are an <em>Apple Developer</em> agreement you have not signed yet, or a missing <code>ENABLE_NUKE_CERTS</code> variable (see <a href="#automatic-certificates">Automatic Certificates</a>)</li>
 </ul>
 </li>
-<li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app starts showing <a href="../../operation/features/notifications/#loop-app-expiration-notification" target="_blank">Notifications</a> when there are fewer than 20 days until your build expires; when you see the warning, install the newest build from <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em></li>
+<li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app starts showing <a href="../../operation/features/notifications/#loop-app-expiration-notification" target="_blank">Notifications</a> when there are fewer than 20 days until your build expires; when you see the warning, install the newest build from <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em></li>
 </ul>
 <h2 id="automatic-certificates">Automatic Certificates<a class="headerlink" href="#automatic-certificates" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Automatic renewal of certificates is included in <code>Loop 3.6.0</code> and newer versions.</p>
 <h3 id="requirements">Requirements<a class="headerlink" href="#requirements" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>You must have the <code>ENABLE_NUKE_CERTS</code> variable set to <code>true</code> for your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> organization, or when using a personal account to build, add it to each <abbr title="contains project files and each file's revision history">repository</abbr>.</p>
+<p>You must have the <code>ENABLE_NUKE_CERTS</code> variable set to <code>true</code> for your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> organization, or when using a personal account to build, add it to each <abbr title="contains project files and each file's revision history">repository</abbr>.</p>
 <ul>
 <li>Refer to <a href="../prepare-fork/#add-variable" target="_blank">Add Variable</a></li>
 </ul>
@@ -5126,7 +5126,7 @@
 <p>You can still run <code>3. Create Certificates</code> by hand.</p>
 <div class="admonition info">
 <p class="admonition-title">Certificates Are Checked Only When Needed</p>
-<p>With v3.14.16 or newer, <code>4. Build Loop</code> checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one Mac from <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> instead of three, so it has a better chance when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is busy. Steps such as <code>Check certificates after a failed build</code> show as skipped in a normal run; that is expected.</p>
+<p>With v3.14.16 or newer, <code>4. Build Loop</code> checks your certificates only when a build fails because of them, then fixes them and builds again. A normal build needs one Mac from <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> instead of three, so it has a better chance when <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> is busy. Steps such as <code>Check certificates after a failed build</code> show as skipped in a normal run; that is expected.</p>
 </div>
 <details class="abstract">
 <summary>Force New Certificates (rarely needed, click to open)</summary>
@@ -5139,15 +5139,15 @@
 </ul>
 </details>
 <h2 id="scheduled-builds">Scheduled Builds<a class="headerlink" href="#scheduled-builds" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>For <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3, <code>4. Build Loop</code> has a weekly schedule, but <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> usually disables it. If your schedule still runs:</p>
+<p>For <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3, <code>4. Build Loop</code> has a weekly schedule, but <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> usually disables it. If your schedule still runs:</p>
 <ul>
-<li>Every Sunday it checks for new code; if there is some, it updates your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> and builds</li>
-<li>On the second Sunday of the month, it builds even without new code, so <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> always has a recent build</li>
-<li>If <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> disables the action, the scheduled run does not happen at all: no build, no warning email and no new entry in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list</li>
+<li>Every Sunday it checks for new code; if there is some, it updates your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> and builds</li>
+<li>On the second Sunday of the month, it builds even without new code, so <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> always has a recent build</li>
+<li>If <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> disables the action, the scheduled run does not happen at all: no build, no warning email and no new entry in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list</li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there is no schedule. Only the <code>SCHEDULED_SYNC</code> variable matters; see <a href="#modify-automatic-building">Modify Automatic Building</a>.</p>
+<p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there is no schedule. Only the <code>SCHEDULED_SYNC</code> variable matters; see <a href="#modify-automatic-building">Modify Automatic Building</a>.</p>
 </div>
 <h3 id="skipped-build">Skipped Build<a class="headerlink" href="#skipped-build" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>When a scheduled run finds no new code and it is not the second Sunday, it does not build. The run is cancelled, so it shows a grey cancelled icon instead of a green check mark, as shown in the graphic below:</p>
@@ -5158,7 +5158,7 @@
 </ul>
 <p align="center"><img alt="clear indication if build was skipped or successful" src="../img/build-skip-or-success.svg" width="300" /></p>
 <h3 id="open-source-app-schedule">Open-Source App Schedule<a class="headerlink" href="#open-source-app-schedule" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>The table below shows the <strong>planned</strong> times for automatic builds of released apps. <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> starts the build action no earlier than the stated time, but it can be delayed when <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is busy.</p>
+<p>The table below shows the <strong>planned</strong> times for automatic builds of released apps. <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> starts the build action no earlier than the stated time, but it can be delayed when <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> is busy.</p>
 <table>
 <thead>
 <tr>
@@ -5170,7 +5170,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><span translate="no"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></span><br><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> typically disables this</td>
+<td style="text-align: left;"><span translate="no"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></span><br><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> typically disables this</td>
 <td style="text-align: center;">&#x2705;</td>
 <td style="text-align: center;">Sunday 07:33</td>
 <td style="text-align: center;">second Sunday, same time</td>
@@ -5200,7 +5200,7 @@
 <td style="text-align: center;">second Sunday, same time</td>
 </tr>
 <tr>
-<td style="text-align: left;"><span translate="no">Trio</span><br><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> might disable this</td>
+<td style="text-align: left;"><span translate="no">Trio</span><br><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> might disable this</td>
 <td style="text-align: center;">&#x2705;</td>
 <td style="text-align: center;">Sunday 06:43</td>
 <td style="text-align: center;">second Sunday, same time</td>
@@ -5227,19 +5227,19 @@
 <p class="admonition-title">Why are the Hour and Minute staggered?</p>
 <ol>
 <li>Only one app should <code>nuke</code> the certificates after the yearly certificate expiry; apps building later that day just create new signing credentials</li>
-<li><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> is busiest at the beginning of each hour</li>
+<li><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> is busiest at the beginning of each hour</li>
 </ol>
 </div>
 <p>If other apps add automatic certificates, please make a pull request to LoopDocs so we can add their times to this table.</p>
 <h3 id="modify-automatic-building">Modify Automatic Building<a class="headerlink" href="#modify-automatic-building" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>You can change what <code>4. Build Loop</code> does with two variables, <code>SCHEDULED_SYNC</code> and <code>SCHEDULED_BUILD</code>. See <a href="#how-to-configure-a-variable">How to configure a variable</a>.</p>
 <ul>
-<li><code>SCHEDULED_SYNC</code> set to <code>false</code>: the build does not update your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> first; it builds your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> as it is<ul>
-<li>Useful if you build the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> and want to choose when to take new code</li>
+<li><code>SCHEDULED_SYNC</code> set to <code>false</code>: the build does not update your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> first; it builds your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> as it is<ul>
+<li>Useful if you build the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr> and want to choose when to take new code</li>
 </ul>
 </li>
 <li><code>SCHEDULED_BUILD</code> set to <code>false</code>: a scheduled run builds only when it finds new code, not on the second Sunday<ul>
-<li><strong>Warning</strong>: if there is no new code for 90 days, your <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> build may expire</li>
+<li><strong>Warning</strong>: if there is no new code for 90 days, your <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> build may expire</li>
 </ul>
 </li>
 </ul>
@@ -5277,7 +5277,7 @@
 <p>A scheduled run that does not build still shows in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list, as cancelled. A build you start by hand always builds; only <code>SCHEDULED_SYNC</code> changes what it does.</p>
 <div class="admonition note">
 <p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
-<p>In the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr>, there are no scheduled runs, so <code>SCHEDULED_BUILD</code> has no effect. Set <code>SCHEDULED_SYNC</code> to <code>false</code> if you do not want a build you start by hand to update your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr> first.</p>
+<p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there are no scheduled runs, so <code>SCHEDULED_BUILD</code> has no effect. Set <code>SCHEDULED_SYNC</code> to <code>false</code> if you do not want a build you start by hand to update your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> first.</p>
 </div>
 <h3 id="how-to-configure-a-variable">How to configure a variable<a class="headerlink" href="#how-to-configure-a-variable" title="Anchor link to this Header on this Page">&para;</a></h3>
 <ol>
@@ -5293,23 +5293,27 @@
 </li>
 </ol>
 <h3 id="disable-automatic-actions"><code>GH_PAT</code> Needs the <code>workflow</code> Permission<a class="headerlink" href="#disable-automatic-actions" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Your <code>GH_PAT</code> (the <code>FastLane Access Token</code>) needs both the <code>repo</code> and the <code>workflow</code> permissions. Without <code>workflow</code>, a build does not update your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>, and scheduled runs do not happen.</p>
+<p>Your <code>GH_PAT</code> (the <code>FastLane Access Token</code>) needs both the <code>repo</code> and the <code>workflow</code> permissions. Without <code>workflow</code>, a build does not update your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>, and scheduled runs do not happen.</p>
 <p>To check it:</p>
 <ol>
 <li>Go to your <a href="https://github.com/settings/tokens">FastLane Access Token</a></li>
 <li>Look for <code>repo</code>, <code>workflow</code> next to the <code>FastLane Access Token</code> link</li>
 <li>If <code>workflow</code> is missing, click on the link, check the <code>workflow</code> box, then scroll down and click the green <code>Update token</code> button</li>
 </ol>
-<p>Use <code>SCHEDULED_SYNC</code> (above) if you want to build without updating your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>; you do not need to remove the <code>workflow</code> permission.</p>
+<p>Use <code>SCHEDULED_SYNC</code> (above) if you want to build without updating your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>; you do not need to remove the <code>workflow</code> permission.</p>
 <h3 id="old-alive-branches">Old <code>alive</code> Branches<a class="headerlink" href="#old-alive-branches" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>The <code>alive branches</code> (<code>alive</code>, <code>alive-dev</code> or <code>alive-main</code>) are no longer used. If you have them, you can delete them.</p>
 <h2 id="stop-building">Stop Building<a class="headerlink" href="#stop-building" title="Anchor link to this Header on this Page">&para;</a></h2>
 <ul>
-<li>If you are taking a break from the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, just do not start <code>4. Build Loop</code><ul>
-<li>If your schedule still runs and you want to stop the build emails, disable the <code>4. Build Loop</code> action: <a href="https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow"><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> Directions to Disable and Enable a Workflow</a></li>
+<li>If you now build with <a href="../../build/xcode-cloud/" target="_blank"><em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud</a>, turn off the <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> build but <strong>keep your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr></strong>, because <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud builds from it<ul>
+<li>In your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr>, open <strong><abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></strong>, then <code>4. Build Loop</code>, tap the <strong>…</strong> menu and choose <strong>Disable <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr></strong></li>
 </ul>
 </li>
-<li>If you are done with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, you can delete the whole <abbr title="contains project files and each file's revision history">repository</abbr>; but be sure about this, because you will need to start over with <a href="../bb-overview/#step-by-step-build-process">Configure to use Browser</a> to build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> again</li>
+<li>If you are taking a break from the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, just do not start <code>4. Build Loop</code><ul>
+<li>If your schedule still runs and you want to stop the build emails, disable the <code>4. Build Loop</code> action: <a href="https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow"><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr> Directions to Disable and Enable a Workflow</a></li>
+</ul>
+</li>
+<li>If you are done with the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, you can delete the whole <abbr title="contains project files and each file's revision history">repository</abbr>; but be sure about this, because you will need to start over with <a href="../bb-overview/#step-by-step-build-process">Configure to use Browser</a> to build the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> again</li>
 </ul>
 
 

@@ -4747,33 +4747,33 @@
 
 <div class="admonition abstract">
 <p class="admonition-title">Progress: Step 6 of 7</p>
-<p><strong>📍 You are here:</strong> Prepare <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Group<br>
+<p><strong>📍 You are here:</strong> Prepare <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> Group<br>
 <strong>⏱️ Time:</strong> 10-15 minutes<br>
-<strong>✅ Goal:</strong> Set up who can install your <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app via <abbr title="a method to distribute apps without direct connection">TestFlight</abbr><br>
+<strong>✅ Goal:</strong> Set up who can install your <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app via <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr><br>
 <strong>📋 Next:</strong> <a href="../build-yml/">Build the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App</a></p>
 </div>
-<h2 id="testflight-overview"><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Overview<a class="headerlink" href="#testflight-overview" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="testflight-overview"><em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Overview<a class="headerlink" href="#testflight-overview" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>There are two parts to this. Step 1 is only done one time. Step 2 is done for each new app.</p>
 <ol>
-<li>A user must be registered under your <a href="#your-app-store-connect-user-list">Your App Store Connect User List</a> before they can be added to a <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> internal test group for any app<ul>
+<li>A user must be registered under your <a href="#your-app-store-connect-user-list">Your <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> User List</a> before they can be added to a <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> internal test group for any app<ul>
 <li>As a developer, you are already included as a user with the Role of Account Holder, Admin</li>
 <li>You can skip this step for yourself and only need it to add another adult to your test group</li>
 </ul>
 </li>
-<li>For each new app, you must also create a <a href="#configure-testflight-group-for-the-app"><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Internal Testing Group</a> for that app<ul>
-<li>You must add yourself to the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Internal Testing Group for each app</li>
+<li>For each new app, you must also create a <a href="#configure-testflight-group-for-the-app"><em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Internal Testing Group</a> for that app<ul>
+<li>You must add yourself to the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Internal Testing Group for each app</li>
 </ul>
 </li>
 </ol>
-<p>Most builders can skip ahead to creating the <a href="#configure-testflight-group-for-the-app"><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Internal Testing Group</a>.</p>
-<h2 id="your-app-store-connect-user-list">Your App Store Connect User List<a class="headerlink" href="#your-app-store-connect-user-list" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>Most builders can skip ahead to creating the <a href="#configure-testflight-group-for-the-app"><em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Internal Testing Group</a>.</p>
+<h2 id="your-app-store-connect-user-list">Your <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> User List<a class="headerlink" href="#your-app-store-connect-user-list" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition tip">
 <p class="admonition-title">Step 1: add user for access for any of your apps</p>
-<p>Before you can select someone for the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Internal Testing group for any app, you must first add them to your App Store Connect User list.</p>
+<p>Before you can select someone for the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Internal Testing group for any app, you must first add them to your <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> User list.</p>
 <p>As a developer, you are already included as a user with the Role of Account Holder, Admin.</p>
 </div>
-<p>You are configuring a private capability for your family using an Internal Testing group. You need the <em>Apple ID</em> email address for each adult installing from your build. When building for a child, you will use an adult's <em>Apple ID</em>, not theirs. See <a href="../phone-install/#testflight-for-a-child"><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for a Child</a>.</p>
-<p>First you need to add the email address(es) to your <em>App Store Connect</em> Access Users list:</p>
+<p>You are configuring a private capability for your family using an Internal Testing group. You need the <em>Apple ID</em> email address for each adult installing from your build. When building for a child, you will use an adult's <em>Apple ID</em>, not theirs. See <a href="../phone-install/#testflight-for-a-child"><em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> for a Child</a>.</p>
+<p>First you need to add the email address(es) to your <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em> Access Users list:</p>
 <ul>
 <li>Open this link: <a href="https://appstoreconnect.apple.com/access/users">Users and Access</a><ul>
 <li>You must provide a role for each person - <code>Customer Support</code> is a good choice</li>
@@ -4782,14 +4782,14 @@
 </li>
 </ul>
 <p align="center"><img alt="add email and role for your users" src="../img/add-users.png" width="700" /></p>
-<h2 id="configure-testflight-group-for-the-app">Configure <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Group for the App<a class="headerlink" href="#configure-testflight-group-for-the-app" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="configure-testflight-group-for-the-app">Configure <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> Group for the App<a class="headerlink" href="#configure-testflight-group-for-the-app" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition tip">
 <p class="admonition-title">Add user for each app</p>
-<p>Once you add a user to have access to your <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> internal test group for an app, you don't need to do it again - it remains available to them across rebuilds and different versions for that app.</p>
+<p>Once you add a user to have access to your <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> internal test group for an app, you don't need to do it again - it remains available to them across rebuilds and different versions for that app.</p>
 </div>
 <ol>
 <li>
-<p>Open this link: <a href="https://appstoreconnect.apple.com/apps">App Store Connect / Apps</a> to view your apps; log in if needed.</p>
+<p>Open this link: <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> / Apps</a> to view your apps; log in if needed.</p>
 <ul>
 <li>Select your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</li>
 <li>Click on the <code>TestFlight</code> tab</li>
@@ -4812,16 +4812,16 @@
 <p>You can add or remove emails to the Internal Test Group as any time</p>
 <ul>
 <li>Click in the box beside each person you want to include</li>
-<li>Each person in this group will get an email each time you update (build again) using the <code><em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> Browser Build</code> method</li>
+<li>Each person in this group will get an email each time you update (build again) using the <code><em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> Browser Build</code> method</li>
 <li>Click <code>Add</code> when you are done</li>
-<li>If building for a minor child, you will send the invitation to yourself or another person because a minor child is not authorized to use <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>: See <a href="../phone-install/#testflight-for-a-child"><abbr title="a method to distribute apps without direct connection">TestFlight</abbr> for a Child</a></li>
+<li>If building for a minor child, you will send the invitation to yourself or another person because a minor child is not authorized to use <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em>: See <a href="../phone-install/#testflight-for-a-child"><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> for a Child</a></li>
 </ul>
 <p align="center"><img alt="select your users for the testing group" src="../img/setup-testflight-03.png" width="700" /></p>
 </li>
 </ol>
 <hr />
 <h2 id="next-step">Next Step<a class="headerlink" href="#next-step" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><abbr title="a method to distribute apps without direct connection">TestFlight</abbr> group configured! Ready to build:</p>
+<p><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> group configured! Ready to build:</p>
 <p><strong>→ <a href="../build-yml/">Step 7: Build the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App</a></strong></p>
 <hr />
 <p><strong>Navigation:</strong> <a href="../prepare-app/">← Back: Prepare App</a> | <a href="../build-yml/">Next: Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> →</a></p>

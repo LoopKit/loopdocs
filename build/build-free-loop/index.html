@@ -4914,20 +4914,20 @@
 <p class="admonition-title">Don't touch that button!</p>
 <p>You will be told exactly where on each screen you should click. Please only click in the designated places.</p>
 </div>
-<p>Follow the directions and compare your <abbr title="program used to build an app">Xcode</abbr> screen to the graphics as you walk through the steps.</p>
+<p>Follow the directions and compare your <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> screen to the graphics as you walk through the steps.</p>
 <p>As shown in the <abbr title="Graphics Interchange Format (GIF) can be used for small animations and low-resolution video clips">GIF</abbr> below:</p>
 <ul>
-<li>Frame 1: This is what the <abbr title="program used to build an app">Xcode</abbr> screen looks the very first time it is opened after a fresh download<ul>
+<li>Frame 1: This is what the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> screen looks the very first time it is opened after a fresh download<ul>
 <li>You need to click on the indicated <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> folder icon two times</li>
 </ul>
 </li>
-<li>Frame 2: After the 2 clicks, the middle pane of the <abbr title="program used to build an app">Xcode</abbr> window should be similar (except you will see LoopWorkspace, not <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>)</li>
+<li>Frame 2: After the 2 clicks, the middle pane of the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> window should be similar (except you will see LoopWorkspace, not <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>)</li>
 </ul>
 <p align="center"><img alt="initial xcode display, click on loop to populate middle pane" src="../img/build-229-01.gif" width="750" /></p>
 <h3 id="select-your-phone">Select Your Phone<a class="headerlink" href="#select-your-phone" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Select your phone in the dropdown in <abbr title="program used to build an app">Xcode</abbr>. Be sure to select your actual phone - not a phone simulator.</p>
+<p>Select your phone in the dropdown in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>. Be sure to select your actual phone - not a phone simulator.</p>
 <ul>
-<li>If this is the <strong>First Time</strong> your phone or watch has been connected to <abbr title="program used to build an app">Xcode</abbr>, you will need to tell the phone and watch to "Trust this Computer".</li>
+<li>If this is the <strong>First Time</strong> your phone or watch has been connected to <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, you will need to tell the phone and watch to "Trust this Computer".</li>
 </ul>
 <p align="center"><img alt="img/your_device.png" src="../img/your_device.png" width="650" /></p>
 <div class="admonition warning">
@@ -4953,7 +4953,7 @@
 <h3 id="select-signing-capabilities-tab">Select Signing &amp; Capabilities Tab<a class="headerlink" href="#select-signing-capabilities-tab" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition question">
 <p class="admonition-title">What does Signing Targets Mean?</p>
-<p>"Signing Targets" in <abbr title="program used to build an app">Xcode</abbr> identifies who built the app. You cannot deploy an app to a phone without signing each target associated with that app.</p>
+<p>"Signing Targets" in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> identifies who built the app. You cannot deploy an app to a phone without signing each target associated with that app.</p>
 </div>
 <p>The graphic below indicates in red the three places you need to click in order to begin signing targets.</p>
 <ul>
@@ -4982,7 +4982,7 @@
 <p>This section is required if you are using the free account.</p>
 <p>Some features of <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> are not available with the Free option, so as you sign, you will need to remove features that are not supported.</p>
 <blockquote>
-<p>These directions are for <abbr title="program used to build an app">Xcode</abbr> 26.2. They may vary based on <abbr title="program used to build an app">Xcode</abbr> version.</p>
+<p>These directions are for <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> 26.2. They may vary based on <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> version.</p>
 </blockquote>
 <ol>
 <li>You must remove unsupported capabilities from 2 targets, this is best done as you sign each target. The items you must delete (using the trashcan) or edit by adjusting checked boxes are listed in order from top to bottom:<ul>
@@ -5010,7 +5010,7 @@
 </ul>
 </li>
 <li>Add the keyword <code>SIRI_DISABLED</code> to the LoopConfigOverride.xcconfig file<ul>
-<li>Click on the filename in the left pane of <abbr title="program used to build an app">Xcode</abbr> and view it in the <abbr title="program used to build an app">Xcode</abbr> editor</li>
+<li>Click on the filename in the left pane of <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> and view it in the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> editor</li>
 <li>Examine the file and find the line that starts with<code>SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited)</code></li>
 <li>Insert the new keyword (separated by a space) anywhere after <code>$(inherited)</code> before the end of the line</li>
 <li>When done, that line should be similar to: <code>SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) EXPERIMENTAL_FEATURES_ENABLED SIMULATORS_ENABLED ALLOW_ALGORITHM_EXPERIMENTS DEBUG_FEATURES_ENABLED SIRI_DISABLED</code></li>
@@ -5024,7 +5024,7 @@
 <li>Carefully follow the bullet list above for what needs to be modified - do not delete too many items</li>
 </ul>
 </li>
-<li>The <abbr title="program used to build an app">Xcode</abbr> error message starts with "Cannot create . . ." with a list of all the attributes not supported.<ul>
+<li>The <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> error message starts with "Cannot create . . ." with a list of all the attributes not supported.<ul>
 <li>Scroll down and click on the little trash can icon next to each unsupported attribute</li>
 <li>Do NOT delete the HealthKit completely - only modify the check boxes if required</li>
 </ul>
@@ -5043,7 +5043,7 @@
 <p>Now that you have signed your app, you will be able to build following these directions: <a href="../build-app/#start-build">Start Build</a>.  If this is your first free build on this phone, you will need to build once, then "Trust the Free Account" and then build a second time. This is only for the first build. Subsequent builds on that phone are already trusted.</p>
 <div class="admonition important">
 <p class="admonition-title">Trust the Free Account</p>
-<p>The first time you build the free app, you will be told <abbr title="program used to build an app">Xcode</abbr> cannot install on the phone because the Free Account name is not trusted.</p>
+<p>The first time you build the free app, you will be told <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> cannot install on the phone because the Free Account name is not trusted.</p>
 <p>The phone will also show a message stating <code>Untrusted Developer</code>.</p>
 <p>Once you see that error message, go into the phone and follow these steps:</p>
 <ul>
@@ -5054,7 +5054,7 @@
 <li>On the next screen, tap on Trust "free developer email address"</li>
 <li>Tap on "Allow"</li>
 </ul>
-<p>Return to <abbr title="program used to build an app">Xcode</abbr> and build again.</p>
+<p>Return to <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> and build again.</p>
 </div>
 <h2 id="switching-from-free-to-paid-memberships">Switching from Free to Paid Memberships<a class="headerlink" href="#switching-from-free-to-paid-memberships" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>You can try a free account first before buying a paid developer account. If you start with a free account, you'll build a <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app (let's call it FreeLoop). When you switch to a paid account, you'll be building a totally new and separate <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app onto your phone (let's call it PaidLoop). </p>

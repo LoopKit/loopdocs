@@ -4869,13 +4869,13 @@
 <li>Navigate to Downloads/BuildLoop and look for your download by name and date</li>
 <li>Open that folder, for example, Downloads/BuildLoop/<abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>-220803-1145, and inside that folder open the LoopWorkspace folder</li>
 <li>Inside the Downloads/BuildLoop/<abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>-220803-1145/LoopWorkspace folder, double-click on LoopWorkspace.xcworkspace (graphic not updated yet)</li>
-<li><abbr title="program used to build an app">Xcode</abbr> automatically opens to that particular download</li>
+<li><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> automatically opens to that particular download</li>
 <li>You can then make the customizations and build to your phone</li>
 </ul>
 <p align="center"><img alt="how to use finder to find the correct download and open xcode" src="../img/finding-loopworkspace.svg" width="750" /></p>
 <div class="admonition tip">
 <p class="admonition-title">Experienced Builders</p>
-<p>Experienced builders will often build a fresh download to a simulator for their phone <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> (not their phone) to ensure download is good and is compatible with <abbr title="operating system for Mac computer">macOS</abbr>, <abbr title="program used to build an app">Xcode</abbr> and phone <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr>. Once the build is successful, they apply their customizations and build again to the simulator. Last step is to build the customized version to their real phone.</p>
+<p>Experienced builders will often build a fresh download to a simulator for their phone <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> (not their phone) to ensure download is good and is compatible with <abbr title="operating system for Mac computer">macOS</abbr>, <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> and phone <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr>. Once the build is successful, they apply their customizations and build again to the simulator. Last step is to build the customized version to their real phone.</p>
 </div>
 <h2 id="instructions-for-finding-the-lines">Instructions for Finding the Lines<a class="headerlink" href="#instructions-for-finding-the-lines" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>For each customization, you are given landmarks to find the correct location in the code when you review <a href="../../version/code-custom-edits/" target="_blank">Version: Custom Edits</a>. You can choose to search using the <code>Key_Phrase</code> or navigate to the file in the folder structure and look for ( <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-l">L</kbd></span> # ) the line number. </p>
@@ -4883,7 +4883,7 @@
 <li>Either <a href="#key_phrase">Key_Phrase</a> or <a href="#module-folder-file">Module, Folder, File</a>
  can be used to find the lines</li>
 <li>Be sure to save the file when you make a change - otherwise the modification does not get built into your app</li>
-<li>Some folder icons show different names in <abbr title="program used to build an app">Xcode</abbr>, see <a href="#folders-and-icons">Folders and Icons</a></li>
+<li>Some folder icons show different names in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, see <a href="#folders-and-icons">Folders and Icons</a></li>
 </ul>
 <h3 id="key_phrase">Key_Phrase<a class="headerlink" href="#key_phrase" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="copy highlight"><span class="filename">Example of a Key_Phrase</span><pre><span></span><code>use the copy button at right, paste into search
@@ -4893,8 +4893,8 @@ Do not paste the result anywhere
 <p>To search using the <code>Key_Phrase</code> (see graphic below for clarification):</p>
 <ul>
 <li>A copy button is available when you hover your mouse in the right-hand side of the block below the title <code>Key_Phrase</code>;  click on it to copy the phrase</li>
-<li>In <abbr title="program used to build an app">Xcode</abbr>, tap the Find menu item and select <code>Find in Workspace</code></li>
-<li>Paste the text into the Find search-box that opens on upper left of <abbr title="program used to build an app">Xcode</abbr> screen and hit enter<ul>
+<li>In <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, tap the Find menu item and select <code>Find in Workspace</code></li>
+<li>Paste the text into the Find search-box that opens on upper left of <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> screen and hit enter<ul>
 <li><strong>If you don't see the phrase in the box, hit backspace - your system copied an extra return</strong></li>
 </ul>
 </li>
@@ -4903,7 +4903,7 @@ Do not paste the result anywhere
 </ul>
 </li>
 <li>The file in which the line is located is reported showing the line in that file containing the <code>Key_Phrase</code></li>
-<li>Click on the one you think is correct and it will display in the main middle window of <abbr title="program used to build an app">Xcode</abbr> with the Keyword highlighted on the line you selected<ul>
+<li>Click on the one you think is correct and it will display in the main middle window of <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> with the Keyword highlighted on the line you selected<ul>
 <li>The <code>Key_Phrase</code> was selected to limit the search to just the relevant line (if possible)</li>
 <li>In some cases, the <code>Key_Phrase</code> gets you close but not exactly on the line where you need to make the modifications - please read carefully</li>
 </ul>
@@ -4918,9 +4918,9 @@ Do not paste the result anywhere
 <li>File: filename.swift, line number(s)</li>
 </ul>
 <h2 id="open-a-terminal-in-loopworkspace-folder">Open a <abbr title="interface for entering commands to the computer">Terminal</abbr> in LoopWorkspace Folder<a class="headerlink" href="#open-a-terminal-in-loopworkspace-folder" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>If you use the <a href="https://www.loopandlearn.org/custom-code"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> and Learn: Customization Select Script</a>, it automatically locates your most recent download, makes the customization you select in that download and then opens <abbr title="program used to build an app">Xcode</abbr> for you.</p>
-<p>But sometimes, you need to find your downloaded code and make your own changes in <abbr title="program used to build an app">Xcode</abbr>. This section tells you how to do this.</p>
-<p>Refer to the graphic below.  The Downloads folder in <abbr title="graphical folder and file display on Mac">Finder</abbr> is highlighted on the upper left. The full path to <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>.xcworkspace is highlighted along the bottom. Double clicking on that file opens <abbr title="program used to build an app">Xcode</abbr>; but to apply customizations, you need to type commands in the terminal.</p>
+<p>If you use the <a href="https://www.loopandlearn.org/custom-code"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> and Learn: Customization Select Script</a>, it automatically locates your most recent download, makes the customization you select in that download and then opens <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> for you.</p>
+<p>But sometimes, you need to find your downloaded code and make your own changes in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>. This section tells you how to do this.</p>
+<p>Refer to the graphic below.  The Downloads folder in <abbr title="graphical folder and file display on Mac">Finder</abbr> is highlighted on the upper left. The full path to <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>.xcworkspace is highlighted along the bottom. Double clicking on that file opens <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>; but to apply customizations, you need to type commands in the terminal.</p>
 <ul>
 <li>Open <abbr title="graphical folder and file display on Mac">Finder</abbr></li>
 <li>Navigate to Downloads/BuildLoop and look for your download by name and date</li>
@@ -4934,7 +4934,7 @@ Do not paste the result anywhere
 <p><code>/Users/marion/Downloads/BuildLoop/Loop-20220803-1145/LoopWorkspace</code></p>
 <p align="center"><img alt="how to use finder to find the correct download and open xcode" src="../img/finding-loopworkspace.svg" width="750" /></p>
 <h2 id="folders-and-icons">Folders and Icons<a class="headerlink" href="#folders-and-icons" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>The folders listed in the code customization steps are the actual directory names as stored on your computer.  However, a shortened name is used for some folders when being displayed as icons in <abbr title="program used to build an app">Xcode</abbr>. Some people prefer to search through the folder icons to find a file instead of using the <code>Find in Workspace</code> feature.</p>
+<p>The folders listed in the code customization steps are the actual directory names as stored on your computer.  However, a shortened name is used for some folders when being displayed as icons in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>. Some people prefer to search through the folder icons to find a file instead of using the <code>Find in Workspace</code> feature.</p>
 <p>These folder icon names are different from the directory names on the computer:</p>
 <table>
 <thead>
@@ -4955,9 +4955,9 @@ Do not paste the result anywhere
 <p>All other icons and directory names match.</p>
 <h2 id="modify-and-save">Modify and Save<a class="headerlink" href="#modify-and-save" title="Anchor link to this Header on this Page">&para;</a></h2>
 <ul>
-<li>Either <code>Key_Phrase</code> or <code>Module, Folder, File</code> method described on <a href="../../version/code-custom-edits/" target="_blank">Version: Custom Edits</a> can be used to find the lines inside <em><abbr title="program used to build an app">Xcode</abbr></em> on your <em>Mac</em></li>
+<li>Either <code>Key_Phrase</code> or <code>Module, Folder, File</code> method described on <a href="../../version/code-custom-edits/" target="_blank">Version: Custom Edits</a> can be used to find the lines inside <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> on your <em>Mac</em></li>
 <li>Be sure to save the file when you make a change - otherwise the modification does not get built into your app</li>
-<li>Some folder icons show different names in <abbr title="program used to build an app">Xcode</abbr>, see <a href="#folders-and-icons">Folders and Icons</a></li>
+<li>Some folder icons show different names in <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, see <a href="#folders-and-icons">Folders and Icons</a></li>
 <li>When done with all the desired edits, plug in your phone and select it<ul>
 <li>Click on the "Play" button to build your customized code</li>
 </ul>

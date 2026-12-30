@@ -4928,7 +4928,7 @@
 <p><strong>📍 You are here:</strong> Prepare App<br>
 <strong>⏱️ Time:</strong> 30-45 minutes<br>
 <strong>✅ Goal:</strong> Configure identifiers at Apple and create your <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app<br>
-<strong>📋 Next:</strong> <a href="../tf-users/">Prepare <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Group</a></p>
+<strong>📋 Next:</strong> <a href="../tf-users/">Prepare <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> Group</a></p>
 </div>
 <h2 id="prepare-the-app">Prepare the App<a class="headerlink" href="#prepare-the-app" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>This page involves working with two different Apple websites. Pay close attention to which site you're on:</p>
@@ -4941,17 +4941,17 @@
 <li>🎨 <strong>Look:</strong> Developer-focused, technical interface</li>
 </ul>
 <hr />
-<p><strong>Site 2: App Store Connect</strong> (appstoreconnect.apple.com)</p>
+<p><strong>Site 2: <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></strong> (appstoreconnect.apple.com)</p>
 <ul>
-<li>📱 <strong>Purpose:</strong> Manage your app listing and <abbr title="a method to distribute apps without direct connection">TestFlight</abbr></li>
+<li>📱 <strong>Purpose:</strong> Manage your app listing and <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></li>
 <li>📍 <strong>You'll do:</strong> Create the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app entry</li>
-<li>🎨 <strong>Look:</strong> App management interface and manage your <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> group</li>
+<li>🎨 <strong>Look:</strong> App management interface and manage your <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> group</li>
 </ul>
 </div>
 <p>After creating the identifiers, you will:</p>
 <ol>
 <li>✅ <a href="#configure-identifiers-for-loop">Configure identifiers</a> at <strong>Apple Developer</strong></li>
-<li>✅ <a href="#create-loop-app-in-app-store-connect">Create the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app</a> at <strong>App Store Connect</strong></li>
+<li>✅ <a href="#create-loop-app-in-app-store-connect">Create the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app</a> at <strong><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></strong></li>
 </ol>
 <div class="admonition important">
 <p class="admonition-title">Ask For Help Early</p>
@@ -4981,12 +4981,12 @@
 <blockquote>
 <p>This should only be needed one time.</p>
 </blockquote>
-<p>Some steps can be skipped if you previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with a <em>Mac</em> using <em><abbr title="program used to build an app">Xcode</abbr></em>.</p>
+<p>Some steps can be skipped if you previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with a <em>Mac</em> using <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em>.</p>
 <p>Please read carefully to avoid confusion.</p>
 <h3 id="create-app-group">Create <code>App Group</code><a class="headerlink" href="#create-app-group" title="Anchor link to this Header on this Page">&para;</a></h3>
 <details class="abstract">
 <summary>Section Summary (click to open/close)</summary>
-<p><a href="#optional-app-group-description-modification"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> If you have already built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app via <abbr title="program used to build an app">Xcode</abbr> using this <em>Apple</em> ID, skip ahead to <a href="#optional-app-group-description-modification">Optional: <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr> Description Modification</a>.</p>
+<p><a href="#optional-app-group-description-modification"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> If you have already built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app via <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> using this <em>Apple</em> ID, skip ahead to <a href="#optional-app-group-description-modification">Optional: <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr> Description Modification</a>.</p>
 <ol>
 <li>Go to <a href="https://developer.apple.com/account/resources/identifiers/applicationGroup/add/">Register an <code>App Group</code></a> on the <em>Apple Developer</em> site.</li>
 <li>For Description, use "<abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr>".</li>
@@ -4995,8 +4995,8 @@
 </ol>
 <p><a href="#add-app-group"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> To skip the detailed instructions, click on <a href="#add-app-group">Add <code>App Group</code></a></p>
 </details>
-<p>The <code>Loop</code> <em><abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr></em> already exists if you previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using <em><abbr title="program used to build an app">Xcode</abbr></em> with this <em>Apple Developer ID</em>. In that case, skip ahead to <a href="#optional-app-group-description-modification">Optional: <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr> Description Modification</a> to update the description.</p>
-<p>If you have never built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="program used to build an app">Xcode</abbr></em> using your <code>TEAMID</code>, you need to create an <em><abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr></em> associated with your <code>TEAMID</code>.</p>
+<p>The <code>Loop</code> <em><abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr></em> already exists if you previously built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> with this <em>Apple Developer ID</em>. In that case, skip ahead to <a href="#optional-app-group-description-modification">Optional: <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr> Description Modification</a> to update the description.</p>
+<p>If you have never built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> using your <code>TEAMID</code>, you need to create an <em><abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr></em> associated with your <code>TEAMID</code>.</p>
 <ol>
 <li>Open this link: <a href="https://developer.apple.com/account/resources/identifiers/applicationGroup/add/">Register an <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr></a> on the <em>Apple Developer</em> site.</li>
 <li>For <strong><code>Description</code></strong>, use <code>Loop App Group</code>.</li>
@@ -5011,7 +5011,7 @@
 <p>If you get an error saying <code>An Application Group with Identifier 'group.com.TEAMID.loopkit.LoopGroup' is not available. Please enter a different string</code>, that means you already have the <code>Loop App Group</code> assigned to your account. Continue with the next section.</p>
 <h4 id="optional-app-group-description-modification">Optional: <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr> Description Modification<a class="headerlink" href="#optional-app-group-description-modification" title="Anchor link to this Header on this Page">&para;</a></h4>
 <blockquote>
-<p>This step is not required, but if you previously built using a Mac with <abbr title="program used to build an app">Xcode</abbr>, it is a good idea to update the Name associated with the Identifier for the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr>. Then what you see on your display will match the directions as you continue.</p>
+<p>This step is not required, but if you previously built using a Mac with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, it is a good idea to update the Name associated with the Identifier for the <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr>. Then what you see on your display will match the directions as you continue.</p>
 </blockquote>
 <details class="tip">
 <summary>Optional Rename Step (click to open/close)</summary>
@@ -5022,12 +5022,12 @@
 <li>In the Description box in the upper left, edit the Description to match the <strong>NAME</strong></li>
 <li>Tap Save in the upper right and confirm the the change for that identifier._</li>
 </ul>
-<p>Notice in the table below that the <abbr title="program used to build an app">Xcode</abbr> version of the <strong>NAME</strong> for the <code>App Group</code> is the same as the <strong>IDENTIFIER</strong> but with the <code>.</code> replaced with a space.</p>
+<p>Notice in the table below that the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> version of the <strong>NAME</strong> for the <code>App Group</code> is the same as the <strong>IDENTIFIER</strong> but with the <code>.</code> replaced with a space.</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: left;">NAME</th>
-<th style="text-align: left;"><abbr title="program used to build an app">Xcode</abbr> version</th>
+<th style="text-align: left;"><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> version</th>
 <th style="text-align: left;">IDENTIFIER</th>
 </tr>
 </thead>
@@ -5043,13 +5043,13 @@
 <h3 id="add-app-group">Add <code>App Group</code><a class="headerlink" href="#add-app-group" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>First, review the <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> and then <a href="#add-app-group-to-identifiers">Add <code>App Group</code> to <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></a>.</p>
 <h3 id="identifiers-for-the-loop-app"><abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> for the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app<a class="headerlink" href="#identifiers-for-the-loop-app" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p><a href="#previous-xcode-builders"><span class="loop-big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> If you ever built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using <em>Mac</em>, skip ahead to <a href="#previous-xcode-builders">Previous <abbr title="program used to build an app">Xcode</abbr> Builders</a>.</p>
+<p><a href="#previous-xcode-builders"><span class="loop-big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> If you ever built the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app using <em>Mac</em>, skip ahead to <a href="#previous-xcode-builders">Previous <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> Builders</a>.</p>
 <h4 id="new-builders">New Builders<a class="headerlink" href="#new-builders" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p>Click this link: <a href="https://developer.apple.com/account/resources/identifiers/list"><code>Certificates, Identifiers &amp; Profiles: Identifiers List</code></a> on the <em>Apple Developer</em> site.</p>
-<p>If you never built using <em><abbr title="program used to build an app">Xcode</abbr></em>, then after the <code>Add <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></code> <em>Action</em>, you will see the six items under <strong><code>NAME</code></strong>, in the <a href="#table-with-name-and-identifier">table</a> below, with the associated <strong><code>IDENTIFIER</code></strong> information. Your <code>Developer ID</code> replaces the <code>TEAMID</code> in the identifier.</p>
+<p>If you never built using <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em>, then after the <code>Add <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></code> <em>Action</em>, you will see the six items under <strong><code>NAME</code></strong>, in the <a href="#table-with-name-and-identifier">table</a> below, with the associated <strong><code>IDENTIFIER</code></strong> information. Your <code>Developer ID</code> replaces the <code>TEAMID</code> in the identifier.</p>
 <p><a href="#table-with-name-and-identifier"><span class="loop-big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> Skip ahead to <a href="#table-with-name-and-identifier">Table with Name and Identifier</a>.</p>
-<h4 id="previous-xcode-builders">Previous <abbr title="program used to build an app">Xcode</abbr> Builders<a class="headerlink" href="#previous-xcode-builders" title="Anchor link to this Header on this Page">&para;</a></h4>
-<p>If you built previously using a Mac with <abbr title="program used to build an app">Xcode</abbr>, you may see the <abbr title="program used to build an app">Xcode</abbr> version in your <strong>NAME</strong> column of the table below.</p>
+<h4 id="previous-xcode-builders">Previous <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> Builders<a class="headerlink" href="#previous-xcode-builders" title="Anchor link to this Header on this Page">&para;</a></h4>
+<p>If you built previously using a Mac with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, you may see the <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> version in your <strong>NAME</strong> column of the table below.</p>
 <ul>
 <li>The name starts with XC and then the <strong>IDENTIFIER</strong> is appended where the <code>.</code> is replaced with a space, the example for <code>Loop</code> is shown in detail</li>
 </ul>
@@ -5072,7 +5072,7 @@
 <thead>
 <tr>
 <th style="text-align: left;">NAME</th>
-<th style="text-align: left;"><abbr title="program used to build an app">Xcode</abbr> version</th>
+<th style="text-align: left;"><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr> version</th>
 <th style="text-align: left;">IDENTIFIER</th>
 </tr>
 </thead>
@@ -5157,7 +5157,7 @@
 <h3 id="add-app-group-to-identifiers">Add <code>App Group</code> to <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr><a class="headerlink" href="#add-app-group-to-identifiers" title="Anchor link to this Header on this Page">&para;</a></h3>
 <details class="abstract">
 <summary>Section Summary (click to open/close)</summary>
-<p>Note 1 - If you previously built with <abbr title="program used to build an app">Xcode</abbr>, the <code>Names</code> listed below may be different, but the <code>Identifiers</code> will match. The Add Identifier Action that you completed above generates 6 identifiers, but only 4 need to be modified as indicated in this step. A table, provided above, lists both <code>Names</code> and <code>Identifiers</code> for all 6 if you are interested.</p>
+<p>Note 1 - If you previously built with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, the <code>Names</code> listed below may be different, but the <code>Identifiers</code> will match. The Add Identifier Action that you completed above generates 6 identifiers, but only 4 need to be modified as indicated in this step. A table, provided above, lists both <code>Names</code> and <code>Identifiers</code> for all 6 if you are interested.</p>
 <p>Note 2 - Depending on your build history, you may find some of the <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> already have your "<abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup">App Group</abbr>" and you are just verifying the status.</p>
 <ol>
 <li>Go to <a href="https://developer.apple.com/account/resources/identifiers/list">Certificates, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> &amp; Profiles</a> on the <em>Apple Developer</em> site.</li>
@@ -5181,10 +5181,10 @@
 </li>
 <li>Remember to do this for each of the 4 identifiers listed in item 2 above.</li>
 </ol>
-<p><a href="#create-loop-app-in-app-store-connect"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> To skip the detailed instructions, click on <a href="#create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in App Store Connect</a></p>
+<p><a href="#create-loop-app-in-app-store-connect"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> To skip the detailed instructions, click on <a href="#create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></a></p>
 </details>
 <p>Click to open the <a href="https://developer.apple.com/account/resources/identifiers/list">Certificates, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> &amp; Profiles: <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> List</a> page. </p>
-<p>Look in the <strong><code>IDENTIFIER</code></strong> column to locate each Identifer. The name in the <strong><code>NAME</code></strong> column may be different if you previously <a href="#previous-xcode-builders">built with a Mac using <abbr title="program used to build an app">Xcode</abbr></a>.</p>
+<p>Look in the <strong><code>IDENTIFIER</code></strong> column to locate each Identifer. The name in the <strong><code>NAME</code></strong> column may be different if you previously <a href="#previous-xcode-builders">built with a Mac using <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></a>.</p>
 <table>
 <thead>
 <tr>
@@ -5226,7 +5226,7 @@
 </ul>
 </li>
 <li>Check the box by <code>Loop App Group</code> that uses your <code>TEAMID</code> in <code>group.com.TEAMID.loopkit.LoopGroup</code><ul>
-<li>Note that if you previously built with <abbr title="program used to build an app">Xcode</abbr>, the name may be different, i.e., <code>XC group com TEAMID loopkit LoopGroup</code></li>
+<li>Note that if you previously built with <abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr>, the name may be different, i.e., <code>XC group com TEAMID loopkit LoopGroup</code></li>
 </ul>
 </li>
 <li>Tap <code>Continue</code></li>
@@ -5246,13 +5246,13 @@
 <hr />
 <h2 id="digital-service-act-compliance">Digital Service Act Compliance<a class="headerlink" href="#digital-service-act-compliance" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition tip">
-<p class="admonition-title">📍 You're now at: <strong>App Store Connect</strong> (appstoreconnect.apple.com)</p>
+<p class="admonition-title">📍 You're now at: <strong><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></strong> (appstoreconnect.apple.com)</p>
 <p>This quick step confirms you're building for personal use, not selling apps.</p>
 </div>
 <p>In order to create an app you need to indicate whether you are a trader or a non-trader. You are a non-trader unless you use the same Developer ID to submit apps for sale.</p>
 <p>Even if the graphic below does not match what you see exactly, it should assist in guiding you through the steps.</p>
 <p>Open this link: <a href="https://appstoreconnect.apple.com/apps"><code>App Store Connect / Apps</code></a>; log in if needed.</p>
-<p>If you do not see the banner, shown in the top of the graphic below, asking you to Complete Compliance Requirements, you can skip ahead to <a href="#create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in App Store Connect</a>.</p>
+<p>If you do not see the banner, shown in the top of the graphic below, asking you to Complete Compliance Requirements, you can skip ahead to <a href="#create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></a>.</p>
 <p>If you do see the banner, follow the numbered steps in the graphic below:</p>
 <ol>
 <li>
@@ -5269,18 +5269,18 @@
 </li>
 </ol>
 <p align="center"><img alt="app store connect digital service act compliance steps" src="../img/not-a-trader.svg" width="800" /></p>
-<p>You do not need to add a bank account or fill out tax forms if you are only using the App Store to get your own app into <abbr title="a method to distribute apps without direct connection">TestFlight</abbr>. You only need to have a paid account with a valid license agreement and have completed this compliance form. Ignore other requests from Apple.</p>
+<p>You do not need to add a bank account or fill out tax forms if you are only using the App Store to get your own app into <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr>. You only need to have a paid account with a valid license agreement and have completed this compliance form. Ignore other requests from Apple.</p>
 <hr />
-<h2 id="create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in App Store Connect<a class="headerlink" href="#create-loop-app-in-app-store-connect" title="Anchor link to this Header on this Page">&para;</a></h2>
+<h2 id="create-loop-app-in-app-store-connect">Create <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> App in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr><a class="headerlink" href="#create-loop-app-in-app-store-connect" title="Anchor link to this Header on this Page">&para;</a></h2>
 <div class="admonition tip">
-<p class="admonition-title">📍 Still at: <strong>App Store Connect</strong> (appstoreconnect.apple.com)</p>
-<p>Now you'll create the actual <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app entry for <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> distribution.</p>
+<p class="admonition-title">📍 Still at: <strong><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></strong> (appstoreconnect.apple.com)</p>
+<p>Now you'll create the actual <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app entry for <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> distribution.</p>
 </div>
 <details class="abstract">
 <summary>Section Summary (click to open/close)</summary>
-<p>If you have created a <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app in App Store Connect before, make sure you <a href="#remove-apple-vision-pro">Remove Apple Vision Pro</a> and then skip ahead to <a href="../tf-users/">Prepare <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Group</a>.</p>
+<p>If you have created a <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> app in <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> before, make sure you <a href="#remove-apple-vision-pro">Remove Apple Vision Pro</a> and then skip ahead to <a href="../tf-users/">Prepare <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> Group</a>.</p>
 <ol>
-<li>Click on the link <a href="https://appstoreconnect.apple.com/apps">apps list</a> to open App Store Connect and click the blue "plus" icon to create a New App.<ul>
+<li>Click on the link <a href="https://appstoreconnect.apple.com/apps">apps list</a> to open <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> and click the blue "plus" icon to create a New App.<ul>
 <li>Select "<abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr>".</li>
 <li>Select a name: this will have to be unique, so you may have to try a few different names here, but it will not be the name you see on your phone, so it's not that important.</li>
 <li>Select your primary language.</li>
@@ -5295,13 +5295,13 @@
 <p><a href="#remove-apple-vision-pro">Remove Apple Vision Pro</a> from the app you just created.</p>
 <p><a href="../certs/#create-certificates"><span class="loop-bigger"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v14l7-7m7-7v14h2V5m-9 0v14l7-7"/></svg></span></span></a> To skip the detailed instructions, click on <a href="../certs/#create-certificates">Create Certificates</a>.</p>
 </details>
-<p>If you have created a <code>Loop app</code> in <em>App Store Connect</em> before, skip ahead to <a href="../certs/#create-certificates">Create Certificates</a>.</p>
+<p>If you have created a <code>Loop app</code> in <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em> before, skip ahead to <a href="../certs/#create-certificates">Create Certificates</a>.</p>
 <p>If you have previously used some kind of remote build, like <code>diawi</code> or <code>TestFlight</code>, you may have your <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> in the <em>App Store</em> but can't see it. Don't worry - there are instructions for this case.</p>
 <ol>
 <li>
 <p>Open this link: <a href="https://appstoreconnect.apple.com/apps"><code>App Store Connect / Apps</code></a> to view your apps; log in if needed.</p>
 <ul>
-<li>If you have never added an app to <em>App Store Connect</em>, you will not see the icons inside the red rectangle and should keep going, although some people report the search icon shows up for them</li>
+<li>If you have never added an app to <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em>, you will not see the icons inside the red rectangle and should keep going, although some people report the search icon shows up for them</li>
 <li>If you have an app that is not shown, you will see a search icon and the <code>All Statuses</code> dropdown. If you get to step 3 and cannot find your <code>com.TEAMID.loopkit.Loop</code> in the <em>Bundle ID</em> dropdown, this means you need to follow <a href="#find-my-loop">Find My <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></a>.</li>
 </ul>
 <p align="center"><img alt="app store connect with deleted apps" src="../img/01-app-store-connect.png" width="600" /></p>
@@ -5324,9 +5324,9 @@
 <li>Enter a name: this will have to be unique<ul>
 <li>You could start with <code>Loop_ABC</code> where <code>ABC</code> are your initials</li>
 <li>If that is already taken, you can add a number, for example, <code>Loop_ABC_123</code></li>
-<li>This name is what you see on the <em>App Store Connect</em> list and in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app</li>
+<li>This name is what you see on the <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em> list and in the <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em> app</li>
 <li>Once installed on your phone, you will see the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app with the standard <code>Loop Logo</code></li>
-<li>You can <a href="../phone-install/#change-the-app-store-connect-name">Change the App Store Connect Name</a> later if you want</li>
+<li>You can <a href="../phone-install/#change-the-app-store-connect-name">Change the <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> Name</a> later if you want</li>
 </ul>
 </li>
 <li>Select your primary language.</li>
@@ -5352,7 +5352,7 @@
 <p>It is now time to edit the availability of your app on Apple Vision Pro. If you skip this step, you will get an annoying email telling you Apple Vision Pro is not supported by your app.</p>
 <ul>
 <li>
-<p>First click to return to the main <a href="https://appstoreconnect.apple.com/apps">App Store Connect</a>. In the message section labeled <strong><abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> Apps on Apple Vision Pro</strong>, click on "Edit Availability", highlighted by the red rectangle in the graphic below.</p>
+<p>First click to return to the main <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></a>. In the message section labeled <strong><abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> Apps on Apple Vision Pro</strong>, click on "Edit Availability", highlighted by the red rectangle in the graphic below.</p>
 <p align="center"><img alt="Edit Availability for Apple Vision Pro" src="../img/apple-vision-pro.png" width="600" /></p>
 </li>
 <li>
@@ -5363,18 +5363,18 @@
 <p align="center"><img alt="remove Availability for Apple Vision Pro" src="../img/remove-apple-vision-pro.png" width="600" /></p>
 </li>
 </ul>
-<p>You are done with this activity and can close the browser tab. It's time to head back to your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account and <a href="../certs/#create-certificates">Create Certificates</a></p>
+<p>You are done with this activity and can close the browser tab. It's time to head back to your <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> account and <a href="../certs/#create-certificates">Create Certificates</a></p>
 <h3 id="find-my-loop">Find My <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr><a class="headerlink" href="#find-my-loop" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This section is for people who were not able to follow the instructions in the last section because <code>com.TEAMID.loopkit.Loop</code>, with <strong><code>TEAMID</code></strong> matching your <code>TEAMID</code>, was not in the dropdown menu for <code>Bundle ID</code>.</p>
 <p>There are two possible reasons:</p>
 <ol>
 <li>You did not complete <a href="#add-app-group-to-identifiers">Add <code>App Group</code> to <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></a> or one of the predecessor steps; review those steps</li>
-<li>Your app is already in <em>App Store Connect</em>, but you cannot see it</li>
+<li>Your app is already in <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em>, but you cannot see it</li>
 </ol>
-<p>You may have no memory of ever setting up <code>Loop</code> in <em>App Store Connect</em>. If you previously used some kind of remote build, like <code>diawi</code>, your <code>Loop</code> may be there as a <em>Removed App</em>.</p>
+<p>You may have no memory of ever setting up <code>Loop</code> in <em><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr></em>. If you previously used some kind of remote build, like <code>diawi</code>, your <code>Loop</code> may be there as a <em>Removed App</em>.</p>
 <ul>
 <li>
-<p>Open this link: <a href="https://appstoreconnect.apple.com/apps">App Store Connect / Apps</a>, look for the <code>All Statuses</code> dropdown indicator, and select <code>Removed Apps</code></p>
+<p>Open this link: <a href="https://appstoreconnect.apple.com/apps"><abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr> / Apps</a>, look for the <code>All Statuses</code> dropdown indicator, and select <code>Removed Apps</code></p>
 <p align="center"><img alt="app store connect with deleted apps" src="../img/01-app-store-connect.png" width="600" /></p>
 </li>
 <li>
@@ -5399,10 +5399,10 @@
 </ul>
 <hr />
 <h2 id="next-step">Next Step<a class="headerlink" href="#next-step" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>App created at App Store Connect! Now set up <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> access:</p>
-<p><strong>→ <a href="../tf-users/">Step 6: Prepare <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Group</a></strong></p>
+<p>App created at <abbr title="Apple's website where you manage the apps you build and the people who can install them">App Store Connect</abbr>! Now set up <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> access:</p>
+<p><strong>→ <a href="../tf-users/">Step 6: Prepare <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> Group</a></strong></p>
 <hr />
-<p><strong>Navigation:</strong> <a href="../identifiers/">← Back: Prepare <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></a> | <a href="../tf-users/">Next: <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Group →</a></p>
+<p><strong>Navigation:</strong> <a href="../identifiers/">← Back: Prepare <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr></a> | <a href="../tf-users/">Next: <abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr> Group →</a></p>
 
 
 
