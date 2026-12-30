@@ -86,7 +86,7 @@ This was added on December 30, 2026, and we have not tested it. You need the new
 1. In App Store Connect, open your *Loop* app, choose **TestFlight**, and make a group for the people who will get the second branch
 1. [Turn on automatic builds](#turn-on-automatic-builds) for the first branch, if they are not on
 1. In your fork at *GitHub*, choose the second branch, tap **Sync fork**, then **Update branch**
-    * If your fork does not have that branch, see [Your Fork Has No Build Script](xcode-cloud-errors.md#your-fork-has-no-build-script){: target="_blank" }
+    * If your fork does not have a `dev` branch, see how to [add the `dev` branch](../browser/build-dev-browser.md#check-current-branch){: target="_blank" }; stop after you tap **Create branch**, and come back here
 1. **On your iPhone**, in Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
 1. Tap **Share**, then **View More** if you see it, scroll all the way to the bottom, and tap **Set Up Loop Builds**
 1. Choose the second branch, and tap **Check**

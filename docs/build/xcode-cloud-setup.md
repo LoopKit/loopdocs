@@ -128,33 +128,9 @@ If you cannot drag the link, click **Copy** in the same part of the guide. Bookm
 
 ## Help with the Steps
 
-Start with the setup guide, the web page you opened from [Never Built *Loop*, or Only with a *Mac*](#never-built-loop) or [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build). This section is extra help for some of its steps. **Do these steps on your iPhone**, unless a step says you can use a computer. You do not need to read it first; come back here if you get stuck.
+Start with the setup guide, the web page you opened from [Never Built *Loop*, or Only with a *Mac*](#never-built-loop) or [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build). This section is extra help for some of its steps. **Do these steps on your iPhone**, unless a step says you can use a computer. You do not need to read it first; come back here if you get stuck. The steps are in the order you do them.
 
 Some steps mention the form. The form opens in Safari when you run the shortcut, and it has buttons such as **Check** and **Start a build**.
-
-### Find Share in Safari
-
-The setup guide asks you to tap Share. In Safari, look at the bottom of the screen for the Share button: a square with an arrow pointing up.
-
-* **If you see it**, tap it
-* **If you do not see it**, it is in a menu, which the setup guide calls the "menu button beside the address":
-    * iOS 27: tap the button with lines, to the left of the address, then **Share**
-    * iOS 26: tap the button with three dots, to the right of the address, then **Share**
-
-![the button to tap in Safari: the Share button if you see it, or the menu button on iOS 27 or iOS 26](img/xcode-cloud-share.png){width="750"}
-{align="center"}
-
-A list opens, but the shortcut is usually not in the part you see first:
-
-1. Tap **View More**, at the lower right
-    * If you do not see it, go to the next step
-1. Scroll all the way to the bottom
-1. Tap **Set Up Loop Builds**, which is often the last item in the list
-
-If it is not there, [add the shortcut](#add-the-shortcut) first.
-
-![the bottom of the Share list, with a red ring around the last item, Set Up Loop Builds](img/xcode-cloud-share-list.png){width="350"}
-{align="center"}
 
 ### Add the Shortcut
 
@@ -164,24 +140,21 @@ These steps add the shortcut to your iPhone, so do all of them on your iPhone. I
 
 After you tap Download in the setup guide, it can look as if nothing happened. The Shortcuts app does not open by itself. The download only saves a file, called **Set Up Loop Builds**, and **you must tap that file**.
 
-First, look in Safari on your iPhone:
-
-1. Tap the menu button beside the address, then **Downloads**
-1. Tap **Set Up Loop Builds**
-
-If you do not see **Downloads** there, use the Files app:
+Use the Files app on your iPhone. These steps do not use the Share button in Safari; you need that later, when you run the shortcut.
 
 1. On your Home Screen, swipe down and type **Files**
 1. Under **Apps**, tap **Files**, the blue folder with the red ring in the picture
     * The one under Settings, with a small gray gear, only opens a settings page
 1. Tap **Browse**, then **Downloads**
-1. Tap **Set Up Loop Builds**
+1. Tap **Set Up Loop Builds**, and the Shortcuts app opens
     * If you downloaded it before, the newest one has a number after the name, such as **Set Up Loop Builds 2**
 
 ![search results with two items called Files, and a red ring marks the one under Apps](img/xcode-cloud-files-app.png){width="300"}
 {align="center"}
 
-The Shortcuts app opens when you tap the file. If the file is not there, tap **Download the shortcut** in the setup guide again, then tap **Download** when Safari asks.
+The setup guide shows another way, with the menu button beside the address in Safari, then **Downloads**. That button can also change the page to a plain version with larger text, called Reader. Nothing is wrong if that happens. Use the Files app instead.
+
+If the file is not there, tap **Download the shortcut** in the setup guide again, then tap **Download** when Safari asks.
 
 #### Enter Your *GitHub* Username
 
@@ -211,6 +184,30 @@ You can turn it off again when you finish, but you need it each time you run the
 #### Run the Shortcut
 
 When the setup guide sends you to App Store Connect, stay on the Apps page in Safari on your iPhone. To run the shortcut, tap **Share**, scroll all the way to the bottom, and tap **Set Up Loop Builds**, as shown in [Find Share in Safari](#find-share-in-safari). Do not open your *Loop* app there.
+
+### Find Share in Safari
+
+You need Share each time you run the shortcut, after you have added it to your iPhone. In Safari, look at the bottom of the screen for the Share button: a square with an arrow pointing up.
+
+* **If you see it**, tap it
+* **If you do not see it**, it is in a menu, which the setup guide calls the "menu button beside the address":
+    * iOS 27: tap the button with lines, to the left of the address, then **Share**
+    * iOS 26: tap the button with three dots, to the right of the address, then **Share**
+
+![the button to tap in Safari: the Share button if you see it, or the menu button on iOS 27 or iOS 26](img/xcode-cloud-share.png){width="750"}
+{align="center"}
+
+A list opens, but the shortcut is usually not in the part you see first:
+
+1. Tap **View More**, at the lower right
+    * If you do not see it, go to the next step
+1. Scroll all the way to the bottom
+1. Tap **Set Up Loop Builds**, which is often the last item in the list
+
+If it is not there, [add the shortcut](#add-the-shortcut) first.
+
+![the bottom of the Share list, with a red ring around the last item, Set Up Loop Builds](img/xcode-cloud-share-list.png){width="350"}
+{align="center"}
 
 ### Connect *GitHub*
 

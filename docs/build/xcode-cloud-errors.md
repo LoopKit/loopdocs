@@ -53,9 +53,8 @@ The form did not find the file it needs in your fork. Look at these in order:
 
 1. Check that your *GitHub* username and the branch are right in the form
 1. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**, because your copy of *Loop* may be too old
-1. If you chose `dev`, check that your fork has a `dev` branch; if you copied only the `main` branch when you made your fork, add `dev`:
-    * In your fork at *GitHub*, open the list of branches and tap **New branch**
-    * Name it `dev`, and choose `LoopKit/LoopWorkspace` and `dev` as the source
+1. If you chose `dev`, check that your fork has a `dev` branch; if you copied only the `main` branch when you made your fork, see how to [add the `dev` branch](../browser/build-dev-browser.md#check-current-branch){: target="_blank" }
+    * Follow the steps with pictures until you tap **Create branch**, then come back here; the rest of that page is for Browser Build
 
 Then [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone.
 
@@ -119,4 +118,4 @@ To check your app, open the *Loop* app, tap Settings and scroll to the bottom. I
 
 ### Your Customizations Are Missing
 
-For now, *Xcode* Cloud uses only customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` are left out. Developers are working to improve this.
+*Xcode* Cloud uses only customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` are left out.
