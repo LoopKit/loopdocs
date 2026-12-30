@@ -13,7 +13,7 @@ You can turn automatic builds on or off at any time, with the form you open with
 
 **Put a reminder in your calendar to install a new build from *TestFlight* onto your phone every month.** Each build still expires after 90 days, and a build in *TestFlight* does not help until it is on your phone.
 
-If *Apple* emails you that a build failed, there is no new version that week. The app on your phone keeps working until it expires.
+If *Apple* emails you that a build failed, there is no new version that week. The app on your phone keeps working until it expires. If the build fails again the next week, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" }, so your app does not expire.
 
 ### Two Settings with the Same Name
 
@@ -26,11 +26,12 @@ Check *TestFlight* on every phone that gets your builds. See [Turn Off Automatic
 
 ### Turn On Automatic Builds
 
-You choose whether automatic builds are on. When you tap **Check**, the form tells you whether they are on or off. If they are off and you want them:
+Automatic builds are normally on after a new setup. If you set up *Xcode* Cloud before the feature was added, they are off until you turn them on. When you tap **Check**, the form tells you which you have. If they are off and you want them:
 
 1. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**
     * You can do this step on your iPhone or on a computer
-    * This is the last time you need to do this
+    * You do not need to do this again while automatic builds are on
+    * If you turn them off, sync your fork before each build
 1. If your shortcut is an old one, [replace it](#replace-an-old-shortcut)
 1. **On your iPhone**, in Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
 1. Tap **Share**, then **View More** if you see it, scroll all the way to the bottom, and tap **Set Up Loop Builds**
@@ -56,7 +57,9 @@ This matters only if you build both `main`, the released version, and `dev`, the
 
 The Sunday build is for the branch you had chosen when you turned on automatic builds. It stays that way, even if you later start a build of the other branch. A build you start by hand uses the latest version of the branch you choose.
 
-To change the branch for the Sunday build:
+You can [move the Sunday build to the other branch](#move-the-sunday-build-to-the-other-branch), or [give each branch its own Sunday build](#give-each-branch-its-own-sunday-build).
+
+#### Move the Sunday Build to the Other Branch
 
 1. If a build is running, let it finish first
 1. **On your iPhone**, in Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
@@ -69,7 +72,29 @@ To change the branch for the Sunday build:
 1. Tap **Turn on automatic updates**
     * The form then says "Automatic updates are on" and names the branch you chose
 
-There is only one Sunday build, so the other branch no longer builds by itself. You can still start a build of either branch by hand.
+The other branch no longer builds by itself. You can still start a build of either branch by hand.
+
+#### Give Each Branch Its Own Sunday Build
+
+Use this if some people get `main` and other people get `dev`. Each branch then has its own Sunday build and its own *TestFlight* groups.
+
+!!! warning "One Phone, One *Loop* App"
+    A phone can have only one *Loop* app. Put each person in a group for `main` or a group for `dev`, not both. If someone gets both, *TestFlight* can change their app to the other version by itself.
+
+This was added on December 30, 2026, and we have not tested it. You need the newest shortcut, so [replace yours](#replace-an-old-shortcut) if you added it on that day or earlier.
+
+1. In App Store Connect, open your *Loop* app, choose **TestFlight**, and make a group for the people who will get the second branch
+1. [Turn on automatic builds](#turn-on-automatic-builds) for the first branch, if they are not on
+1. In your fork at *GitHub*, choose the second branch, tap **Sync fork**, then **Update branch**
+    * If your fork does not have that branch, see [Your Fork Has No Build Script](xcode-cloud-errors.md#your-fork-has-no-build-script){: target="_blank" }
+1. **On your iPhone**, in Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
+1. Tap **Share**, then **View More** if you see it, scroll all the way to the bottom, and tap **Set Up Loop Builds**
+1. Choose the second branch, and tap **Check**
+1. Tap **Set up dev separately**, or **Set up main separately**
+1. Choose the groups that get this branch, then tap the green button
+    * Nothing is created until you tap it
+
+The builds of the first branch stay as they are. To change later who gets a branch, run the shortcut for that branch, tap **Check**, choose the groups, and tap **Save**.
 
 ## Build Again
 
@@ -95,7 +120,7 @@ You do not need to wait for Sunday. Use these steps to get a new version sooner,
 Most people can skip this. If you added yourself or your family under **Internal Testing** in App Store Connect, you have internal testers, and they already get your builds. This section is for people who also have a group under **External Testing**.
 
 !!! warning "This Is Very New"
-    It was added on December 30, 2026, and we do not know yet whether it works for everyone. If it does not work for you, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" } and say what the form told you.
+    It was added on December 30, 2026. One person has tested it successfully. If it does not work for you, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" } and say what the form told you.
 
 *Apple* reviews a build before external testers can get it. Internal testers do not wait for the review.
 
@@ -112,7 +137,7 @@ Most people can skip this. If you added yourself or your family under **Internal
 
 **If you set up *Xcode* Cloud with the current shortcut,** and your external group already has people in it, they are included automatically. The form tells you this when you tap **Check**, before anything is set up.
 
-From then on, external testers are sent every new build. This includes the Sunday builds, and builds of the `dev` branch if you make any. To stop, [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } on your iPhone, tap **Check**, then **Stop sending builds to external testers**.
+From then on, external testers are sent every new build. This includes the Sunday builds. It also includes builds of the `dev` branch if you make any, unless you [gave each branch its own Sunday build](#give-each-branch-its-own-sunday-build). To stop, [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } on your iPhone, tap **Check**, then **Stop sending builds to external testers**.
 
 If other people work with you in your *Apple Developer* account, only those with the role Admin or App Manager can start or change your builds after you turn this on.
 

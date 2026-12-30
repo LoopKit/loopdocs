@@ -248,7 +248,8 @@ When Check shows that everything is ready, finish in the same form on your iPhon
     * If this is your first *Loop* app, the button is called **Create a new app and set up Xcode Cloud**
 1. If you see **Add me to TestFlight**, tap it
     * If *Apple* refuses, the form tells you how to do it by hand
-1. Decide if you want to turn on automatic builds, which the form calls automatic updates; see [Choose Automatic Builds](#choose-automatic-builds)
+1. Decide if you want to keep automatic builds, which the form calls automatic updates; they are normally on after a new setup
+    * See [Choose Automatic Builds](#choose-automatic-builds)
 1. Tap **Start a build**
 
 *Apple* now builds the app.

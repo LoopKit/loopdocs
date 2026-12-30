@@ -36,20 +36,28 @@ On your iPhone, open App Store Connect in Safari and [run the shortcut](xcode-cl
 
 You may see a red message that starts with "Stopped" and ends with "Returned response is null". The long codes in the middle are different for everyone, so they are grey in this picture.
 
-It means the form sent a request to *Apple* and got no answer. A likely reason is a weak or lost internet connection. The message does not mean that something is wrong with your setup or your *Loop* app.
+It means the form sent a request to *Apple* and got no answer. The message does not mean that something is wrong with your setup or your *Loop* app.
 
 If you had tapped **Start a build**, the build may have started anyway, so look before you try again:
 
-1. Make sure your iPhone has a good internet connection
 1. See if your build is on the *Xcode* Cloud page, as shown in [Watch the Build](xcode-cloud-setup.md#watch-the-build){: target="_blank" }
 1. If it is there, let it finish
-1. If it is not there, [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone, tap **Check**, then **Start a build**
+1. If it is not there, reload the App Store Connect page in Safari on your iPhone
+1. [Run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again, tap **Check**, then **Start a build**
 
 You may need to try more than once.
 
 ### Your Fork Has No Build Script
 
-Your copy of *Loop* is too old. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**. Then [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone.
+The form did not find the file it needs in your fork. Look at these in order:
+
+1. Check that your *GitHub* username and the branch are right in the form
+1. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**, because your copy of *Loop* may be too old
+1. If you chose `dev`, check that your fork has a `dev` branch; if you copied only the `main` branch when you made your fork, add `dev`:
+    * In your fork at *GitHub*, open the list of branches and tap **New branch**
+    * Name it `dev`, and choose `LoopKit/LoopWorkspace` and `dev` as the source
+
+Then [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone.
 
 ### Check Cannot Look Up Your Last Build Number
 
