@@ -310,9 +310,9 @@ This release was made directly to `main` with [LoopWorkspace PR 644](https://git
     | Date | # of commits | Summary |
     |:--|:-:|:--|
     | 28 Dec 2026 | 1 | Prepare *Loop* for building with *Xcode* Cloud |
-    | 29 Dec 2026 | 4 | Update Loop: the expiration date for *TestFlight* builds is the build time plus 90 days ([Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775))<br>Update the *Xcode* Cloud build script: optional automatic updates without changing the fork<br>Update `fastlane/testflight.md`: describe automatic updates with *Xcode* Cloud<br>Add `CODEOWNERS`, as in `dev`<br>Bump version to 3.14.17 |
+    | 29 Dec 2026 | 5 | Update Loop: the expiration date for *TestFlight* builds is the build time plus 90 days; fix a crash with iOS 18 when the app is opened after iOS started it in the background ([Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775), [PR 2776](https://github.com/LoopKit/Loop/pull/2776))<br>Update the *Xcode* Cloud build script: optional automatic updates without changing the fork<br>Update `fastlane/testflight.md`: describe automatic updates with *Xcode* Cloud<br>Add `CODEOWNERS`, as in `dev`<br>Bump version to 3.14.17 |
 
-The `dev` branch already had the *Xcode* Cloud changes, from [LoopWorkspace PR 638](https://github.com/LoopKit/LoopWorkspace/pull/638) and [PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641). It does not have the expiration date fix yet.
+The `dev` branch already had the *Xcode* Cloud changes, from [LoopWorkspace PR 638](https://github.com/LoopKit/LoopWorkspace/pull/638) and [PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641). It also had the crash fix, from [Loop PR 2658](https://github.com/LoopKit/Loop/pull/2658). It does not have the expiration date fix yet.
 
 ### Detailed updates from v3.14.15 to v3.14.16
 
