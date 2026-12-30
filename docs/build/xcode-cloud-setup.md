@@ -90,6 +90,42 @@ You will need to sign in to your *Apple* and *GitHub* accounts on the iPhone too
 * On a computer, hold Ctrl (Command on a *Mac*) and press the plus key
 * On an iPad, open the menu beside the address in Safari and tap the larger letter A
 
+### If You Cannot Use the Shortcut
+
+Most people should use the shortcut on their iPhone and can skip this. It is only for people who have built the *Loop* app with Browser Build.
+
+You can do the setup in the web browser on a computer instead. You add a bookmark there, and it opens the same form as the shortcut. **You do not need the shortcut on your iPhone if you do this.** You still need the *TestFlight* app on your iPhone to install the *Loop* app.
+
+The bookmark does less than the shortcut:
+
+* It cannot check that your fork is ready
+* It cannot turn on [automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" }; you need the shortcut on your iPhone for that
+
+**On your computer:**
+
+1. Open your fork at *GitHub*, click **Sync fork**, then **Update branch**
+1. Open [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
+    * The other guide, "Build Loop for the first time", does not have the bookmark
+1. Show the bookmarks bar, a row just below the address at the top of the window
+    * Chrome, Edge or Firefox: press Ctrl-Shift-B, or Shift-Command-B on a *Mac*
+    * Safari: choose **View**, then **Show Favorites Bar**
+    * We tested this with Chrome and Safari on a *Mac*
+1. Near the bottom of the guide, click "No iPhone handy, or the shortcut doesn't work?" to open it
+1. Point at the link **Set Up Loop Builds**, hold the mouse button down, move up to the bookmarks bar, and let go
+    * Do not click the link on this page
+
+    ![the part of the guide with the link Set Up Loop Builds, which you drag to the bookmarks bar](img/xcode-cloud-bookmark-link.png){width="500"}
+    {align="center"}
+
+1. In the same browser, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }, sign in, and stay on that page
+1. Click the bookmark **Set Up Loop Builds**, and the form opens
+    * If you do not see the bookmark, your bookmarks bar is full: click **»** at the right end of the bar
+1. Choose your team, type your *GitHub* username, and make sure the branch is right
+    * The bookmark does not fill in your username for you
+1. Click **Check**, then continue with [Start Your First Build](#start-your-first-build)
+
+If you cannot drag the link, click **Copy** in the same part of the guide. Bookmark any page, then edit the bookmark and replace its address with the text you copied. Do not paste it in the address box at the top of the window, because it does not work there.
+
 ## Help with the Steps
 
 Start with the setup guide, the web page you opened from [Never Built *Loop*, or Only with a *Mac*](#never-built-loop) or [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build). This section is extra help for some of its steps. **Do these steps on your iPhone**, unless a step says you can use a computer. You do not need to read it first; come back here if you get stuck.
