@@ -2503,6 +2503,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#watch-the-build" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Watch the Build
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5013,6 +5024,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#watch-the-build" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Watch the Build
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5232,6 +5254,23 @@
 </ol>
 <p><em>Apple</em> now builds the app. You can close the form.</p>
 <p>If you built with a browser before, go back to the last step of the setup guide and turn off your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build.</p>
+<h3 id="watch-the-build">Watch the Build<a class="headerlink" href="#watch-the-build" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>You do not need to watch the build, but you can see how far it is.</p>
+<div class="admonition tip">
+<p class="admonition-title">You Can Also Use a Computer</p>
+<p>The steps below are for your phone. You can also use a browser on your computer: open <a href="https://appstoreconnect.apple.com/apps" target="_blank">App Store Connect</a> and click <strong><abbr title="program used to build an app">Xcode</abbr> Cloud</strong> at the top of the page.</p>
+</div>
+<p>On your phone:</p>
+<ol>
+<li>In Safari, open <a href="https://appstoreconnect.apple.com/apps" target="_blank">App Store Connect</a><ul>
+<li>Do not open your <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app there</li>
+</ul>
+</li>
+<li>Tap the menu with two bars at the upper left, then <strong><abbr title="program used to build an app">Xcode</abbr> Cloud</strong></li>
+<li>Under your app, you see the newest build and whether it is in progress or has succeeded</li>
+</ol>
+<p align="center"><img alt="the Xcode Cloud page in App Store Connect: a Loop build in progress, and a LoopFollow build that succeeded" src="../img/xcode-cloud-watch-build.png" width="350" /></p>
+<p>If your new build is not there, it has not started. Run the shortcut again, tap <strong>Check</strong>, then <strong>Start a build</strong>.</p>
 <h2 id="install-the-app-with-testflight">Install the App with <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em><a class="headerlink" href="#install-the-app-with-testflight" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> is <em>Apple</em>'s app for installing apps that are not in the App Store. If you do not have it on your phone, get it from the App Store.</p>
 <p>After you tap <strong>Start a build</strong>, a build takes 15 to 40 minutes. Then it appears in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app on your phone. Install it when you are ready.</p>
@@ -5243,7 +5282,7 @@
 <h3 id="turn-off-automatic-updates">Turn Off Automatic Updates<a class="headerlink" href="#turn-off-automatic-updates" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>After you install the app, open its page in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> and turn off <strong>Automatic Updates</strong>. Then a new build is installed only when you choose, not while you are busy or asleep. Do this on every phone that gets your builds.</p>
 <h3 id="the-newest-build-does-not-show">The Newest Build Does Not Show<a class="headerlink" href="#the-newest-build-does-not-show" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>Close the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app and open it again. If you still do not see the newest build, open the app's page in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> and tap <strong>Versions &amp; Build Groups</strong>.</p>
+<p>Quit the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app and restart it. This forces it to refresh, so the new build can appear. If you still do not see the newest build, open the app's page in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> and tap <strong>Versions &amp; Build Groups</strong>.</p>
 <p><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> shows the highest version first. If you change from the <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> back to <code>main</code>, your new build has a lower version, so you find it under <strong>Versions &amp; Build Groups</strong>.</p>
 <h3 id="install-on-a-childs-phone">Install on a Child's Phone<a class="headerlink" href="#install-on-a-childs-phone" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Children cannot use <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> with their own <em>Apple</em> Account. An adult signs in on the child's phone, only under Media &amp; Purchases, and installs the app. Follow the steps in <a href="../../browser/phone-install/#testflight-for-a-child" target="_blank"><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> for a Child</a>; they are the same for <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud.</p>

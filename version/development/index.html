@@ -3838,6 +3838,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#detailed-updates-from-v31416-to-v31417" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed updates from v3.14.16 to v3.14.17
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#detailed-updates-from-v31415-to-v31416" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5272,6 +5283,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#detailed-updates-from-v31416-to-v31417" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed updates from v3.14.16 to v3.14.17
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#detailed-updates-from-v31415-to-v31416" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5597,7 +5619,7 @@
 </ul>
 <p>Please read this entire page before using any version of <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> other than the released code.</p>
 <h2 id="updates-in-dev">Updates in <code>dev</code><a class="headerlink" href="#updates-in-dev" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>This section provides a permanent link for the overview of changes to <code>dev</code> compared to the current release: <a href="../releases/#v31416-highlights" target="_blank"><code>Loop v3.14.16</code></a>.</p>
+<p>This section provides a permanent link for the overview of changes to <code>dev</code> compared to the current release: <a href="../releases/#v31417-highlights" target="_blank"><code>Loop v3.14.17</code></a>.</p>
 <p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is now development code for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4 (v3.17.0 and newer). It is now quite different from <code>main</code>. See <a href="#status-for-dev-branch">Status for <code>dev</code> Branch</a>.</p>
 <p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> is subject to frequent updates. Follow along in zulipchat for information about those updates.</p>
 <ul>
@@ -5631,9 +5653,9 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><code>main</code></td>
-<td style="text-align: left;">3.14.16</td>
-<td style="text-align: left;">27 Dec 2026</td>
-<td style="text-align: left;"><a href="../releases/#v31416-highlights" target="_blank">released code</a><br>Includes Dana support, see <a href="../../pumps/dana/" target="_blank">Dana Pump</a></td>
+<td style="text-align: left;">3.14.17</td>
+<td style="text-align: left;">29 Dec 2026</td>
+<td style="text-align: left;"><a href="../releases/#v31417-highlights" target="_blank">released code</a><br>Includes Dana support, see <a href="../../pumps/dana/" target="_blank">Dana Pump</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>dev</code></td>
@@ -5828,14 +5850,14 @@
 <li>Some new labels</li>
 <li>Some reworked sub-menus with added information or features</li>
 <li><abbr title="Insulet tubeless insulin pump; Loop supports Omnipod 5, DASH and Eros (with RileyLink).  Eros is also known as Classic, UST400, and System.">Omnipod</abbr> 5 Support provided along with Classic and DASH support<ul>
-<li>Released version v3.14.7 or newer (please build the latest v3.14.16 for important updates)</li>
+<li>Released version v3.14.7 or newer (please build v3.14.14 or newer for important updates)</li>
 <li>Starting with development versions v3.14.3</li>
 </ul>
 </li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Update to v3.14.14 or later</p>
-<p>The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.16 as soon as possible. </p>
+<p>The Pod Keep Alive feature was rewritten with various improvements and bug fixes implemented over the last few versions. Please update to v3.14.14 or newer as soon as possible.</p>
 <p>Even if you do not use an iPhone 16/17e model with Atlas DASH Pods, it is still worth updating.</p>
 <p>For those who do use an iPhone 16/17e model with Atlas DASH Pods, you will get better performance with v3.14.14 and should leave the Pod Keep Alive setting at the default value of "When Open".</p>
 </div>
@@ -5936,6 +5958,33 @@
 </tbody>
 </table>
 </details>
+<h3 id="detailed-updates-from-v31416-to-v31417">Detailed updates from v3.14.16 to v3.14.17<a class="headerlink" href="#detailed-updates-from-v31416-to-v31417" title="Anchor link to this Header on this Page">&para;</a></h3>
+<p>This release was made directly to <code>main</code> with <a href="https://github.com/LoopKit/LoopWorkspace/pull/644">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 644</a>. It is the first release that includes building with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud, which was added to <code>main</code> with <a href="https://github.com/LoopKit/LoopWorkspace/pull/639">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 639</a>.</p>
+<details class="abstract">
+<summary>Updates from v3.14.16 to v3.14.17 (click to open)</summary>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Date</th>
+<th style="text-align: center;"># of commits</th>
+<th style="text-align: left;">Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">28 Dec 2026</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Prepare <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> for building with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud</td>
+</tr>
+<tr>
+<td style="text-align: left;">29 Dec 2026</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Update <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr>: show the expiration date in apps built with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud; fix a crash when the app opens (<a href="https://github.com/LoopKit/Loop/pull/2775"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2775</a>, <a href="https://github.com/LoopKit/Loop/pull/2776"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2776</a>)<br>Update the <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud build script: optional automatic updates without changing the <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr><br>Update <code>fastlane/testflight.md</code>: describe automatic updates with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud<br>Add <code>CODEOWNERS</code>, as in <code>dev</code><br>Bump version to 3.14.17</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> already had the <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud changes, from <a href="https://github.com/LoopKit/LoopWorkspace/pull/638">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 638</a> and <a href="https://github.com/LoopKit/LoopWorkspace/pull/641"><abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 641</a>. It also had the crash fix, from <a href="https://github.com/LoopKit/Loop/pull/2658"><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 2658</a>. It does not have the expiration date fix yet.</p>
 <h3 id="detailed-updates-from-v31415-to-v31416">Detailed updates from v3.14.15 to v3.14.16<a class="headerlink" href="#detailed-updates-from-v31415-to-v31416" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This release was made directly to <code>main</code> with <a href="https://github.com/LoopKit/LoopWorkspace/pull/637">LoopWorkspace <abbr title="Pull Request - a formal method to request changes to a repository">PR</abbr> 637</a>. It changes only the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build actions and their instructions.</p>
 <details class="abstract">

@@ -5100,6 +5100,10 @@
 <li><a href="../xcode-cloud-update/#replace-an-old-shortcut" target="_blank">Replace the old shortcut</a></li>
 <li>Run the new shortcut on App Store Connect and tap <strong>Check</strong></li>
 <li>Tap <strong>Send builds to my <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> group</strong> (you only do this once)</li>
+<li>Tap <strong>Start a build</strong><ul>
+<li>Sending builds to your group does not start one</li>
+</ul>
+</li>
 </ol>
 <p>This works for the builds you start from then on. To get a build you already made, <a href="#add-a-build-by-hand">add it by hand</a>.</p>
 <h3 id="add-a-build-by-hand">Add a Build by Hand<a class="headerlink" href="#add-a-build-by-hand" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5127,7 +5131,7 @@
 <p><em>Apple</em> may email you that the build "has one or more issues". You can ignore that email if it is about Macs with Apple silicon and Apple Vision Pro. The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app is not made for those devices, and it works the same on your iPhone.</p>
 <h2 id="problems-with-the-app">Problems with the App<a class="headerlink" href="#problems-with-the-app" title="Anchor link to this Header on this Page">&para;</a></h2>
 <h3 id="the-app-does-not-show-when-it-expires">The App Does Not Show When It Expires<a class="headerlink" href="#the-app-does-not-show-when-it-expires" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>The first apps built with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud do not show when they expire, and do not warn you before they stop working. This should be fixed soon. After the fix is released, <a href="../xcode-cloud-update/#build-again" target="_blank">build again</a> and install the new build.</p>
+<p>This is fixed in v3.14.17. Older versions built with <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud do not show when they expire, and do not warn you before they stop working. If you have one, <a href="../xcode-cloud-update/#build-again" target="_blank">build again</a> and install the new build. The <code>dev</code> <abbr title="version of code within a single repository or workspace repository">branch</abbr> does not have the fix yet.</p>
 <p>To check your app, open the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app, tap Settings and scroll to the bottom. If you do not see <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> Expiration, your app does not have the fix yet. Until it does, look in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app to see how many days are left.</p>
 <h3 id="your-customizations-are-missing">Your Customizations Are Missing<a class="headerlink" href="#your-customizations-are-missing" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>For now, <em><abbr title="program used to build an app">Xcode</abbr></em> Cloud uses only customizations in the <a href="../../browser/edit-browser/#how-to-use-the-patches-folder" target="_blank"><code>patches</code> folder</a> of your <abbr title="a copy of code in a GitHub repository other than the original">fork</abbr>. Those added by editing <code>build_loop.yml</code> are left out. Developers are working to improve this.</p>
