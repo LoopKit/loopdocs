@@ -118,4 +118,4 @@ To check your app, open the *Loop* app, tap Settings and scroll to the bottom. I
 
 ### Your Customizations Are Missing
 
-*Xcode* Cloud uses only customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` are left out.
+*Xcode* Cloud uses only customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` are left out. Developers are working on this.
