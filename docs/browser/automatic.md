@@ -189,6 +189,8 @@ The `alive branches` (`alive`, `alive-dev` or `alive-main`) are no longer used. 
 
 ## Stop Building
 
+* If you now build with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }, turn off the *GitHub* build but **keep your fork**, because *Xcode* Cloud builds from it
+    * In your fork, open **Actions**, then `4. Build Loop`, tap the **…** menu and choose **Disable workflow**
 * If you are taking a break from the *Loop* app, just do not start `4. Build Loop`
     * If your schedule still runs and you want to stop the build emails, disable the `4. Build Loop` action: [GitHub Directions to Disable and Enable a Workflow](https://docs.github.com/en/actions/using-workflows/disabling-and-enabling-a-workflow#disabling-a-workflow)
 * If you are done with the *Loop* app, you can delete the whole repository; but be sure about this, because you will need to start over with [Configure to use Browser](bb-overview.md#step-by-step-build-process) to build the *Loop* app with *GitHub* again
