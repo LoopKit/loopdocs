@@ -7,8 +7,12 @@ The app expires 90 days after it was built, and for now no build starts by itsel
 Build once a month, and when there is a new version:
 
 1. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**
-1. In Safari, open App Store Connect, run the shortcut, tap **Check**, then **Start a build**
+1. In Safari, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
+    * Use this page, not *Apple*'s developer site; the form there has no **Start a build** button
+1. Tap **Share**, then the same shortcut you used before: **Set Up New Loop** or **Set Up Loop Builds**
+    * If you cannot find Share or the shortcut, see [Find Share in Safari](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" }
     * If the shortcut has changed since your last build, [replace the old shortcut](#replace-an-old-shortcut) first
+1. Tap **Check**, then **Start a build**
 1. Wait for the build to appear in the *TestFlight* app
     * If it does not, see [The Build Is Not in TestFlight](xcode-cloud-errors.md#the-build-is-not-in-testflight){: target="_blank" }
     * To see how far it is, see [Watch the Build](xcode-cloud-setup.md#watch-the-build){: target="_blank" }

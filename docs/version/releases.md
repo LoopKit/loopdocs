@@ -37,14 +37,15 @@ This is the first numbered release that includes building with [*Xcode* Cloud](.
 
 *Xcode* Cloud was first added to the released code on 28 December 2026, without a new version number. If you built the released code with *Xcode* Cloud before v3.14.17, your app shows v3.14.16.
 
-The *Loop* app has two changes from v3.14.16: it shows the correct expiration date when you install it with *TestFlight*, and a crash with iOS 18 is fixed.
+The *Loop* app has two changes from v3.14.16: an app built with *Xcode* Cloud now shows when it expires, and an occasional crash when you open the app is fixed.
 
 #### v3.14.17 Highlights
 
-**iPhones with iOS 18**
+**All Users**
 
-* Fixes a crash that could happen when you opened the *Loop* app after iOS had already started it in the background, for example after an update
-    * Opening the app again worked
+* Fixes an occasional crash when you open the *Loop* app
+    * You do not need to build again because of this crash
+    * If it happens with an older version, open the app again until it stays open
 
 **Xcode Cloud Users**
 
@@ -56,7 +57,7 @@ The *Loop* app has two changes from v3.14.16: it shows the correct expiration da
 **Browser Build Users**
 
 * If your app expires soon, use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }; building with a browser is not recommended right now
-* Otherwise, you do not need to build again yet, unless the iOS 18 crash happens to you
+* Otherwise, you do not need to build again yet
 
 #### v3.14.17 PRs Included
 
@@ -66,8 +67,8 @@ The *Loop* app has two changes from v3.14.16: it shows the correct expiration da
 
     | Area | PR | Change |
     |:--|:--|:--|
-    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | For *TestFlight* builds, the expiration date is the build time plus 90 days<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
-    | Loop app | [Loop PR 2776](https://github.com/LoopKit/Loop/pull/2776) | Register the log export task while the app starts, fixing a crash with iOS 18<br>Adapted from [Loop PR 2658](https://github.com/LoopKit/Loop/pull/2658) |
+    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | Show the expiration date in apps built with *Xcode* Cloud; it is the build time plus 90 days<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
+    | Loop app | [Loop PR 2776](https://github.com/LoopKit/Loop/pull/2776) | Register the log export task once, while the app starts; registering it late or twice could crash the app<br>Adapted from [Loop PR 2658](https://github.com/LoopKit/Loop/pull/2658) |
     | Xcode Cloud | [LoopWorkspace PR 639](https://github.com/LoopKit/LoopWorkspace/pull/639) | Prepare *Loop* for building with *Xcode* Cloud |
     | Xcode Cloud | [LoopWorkspace PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641) | Optional automatic updates: when `LOOP_AUTO_UPDATE` is `1`, each build adds the newest code without changing the fork; first made in the `dev` branch |
 
