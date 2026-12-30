@@ -6,7 +6,18 @@ Find your problem below. If it is not here, or the answer does not help, [ask fo
 
 ### The Shortcut Is Not in the Share List
 
-Tap **View More** if you see it, and scroll to the bottom. If the shortcut is not there, it has not been added yet. See [Add the Shortcut](xcode-cloud-setup.md#add-the-shortcut){: target="_blank" }.
+In Safari on your iPhone, tap **View More** if you see it, and scroll to the bottom. If the shortcut is not there, it has not been added yet. See [Add the Shortcut](xcode-cloud-setup.md#add-the-shortcut){: target="_blank" }.
+
+### Could Not Run "Run JavaScript on Web Page"
+
+![the message: this shortcut cannot be run because this action is a scripting action](img/xcode-cloud-scripts-error.png){width="450"}
+{align="center"}
+
+One setting on your iPhone is still off. Open the Settings app and tap **Apps**, then **Shortcuts**, then **Advanced**. Turn on **Allow Running Scripts**, then [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again. See [Allow Running Scripts](xcode-cloud-setup.md#allow-running-scripts){: target="_blank" }.
+
+### This Shortcut Works Only from Safari
+
+You started the shortcut from the Shortcuts app instead of from Safari. Nothing is wrong. Tap **OK**, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" } in Safari on your iPhone, and run the shortcut from the Share list. See [Find Share in Safari](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" }.
 
 ### The Form Does Not Match the Guide
 
@@ -16,15 +27,33 @@ You may have an old shortcut. See [Replace an Old Shortcut](xcode-cloud-update.m
 
 ### The Form Is Gone
 
-Run the shortcut again on App Store Connect. If you had already connected *GitHub*, it stays connected.
+On your iPhone, open App Store Connect in Safari and [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again. If you had already connected *GitHub*, it stays connected.
+
+### Stopped: Returned Response Is Null
+
+![the form with a red message that starts with Stopped and ends with Returned response is null](img/xcode-cloud-no-answer.png){width="350"}
+{align="center"}
+
+You may see a red message that starts with "Stopped" and ends with "Returned response is null". The long codes in the middle are different for everyone, so they are grey in this picture.
+
+It means the form sent a request to *Apple* and got no answer. A likely reason is a weak or lost internet connection. The message does not mean that something is wrong with your setup or your *Loop* app.
+
+If you had tapped **Start a build**, the build may have started anyway, so look before you try again:
+
+1. Make sure your iPhone has a good internet connection
+1. See if your build is on the *Xcode* Cloud page, as shown in [Watch the Build](xcode-cloud-setup.md#watch-the-build){: target="_blank" }
+1. If it is there, let it finish
+1. If it is not there, [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone, tap **Check**, then **Start a build**
+
+You may need to try more than once.
 
 ### Your Fork Has No Build Script
 
-Your copy of *Loop* is too old. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**. Then run the shortcut again.
+Your copy of *Loop* is too old. In your fork at *GitHub*, tap **Sync fork**, then **Update branch**. Then [run the shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } again on your iPhone.
 
-### Check Cannot Look Something Up
+### Check Cannot Look Up Your Last Build Number
 
-Tap **Check** again before you type a number yourself.
+The form may ask you to type the highest build number shown in *TestFlight*. Tap **Check** again first, because it may find the number the second time. If it asks again, open the *Loop* app's page in *TestFlight*, find the highest number in parentheses after the version, and type that number. If there is no build yet, type 0.
 
 ## Problems with the Build
 
@@ -37,7 +66,7 @@ A build takes 15 to 40 minutes, so wait that long first.
 **Did you download the shortcut a while ago?** You may have an old one. Shortcuts downloaded before December 29, 2026 did not send builds to your *TestFlight* group.
 
 1. [Replace the old shortcut](xcode-cloud-update.md#replace-an-old-shortcut){: target="_blank" }
-1. Run the new shortcut on App Store Connect and tap **Check**
+1. **On your iPhone**, open App Store Connect in Safari, [run the new shortcut](xcode-cloud-setup.md#find-share-in-safari){: target="_blank" } and tap **Check**
 1. Tap **Send builds to my TestFlight group** (you only do this once)
 1. Tap **Start a build**
     * Sending builds to your group does not start one
@@ -62,11 +91,11 @@ After a few minutes, the build is in the *TestFlight* app on your phone.
 
 ### The Build Failed Because of a Customization
 
-If a file in the `patches` folder of your fork does not fit the version you are building, the build stops. Remove that file from the folder, or replace it with one for this version, and build again.
+This can happen only if you added customizations to your *Loop* app. If a file in the `patches` folder of your fork does not fit the version you are building, the build stops. Remove that file from the folder, or replace it with one for this version, and build again.
 
 ### *TestFlight* Refuses the Build Number
 
-This can happen if you build with *Xcode* Cloud and with a browser. Two builds can get the same number, and *TestFlight* refuses the second one. Use only one method. The last step in the [setup guide](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" } tells you how to turn off the *GitHub* build.
+This can happen if you build with *Xcode* Cloud and with a browser. Two builds can get the same number, and *TestFlight* refuses the second one. Use only one method. To turn off the *GitHub* build, see [Stop Building](../browser/automatic.md#stop-building){: target="_blank" }.
 
 ### *Apple* Says the Build Has Issues
 
@@ -76,7 +105,7 @@ This can happen if you build with *Xcode* Cloud and with a browser. Two builds c
 
 ### The App Does Not Show When It Expires
 
-This is fixed in v3.14.17. Older versions built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. If you have one, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build. The `dev` branch does not have the fix yet.
+This is fixed in v3.14.17. Older versions built with *Xcode* Cloud do not show when they expire, and do not warn you before they stop working. If you have one, [build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build from *TestFlight* onto your phone. The `dev` branch does not have the fix yet.
 
 To check your app, open the *Loop* app, tap Settings and scroll to the bottom. If you do not see TestFlight Expiration, your app does not have the fix yet. Until it does, look in the *TestFlight* app to see how many days are left.
 

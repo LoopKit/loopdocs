@@ -4,16 +4,35 @@ Before you start, read [Know This Before You Start](xcode-cloud.md#know-this-bef
 
 ## Choose Your Guide
 
-The steps to set up *Xcode* Cloud are on a separate web page, called the setup guide. You open it on your iPhone and follow it from top to bottom. There are two setup guides, and each one has its own shortcut, a small tool that runs on your iPhone and does much of the work. Use the guide that fits you:
+The steps to set up *Xcode* Cloud are on a separate web page, called the setup guide. You open it on your iPhone and follow it from top to bottom. There are two setup guides. Both use the same shortcut, a small tool that runs on your iPhone and does much of the work. Use the guide that fits you:
 
-* [Never Built *Loop*](#never-built-loop)
+* [Never Built *Loop*, or Only with a *Mac*](#never-built-loop)
 * [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build)
+
+??? question "What Is the Difference Between the Two Guides? (click to open/close)"
+    Both guides use the same shortcut. The first-time guide has you run it twice, on two different *Apple* websites. What the shortcut does depends on where you run it:
+
+    | Where you run the shortcut | What it does | Which guide |
+    |---|---|---|
+    | *Apple*'s developer site | Prepares your *Apple* account for the *Loop* app | First-time guide only |
+    | App Store Connect | Sets up *Xcode* Cloud and starts builds | Both guides |
+
+    If you built the *Loop* app with Browser Build, your *Apple* account is already prepared, so you run the shortcut only on App Store Connect.
+
+    The first-time guide also has you make your fork. If you already made it, you still need to run the shortcut on both websites.
+
+You need a setup guide only once. After that, it does not matter which one you used: you [build again](xcode-cloud-update.md#build-again){: target="_blank" } the same way, with the shortcut you already have.
 
 Keep this page open while you follow the setup guide. [Help with the Steps](#help-with-the-steps) covers the places where testers got stuck. If something goes wrong, see [Errors with *Xcode* Cloud](xcode-cloud-errors.md){: target="_blank" }.
 
-### Never Built *Loop*
+### Never Built *Loop*, or Only with a *Mac* {#never-built-loop}
 
-This is for you if you have never built the *Loop* app, or you do not have a `LoopWorkspace` fork at *GitHub*. A fork is your own copy of the *Loop* code.
+This is for you if:
+
+* You have never built the *Loop* app, or
+* You have built it only with a *Mac*, and it is not in your *TestFlight* app
+
+The setup guide is called "Build Loop for the first time". It is also right for *Mac* builders, because it finds what you already have at *Apple* and adds only what is missing.
 
 1. Get a paid [*Apple Developer* account](../intro/apple-developer.md){: target="_blank" }; *Apple* can take a few days to approve it
 1. Get a free [*GitHub* account](../browser/secrets.md#new-github-account){: target="_blank" }
@@ -25,7 +44,7 @@ This is for you if you have never built the *Loop* app, or you do not have a `Lo
 
 ### Have Built *Loop* with Browser Build
 
-This is for you if you have a `LoopWorkspace` fork in your *GitHub* account.
+This is for you if you have a `LoopWorkspace` fork in your *GitHub* account and the *Loop* app is in your *TestFlight* app. A fork is your own copy of the *Loop* code.
 
 1. In the *TestFlight* app, open your *Loop* app and turn off **Automatic Updates**
     * Do this on every phone that gets your builds
@@ -37,21 +56,43 @@ This is for you if you have a `LoopWorkspace` fork in your *GitHub* account.
 
 ### Use a Larger Screen
 
-Is the text on your iPhone hard to read? Open your setup guide on an iPad or a computer too, and read the steps there:
+Is the text on your iPhone hard to read? You can do the first steps on a computer or an iPad. **Everything that uses the shortcut must be done on your iPhone.**
 
-* Never built *Loop*: [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
-* Have built *Loop* with Browser Build: [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
+| Step | Where |
+|---|---|
+| Get your *Apple Developer* and *GitHub* accounts | Computer, iPad or iPhone |
+| Make your fork, or update the one you have | Computer, iPad or iPhone |
+| Add the shortcut and run it | **iPhone only** |
+| Fill in the form that the shortcut opens | **iPhone only** |
+| Install the app from *TestFlight* | **iPhone only** |
 
-**Read on the larger screen, but do the steps on your iPhone.** Open every link and tap every button in Safari on your iPhone.
+#### On the Larger Screen
 
-* To make the text larger on a computer, hold Ctrl (Command on a *Mac*) and press the plus key
-* To make the text larger on an iPad, open the menu beside the address in Safari and tap the larger letter A
+1. Get a paid [*Apple Developer* account](../intro/apple-developer.md){: target="_blank" }, if you do not have one
+1. Get a free [*GitHub* account](../browser/secrets.md#new-github-account){: target="_blank" }, if you do not have one
+    * Follow only that section, then come back here
+1. Make your fork, or update the one you have:
+    * **If you do not have a fork**, sign in to *GitHub*, open [Create a new fork](https://github.com/LoopKit/LoopWorkspace/fork){: target="_blank" }, leave the name as `LoopWorkspace`, and click **Create fork**
+    * **If you have a fork**, open it at *GitHub*, click **Sync fork**, then **Update branch**
 
-If you have built the *Loop* app with Browser Build, you can also do the setup on a computer. At the bottom of [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }, open "No iPhone handy, or the shortcut doesn't work?". Use the shortcut on your iPhone if you can, because it checks that your fork is ready.
+#### On Your iPhone
+
+Open the setup guide that fits you in Safari on your iPhone, and continue with the step called "Add the shortcut":
+
+* **Never built *Loop*, or only with a *Mac*:** [Build Loop for the first time](https://loopkit.github.io/xcode-cloud-setup/new/){: target="_blank" }
+    * You need this guide even if you already made your fork, because it has you run the shortcut twice: first on *Apple*'s developer site to prepare your account, then on App Store Connect
+* **Have built *Loop* with Browser Build:** [Build Loop with Xcode Cloud](https://loopkit.github.io/xcode-cloud-setup/){: target="_blank" }
+
+You will need to sign in to your *Apple* and *GitHub* accounts on the iPhone too. You can keep the same guide open on the larger screen, and read each step there before you do it on your iPhone.
+
+#### Make the Text Larger
+
+* On a computer, hold Ctrl (Command on a *Mac*) and press the plus key
+* On an iPad, open the menu beside the address in Safari and tap the larger letter A
 
 ## Help with the Steps
 
-Start with the setup guide, the web page you opened from [Never Built *Loop*](#never-built-loop) or [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build). This section is extra help for some of its steps. You do not need to read it first; come back here if you get stuck.
+Start with the setup guide, the web page you opened from [Never Built *Loop*, or Only with a *Mac*](#never-built-loop) or [Have Built *Loop* with Browser Build](#have-built-loop-with-browser-build). This section is extra help for some of its steps. **Do these steps on your iPhone**, unless a step says you can use a computer. You do not need to read it first; come back here if you get stuck.
 
 Some steps mention the form. The form opens in Safari when you run the shortcut, and it has buttons such as **Check** and **Start a build**.
 
@@ -67,15 +108,73 @@ The setup guide asks you to tap Share. In Safari, look at the bottom of the scre
 ![the button to tap in Safari: the Share button if you see it, or the menu button on iOS 27 or iOS 26](img/xcode-cloud-share.png){width="750"}
 {align="center"}
 
-A list opens. Tap **Set Up New Loop** or **Set Up Loop Builds**. If you do not see it, tap **View More** and scroll to the bottom. If it is still not there, [add the shortcut](#add-the-shortcut) first.
+A list opens, but the shortcut is usually not in the part you see first:
+
+1. Tap **View More**, at the lower right
+    * If you do not see it, go to the next step
+1. Scroll all the way to the bottom
+1. Tap **Set Up Loop Builds**, which is often the last item in the list
+
+If it is not there, [add the shortcut](#add-the-shortcut) first.
+
+![the bottom of the Share list, with a red ring around the last item, Set Up Loop Builds](img/xcode-cloud-share-list.png){width="350"}
+{align="center"}
 
 ### Add the Shortcut
 
-After you tap Download in the setup guide, it can look as if nothing happened. You do not need to tap it again. Open the Files app, then Downloads, and tap the file. It is called **Set Up New Loop** or **Set Up Loop Builds**.
+These steps add the shortcut to your iPhone, so do all of them on your iPhone. If you already have an older one, [delete it first](xcode-cloud-update.md#replace-an-old-shortcut){: target="_blank" }.
 
-After you tap Add Shortcut, you may see a list of actions. Tap **Done** and do not change anything.
+#### Find the Downloaded File
 
-When the setup guide sends you to App Store Connect, stay on the Apps page while you run the shortcut. Do not open your *Loop* app there.
+After you tap Download in the setup guide, it can look as if nothing happened. The Shortcuts app does not open by itself. The download only saves a file, called **Set Up Loop Builds**, and **you must tap that file**.
+
+First, look in Safari on your iPhone:
+
+1. Tap the menu button beside the address, then **Downloads**
+1. Tap **Set Up Loop Builds**
+
+If you do not see **Downloads** there, use the Files app:
+
+1. On your Home Screen, swipe down and type **Files**
+1. Under **Apps**, tap **Files**, the blue folder with the red ring in the picture
+    * The one under Settings, with a small gray gear, only opens a settings page
+1. Tap **Browse**, then **Downloads**
+1. Tap **Set Up Loop Builds**
+    * If you downloaded it before, the newest one has a number after the name, such as **Set Up Loop Builds 2**
+
+![search results with two items called Files, and a red ring marks the one under Apps](img/xcode-cloud-files-app.png){width="300"}
+{align="center"}
+
+The Shortcuts app opens when you tap the file. If the file is not there, tap **Download the shortcut** in the setup guide again, then tap **Download** when Safari asks.
+
+#### Enter Your *GitHub* Username
+
+Tap **Set Up Shortcut** and type your *GitHub* username. The keyboard covers the next button, so **tap the X above the keyboard**. The X only closes the keyboard. It does not cancel, and it does not erase the name you typed. Then tap **Add Shortcut**.
+
+![the username is typed, and a red ring marks the X above the keyboard](img/xcode-cloud-username.png){width="300"}
+{align="center"}
+
+#### Do Not Tap the Play Button
+
+After you tap Add Shortcut, you may see the shortcut with a large play button. Do not tap it, because the shortcut works only from the Share list in Safari. If you did tap it, nothing is wrong: tap **OK** and continue with the setup guide.
+
+If you see a list of actions instead, tap **Done** and do not change anything.
+
+#### Allow Running Scripts
+
+This step is easy to miss. Your iPhone blocks the shortcut until you allow it. You do this in the iPhone Settings app, not in the *Loop* app.
+
+1. **On your iPhone**, open the Settings app and tap **Apps**, then **Shortcuts**, then **Advanced**
+1. Turn on **Allow Running Scripts**
+
+![the Advanced screen with Allow Running Scripts turned on](img/xcode-cloud-allow-scripts.png){width="350"}
+{align="center"}
+
+You can turn it off again when you finish, but you need it each time you run the shortcut.
+
+#### Run the Shortcut
+
+When the setup guide sends you to App Store Connect, stay on the Apps page in Safari on your iPhone. To run the shortcut, tap **Share**, scroll all the way to the bottom, and tap **Set Up Loop Builds**, as shown in [Find Share in Safari](#find-share-in-safari). Do not open your *Loop* app there.
 
 ### Connect *GitHub*
 
@@ -85,13 +184,14 @@ After you tap **Connect GitHub** in the form, you go through a few pages at *Git
 1. If you see a list of accounts, tap the one that has your `LoopWorkspace` fork
 1. Choose **Only select repositories**
 1. Tap **Select repositories** and choose `LoopWorkspace`
-    * This is the name at *GitHub*, not the name of your app
+    * This is the name of your copy of the *Loop* code at *GitHub*, not the name of your app
+    * *GitHub* uses the word repository for a place where code is stored
 1. Check that your screen looks like the picture, then tap **Install**
 
 ![GitHub page with Only select repositories chosen and LoopWorkspace in the list](img/xcode-cloud-github.png){width="350"}
 {align="center"}
 
-When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). If you see a button with three dots there instead, tap it, then **All Tabs**. Do not use the back button. If the form is gone, run the shortcut again; *GitHub* stays connected.
+When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). If you see a button with three dots there instead, tap it, then **All Tabs**. Do not use the back button. If the form is gone, [run the shortcut](#find-share-in-safari) again; *GitHub* stays connected.
 
 ### *GitHub* Is Already Connected
 
@@ -106,16 +206,31 @@ On App Store Connect, tap **Check** in the form. When everything is ready, it lo
 
 ### Start Your First Build
 
-When Check shows that everything is ready, finish in the same form:
+When Check shows that everything is ready, finish in the same form on your iPhone:
 
 1. Tap **Set up Xcode Cloud** and wait for **Done**
+    * If this is your first *Loop* app, the button is called **Create a new app and set up Xcode Cloud**
 1. If you see **Add me to TestFlight**, tap it
     * If *Apple* refuses, the form tells you how to do it by hand
+1. Decide if you want to turn on automatic builds, which the form calls automatic updates; see [Choose Automatic Builds](#choose-automatic-builds)
 1. Tap **Start a build**
 
-*Apple* now builds the app. You can close the form.
+*Apple* now builds the app.
 
-If you built with a browser before, go back to the last step of the setup guide and turn off your *GitHub* build.
+#### Choose Automatic Builds
+
+The form also has a button for [automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" }, which it calls automatic updates. When they are on, *Apple* builds a new version of the *Loop* app every Sunday. This is a new feature, being tested for the *Loop* app only, and you can change it at any time.
+
+The button goes away after you tap another one, so tap **Check** to see it again. Its name tells you what you have now:
+
+| The button says | Automatic builds are | What to do |
+|---|---|---|
+| **Turn off automatic updates** | On | Leave it alone to keep them on |
+| **Turn on automatic updates** | Off | Tap it if you want them |
+
+If you do not see either button, read what the form says about automatic builds. When you finish, you can close the form.
+
+If you built with a browser before, turn off your *GitHub* build now. See [Stop Building](../browser/automatic.md#stop-building){: target="_blank" }.
 
 ### Watch the Build
 
@@ -134,7 +249,7 @@ On your phone:
 ![the Xcode Cloud page in App Store Connect: a Loop build in progress, and a LoopFollow build that succeeded](img/xcode-cloud-watch-build.png){width="350"}
 {align="center"}
 
-If your new build is not there, it has not started. Run the shortcut again, tap **Check**, then **Start a build**.
+If your new build is not there, it has not started. On your iPhone, [run the shortcut](#find-share-in-safari) again, tap **Check**, then **Start a build**.
 
 ## Install the App with *TestFlight*
 
@@ -158,9 +273,9 @@ After you install the app, open its page in *TestFlight* and turn off **Automati
 
 ### The Newest Build Does Not Show
 
-Quit the *TestFlight* app and restart it. This forces it to refresh, so the new build can appear. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Versions & Build Groups**.
+Close the *TestFlight* app completely and open it again, so it looks for new builds. If you still do not see the newest build, open the app's page in *TestFlight* and tap **Versions & Build Groups**.
 
-*TestFlight* shows the highest version first. If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Versions & Build Groups**.
+*TestFlight* shows the highest version first. This matters only if you use both the released version (`main`) and the development version (`dev`). If you change from the `dev` branch back to `main`, your new build has a lower version, so you find it under **Versions & Build Groups**.
 
 ### Install on a Child's Phone
 
@@ -175,4 +290,4 @@ Children cannot use *TestFlight* with their own *Apple* Account. An adult signs 
 ## Next Step
 
 * If you are new to *Loop*, continue with [Set Up](../setup/overview.md){: target="_blank" } the app
-* Put a reminder in your calendar to [build again](xcode-cloud-update.md#build-again){: target="_blank" } every month
+* Read how [automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" } work, and put a reminder in your calendar to install a new build from *TestFlight* onto your phone every month
