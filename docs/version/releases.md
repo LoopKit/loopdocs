@@ -50,7 +50,7 @@ This release is for people who build with [*Xcode* Cloud](../build/xcode-cloud.m
 
 **All Other Users**
 
-* There is no change to the app; you do not need to update
+* If you have v3.14.17, there is no change to the app; you do not need to update
 
 #### v3.14.18 PRs Included
 
