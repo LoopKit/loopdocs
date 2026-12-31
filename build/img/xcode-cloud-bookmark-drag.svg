@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#c62828"/>
+    </marker>
+    <g id="window">
+      <rect x="1" y="1" width="718" height="252" rx="12" fill="#fff" stroke="#9aa0a6" stroke-width="2"/>
+      <path d="M2 48V13a11 11 0 0 1 11-11H707a11 11 0 0 1 11 11V48z" fill="#dfe3e8"/>
+      <circle cx="22" cy="25" r="6" fill="#ff5f57"/>
+      <circle cx="42" cy="25" r="6" fill="#febc2e"/>
+      <circle cx="62" cy="25" r="6" fill="#28c840"/>
+      <rect x="90" y="10" width="560" height="30" rx="15" fill="#fff"/>
+      <text x="108" y="30" font-size="15" fill="#444">loopkit.github.io/xcode-cloud-setup</text>
+      <rect x="2" y="48" width="716" height="42" fill="#f1f3f5"/>
+      <path d="M2 90H718" stroke="#c5c9ce" stroke-width="1.5"/>
+      <g font-size="15" fill="#666">
+        <rect x="18" y="62" width="13" height="13" rx="3" fill="#b4bac1"/><text x="38" y="74">News</text>
+        <rect x="98" y="62" width="13" height="13" rx="3" fill="#b4bac1"/><text x="118" y="74">Weather</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="760" height="640" rx="10" fill="#fff"/>
+
+  <text x="20" y="36" font-size="21" font-weight="bold" fill="#111">1. Drag the link up to the bookmarks bar</text>
+  <g transform="translate(20 50)">
+    <use href="#window"/>
+    <rect x="200" y="54" width="184" height="30" rx="6" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="400" y="74" font-size="15" fill="#c62828">let go here</text>
+    <text x="30" y="205" font-size="17" fill="#222">Drag this link to the bookmarks bar:</text>
+    <text x="318" y="205" font-size="17" fill="#0a63c9" text-decoration="underline">Set Up Loop Builds</text>
+    <path d="M392 184C392 140 330 140 300 94" fill="none" stroke="#c62828" stroke-width="4" marker-end="url(#tip)"/>
+    <text x="400" y="145" font-size="15" fill="#c62828">hold the mouse button down</text>
+    <path d="M440 200v24l6-5 4 9 5-2-4-9h8z" fill="#111" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <text x="20" y="352" font-size="21" font-weight="bold" fill="#111">2. The bookmark is there. Do not click it yet</text>
+  <g transform="translate(20 366)">
+    <use href="#window"/>
+    <rect x="208" y="62" width="13" height="13" rx="3" fill="#0a63c9"/>
+    <text x="228" y="74" font-size="15" font-weight="bold" fill="#111">Set Up Loop Builds</text>
+    <rect x="198" y="52" width="184" height="34" rx="8" fill="none" stroke="#c62828" stroke-width="3"/>
+    <text x="30" y="150" font-size="17" fill="#222">First, open the correct <tspan font-style="italic">Apple</tspan> web page.</text>
+    <text x="30" y="178" font-size="17" fill="#222">The bookmark works only there.</text>
+  </g>
+</svg>
