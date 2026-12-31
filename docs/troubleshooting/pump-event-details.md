@@ -23,7 +23,7 @@ Each pump event, such as a bolus or temp basal, has details you can look at in t
     Tap anywhere in the details to see the full record stored by the app. For a dose *Loop* decided on, the record includes the information behind that decision. It is technical and meant for troubleshooting.
 
     !!! warning "Delete Dose"
-        Do not tap `Delete Dose` unless you are sure the insulin was not given. *Loop* stops counting a deleted dose as active insulin, so it may give you more insulin to make up for it.
+        Do not tap `Delete Dose` unless you are sure the insulin was not given. *Loop* stops counting a deleted dose as active insulin, so it may give you more insulin to make up for it. See [Remove Insulin That Was Not Given](#remove-insulin-that-was-not-given).
 
 ## *Loop* 3 Examples
 
@@ -63,6 +63,24 @@ The graphic below shows an automatic temporary basal rate (TBR) event. The `auto
 
 ## Remove Insulin That Was Not Given
 
-If a site was not absorbing, or a tubed pump was not attached, you may want to remove insulin that *Loop* thinks was given. This is done in both the *Loop* app and *Apple* Health, and must be done with care.
+If a site was not absorbing, or a tubed pump was not attached, you may want to remove insulin that *Loop* thinks was given. This must be done with care: if you remove insulin that was given, *Loop* may give you more than you need.
 
-Before you try it, read [How does *Loop* use *Apple* HealthKit](../faqs/apple-health-faqs.md#how-does-loop-use-apple-healthkit){: target="_blank" }, especially [Insulin and *Apple* HealthKit](../faqs/apple-health-faqs.md#insulin-and-apple-healthkit){: target="_blank" }.
+=== "Loop 3"
+
+    You must delete the dose in both the *Loop* app and *Apple* Health.
+
+    Before you try it, read [How does *Loop* use *Apple* HealthKit](../faqs/apple-health-faqs.md#how-does-loop-use-apple-healthkit){: target="_blank" }, especially [Insulin and *Apple* HealthKit](../faqs/apple-health-faqs.md#insulin-and-apple-healthkit){: target="_blank" }.
+
+=== "Loop 4"
+
+    Delete the dose in the *Loop* app only. *Loop* also removes it from *Apple* Health.
+
+    1. Write down the time and amount of each dose you plan to delete, and your current active insulin.
+    1. Tap the Active Insulin chart, then tap the dose in the Insulin Delivery Log.
+    1. Check that the time and amount match what you wrote down.
+    1. Tap `Delete Dose` and confirm.
+    1. Check your active insulin again.
+
+    You cannot delete a dose that is still in progress.
+
+    Deleting a dose in *Apple* Health is not enough. *Loop* keeps counting the doses it recorded, even if you delete them in *Apple* Health.
