@@ -5680,7 +5680,7 @@ curl<span class="w"> </span>https://github.com/my-name-org/Module/commit/SHA-1.p
 </ul>
 <h3 id="add-personal-customizations-to-build_loopyml">Add Personal Customizations to build_loop.yml<a class="headerlink" href="#add-personal-customizations-to-build_loopyml" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>Open the text file in which you saved the customization lines.</p>
-<p>For a given submodule, paste the "comment" and "curl" lines that you prepared in <a href="#prepare-customization-lines">Prepare customization lines</a> (similar to the examples found in lines 279 through 286). These examples are commented out and are just for guidance. The best place to paste these is at the end of the <code># Customize Loop: Download and apply patches</code> section and before the <code># Patch Fastlane Match to not print tables</code> line.</p>
+<p>For a given submodule, paste the "comment" and "curl" lines that you prepared in <a href="#prepare-customization-lines">Prepare customization lines</a> (similar to the examples already in that section). These examples are commented out and are just for guidance. The best place to paste these is at the end of the <code># Customize Loop: Download and apply patches</code> section and before the <code># Patch Fastlane Match to not print tables</code> line.</p>
 <p>The indenting needs to match, so tab or (shift-tab) to line up the columns. The graphic below shows a couple of common mistakes.</p>
 <ul>
 <li>All lines within a given section need to start in the same column (see the vertical dashed green line)</li>
@@ -5705,6 +5705,7 @@ curl<span class="w"> </span>https://github.com/my-name-org/Module/commit/SHA-1.p
 </ul>
 <p>When you are ready, it's time to build with your customizations.</p>
 <h2 id="build-with-customizations">Build with Customizations<a class="headerlink" href="#build-with-customizations" title="Anchor link to this Header on this Page">&para;</a></h2>
+<p>If you build with <em><abbr title="Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac">Xcode</abbr></em> Cloud, follow <a href="../../build/xcode-cloud-update/#build-again" target="_blank">Build Again</a> instead of the steps below.</p>
 <p>At the top of the display, click on&nbsp;<span translate="no"><abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr></span>.</p>
 <ul>
 <li>Click on&nbsp;<span translate="no">Action 4: Build <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></span><ul>
