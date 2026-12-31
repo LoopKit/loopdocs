@@ -98,8 +98,8 @@ The nominal pump icon displays high-level status information for the pump with t
     * If Loop sets a temp basal rate of 0.2 U/hr, the icon displays -0.25 U
     * If Loop sets a temp basal rate of 1.5 U/hr, the icon displays +1.05 U
     * When scheduled basal is running, the icon displays +0.0 U
-* But what about [Overrides](../operation/features/overrides.md)?
-    * Using scheduled basal of 0.45 U/hr with override set to 70%, the "override basal rate" is 0.315 U/hr
+* But what about [Presets](../operation/features/overrides.md)?
+    * Using scheduled basal of 0.45 U/hr with a preset set to 70%, the "preset basal rate" is 0.315 U/hr
         * That is a value that cannot be set in the pump, but Loop uses it for IOB calculations
             * If Loop sets a temp basal rate of 0.2 U/hr, the icon displays -0.115 U
             * If Loop sets a temp basal rate of 1.5 U/hr, the icon displays +1.185 U
@@ -166,13 +166,13 @@ The *Loop* app will display this warning modal screen if it detects a problem wi
 
 ### HUD Status Row
 
-The Status Row is located immediately below the CGM, Loop and Pump Icons and is used to provide status, action buttons and information. The messages in the table are in order of priority. For example, a `No Recent Glucose` message is displayed even when an `Override` is active.
+The Status Row is located immediately below the CGM, Loop and Pump Icons and is used to provide status, action buttons and information. The messages in the table are in order of priority. For example, a `No Recent Glucose` message is displayed even when a preset is active.
 
 !!! warning "Bolus In Progress"
     The bolus messages are displayed with the highest priority:
 
     * If another message is shown when a bolus starts, the bolus message is displayed instead
-    * To return to the other message, such as Override or `No Recent Glucose`, you must either wait for the bolus to complete or cancel the bolus by tapping on the `Status Row`
+    * To return to the other message, such as an active preset or `No Recent Glucose`, you must either wait for the bolus to complete or cancel the bolus by tapping on the `Status Row`
     * To ensure you do not accidentally cancel a bolus, keep the phone locked when not in use
 
 | Status Row / Meaning |
@@ -187,7 +187,7 @@ The Status Row is located immediately below the CGM, Loop and Pump Icons and is 
 |As soon the app determines that the pump is suspended, the `Insulin Suspended, Tap to Resume` message is displayed. Tapping on the `Status Row` resumes scheduled basal delivery if communication is active between the app and the pump.<br><br>Medtronic pump users who suspend directly on the pump will notice a delay before this message is displayed. It is best to use the app Pump Settings screen to suspend the pump.|
 |<br><br>![no recent glucose - tap to add message](img/status-row-glucose-stale.svg){width="350"}|
 |If a higher priority message is not displayed in the `Status Row` and the glucose value is stale (more than 15 minutes old), the `No Recent Glucose, Tap to Add` message is displayed. Tapping on the `Status Row` opens the [Manual Bolus](../operation/features/bolus.md#manual-or-correction-bolus) screen for entry of a Fingerstick Glucose. <br><br>Note that if you choose not to accept a recommended bolus on this screen but you want to save the Fingerstick value, you need to tap the Bolus line to force it to 0 U and then tap `Save Without Bolusing`. However, be aware that, in Closed Loop mode, the app will use that glucose value for the next 15 minutes and may adjust insulin delivery accordingly.|
-|<br><br>![override symbol and name with until time stamp message](img/status-row-override.svg){width="350"}|
-|If a higher priority message is not displayed in the `Status Row` and an override is active, the override symbol and name, along with the time at which the override expires, is displayed. <br><br>Tapping on the `Status Row` opens the screen for that particular override to enable the user to edit the override. Note that any changes made to that override are applied just to the current session. If you want the override permanently modified, refer to the [Overrides](../operation/features/overrides.md) instructions.|
+|<br><br>![preset symbol and name with until time stamp message](img/status-row-override.svg){width="350"}|
+|If a higher priority message is not displayed in the `Status Row` and a preset is active, the preset symbol and name, along with the time at which the preset expires, is displayed. <br><br>Tapping on the `Status Row` opens the screen for that particular preset to enable the user to edit the preset. Note that any changes made to that preset are applied just to the current session. If you want the preset permanently modified, refer to the [Presets](../operation/features/overrides.md) instructions.|
 |<br><br>![Pre-meal Preset message with until time stamp message](img/status-row-pre-meal.svg){width="350"}|
-|If a higher priority message is not displayed in the `Status Row` and the Pre-Meal Range is active in the toolbar, the `Pre-meal Preset, until time stamp` is displayed. Tapping on the status row has no effect for this message.<br><br>The Pre-Meal Preset can be engaged with an Override. When both are active, the Pre-Meal Range supersedes the range of the active Override, but the other settings for that Override still apply. When both are active, the `Status Row` message reflects the Override with both the Pre-Meal and Override icons in the toolbar highlighted.|
+|If a higher priority message is not displayed in the `Status Row` and the Pre-Meal Range is active in the toolbar, the `Pre-meal Preset, until time stamp` is displayed. Tapping on the status row has no effect for this message.<br><br>The Pre-Meal Preset can be used with another preset. When both are active, the Pre-Meal Range supersedes the range of the other preset, but the other settings for that preset still apply. When both are active, the `Status Row` message reflects the other preset, with both the Pre-Meal and Presets icons in the toolbar highlighted.|
