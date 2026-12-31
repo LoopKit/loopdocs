@@ -13,7 +13,7 @@ You can turn automatic builds on or off at any time, with the form you open with
 
 **Put a reminder in your calendar to install a new build from *TestFlight* onto your phone every month.** Each build still expires after 90 days, and a build in *TestFlight* does not help until it is on your phone.
 
-If *Apple* emails you that a build failed, there is no new version that week. The app on your phone keeps working until it expires. If the build fails again the next week, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" }, so your app does not expire.
+If *Apple* emails you that a build failed, there is no new version that week. The app on your phone keeps working until it expires. If you added customizations, one of them may be the reason; see [The Build Failed Because of a Customization](xcode-cloud-errors.md#the-build-failed-because-of-a-customization){: target="_blank" }. If the build fails again the next week, [ask for help](../intro/loopdocs-how-to.md#how-to-find-help){: target="_blank" }, so your app does not expire.
 
 ### Two Settings with the Same Name
 

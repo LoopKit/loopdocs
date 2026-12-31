@@ -98,7 +98,14 @@ After a few minutes, the build is in the *TestFlight* app on your phone.
 
 ### The Build Failed Because of a Customization
 
-This can happen only if you added customizations to your *Loop* app. If a file in the `patches` folder of your fork does not fit the version you are building, the build stops. Remove that file from the folder, or replace it with one for this version, and build again.
+This can happen only if you added customizations to your *Loop* app. If one of them cannot be downloaded, or does not fit the version you are building, the build stops. You do not get an app without it. The app on your phone keeps working until it expires.
+
+1. Open the failed build on the *Xcode* Cloud page, as shown in [Watch the Build](xcode-cloud-setup.md#watch-the-build){: target="_blank" }, and look in its log for the customization that failed
+1. In your fork at *GitHub*, update or remove that customization
+    * It is in the `build_loop.yml` file or in the `patches` folder
+1. [Build again](xcode-cloud-update.md#build-again){: target="_blank" }
+
+If the log does not name a customization, a line in `build_loop.yml` may start in the wrong column. See [Add Personal Customizations to build_loop.yml](../browser/edit-browser.md#add-personal-customizations-to-build_loopyml){: target="_blank" }.
 
 ### *TestFlight* Refuses the Build Number
 
@@ -118,4 +125,13 @@ To check your app, open the *Loop* app, tap Settings and scroll to the bottom. I
 
 ### Your Customizations Are Missing
 
-*Xcode* Cloud uses only customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` are left out. Developers are working on this.
+This is fixed in v3.14.18, and in the `dev` branch for builds made after December 30, 2026. Older versions built with *Xcode* Cloud used only the customizations in the [`patches` folder](../browser/edit-browser.md#how-to-use-the-patches-folder){: target="_blank" } of your fork. Those added by editing `build_loop.yml` were left out.
+
+1. In your fork at *GitHub*, open `build_loop.yml` and remove any customization you no longer want
+    * Some customizations change how the *Loop* app doses
+1. [Build again](xcode-cloud-update.md#build-again){: target="_blank" } and install the new build from *TestFlight* onto your phone
+
+If a customization is still missing, look at where you added it:
+
+* **In `build_loop_auto.yml`**: this older file is not used, so move your customizations to `build_loop.yml`
+* **In the `patches` folder**: open the file at *GitHub*; if it is a saved web page instead of a patch, it is ignored without a message, so replace it with the patch itself
