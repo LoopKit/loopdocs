@@ -23,6 +23,8 @@ The `workflows` are now displayed on the left side as shown in the graphic below
 
 ## Validate <code>Secrets</code>
 
+--8<-- "includes/bb-action-times.md"
+
 ??? abstract "Section Summary (click to open/close)"
     This step validates most of your six <code>Secrets</code> and provides error messages if it detects an issue with one or more.
 
@@ -67,7 +69,7 @@ The `Validate Secrets` &nbsp;<span class=notranslate>Action</span>&nbsp; should 
     Please if you are having trouble - [ask for help early by clicking on this link](bb-errors.md#help-with-errors){: target="_blank" }.
 
 !!! tip "Pro Tip: Validate Secrets"
-    The Action `Validate Secrets` is run every time you do any other action. Technically, you never have to run the action by itself - you could start with `Add Identifiers`.
+    The Action `Validate Secrets` is also run when you start `Add Identifiers`. Technically, you never have to run the action by itself - you could start with `Add Identifiers`.
     
     It is easier for you (or your mentors) to diagnose if there is a problem with the `Secrets` you entered when it is run stand-alone. Once your secrets are good, they should remain good, so this does not need to be repeated.
 

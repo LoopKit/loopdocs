@@ -366,7 +366,7 @@ Return to your&nbsp;<span translate="no">GitHub fork for LoopWorkspace</span>&nb
 
 Open the text file in which you saved the customization lines.
 
-For a given submodule, paste the "comment" and "curl" lines that you prepared in [Prepare customization lines](#prepare-customization-lines) (similar to the examples found in lines 279 through 286). These examples are commented out and are just for guidance. The best place to paste these is at the end of the `# Customize Loop: Download and apply patches` section and before the `# Patch Fastlane Match to not print tables` line.
+For a given submodule, paste the "comment" and "curl" lines that you prepared in [Prepare customization lines](#prepare-customization-lines) (similar to the examples already in that section). These examples are commented out and are just for guidance. The best place to paste these is at the end of the `# Customize Loop: Download and apply patches` section and before the `# Patch Fastlane Match to not print tables` line.
 
 The indenting needs to match, so tab or (shift-tab) to line up the columns. The graphic below shows a couple of common mistakes.
 
@@ -396,6 +396,8 @@ It is best to leave a blank line between customizations.
 When you are ready, it's time to build with your customizations.
 
 ## Build with Customizations
+
+If you build with *Xcode* Cloud, follow [Build Again](../build/xcode-cloud-update.md#build-again){: target="_blank" } instead of the steps below.
 
 At the top of the display, click on&nbsp;<span translate="no">Actions</span>.
 

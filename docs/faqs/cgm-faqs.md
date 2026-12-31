@@ -4,7 +4,9 @@ The following CGM are supported by some or all versions of Loop:
 
 * All *Dexcom* CGM
     * This includes 15-day G7 CGM
-* *EU Libre 2/2+* CGM (Loop 3.4 and later), *Libre 3/3+* CGM (in the [`dev` branch](../version/development.md#status-for-dev-branch), *Loop* 4)
+* *Libre* CGM
+    * European *Libre 2/2+* Gen 1 (*Loop* 3.4 and later)
+    * All *Libre 2/2+*, Gen 1 and Gen 2, and *Libre 3/3+* (in the [`dev` branch](../version/development.md#status-for-dev-branch), *Loop* 4)
 * Eversense E3 and 365 (included with *Loop* v3.14.2 and newer)
 * Remote CGM (requires internet access)
     * *Dexcom* Share
@@ -106,7 +108,7 @@ sequenceDiagram
 
 ### Troubleshoot Connections
 
-*EU Libre* 2 sensors have a firmware configuration that makes them slow to reconnect when they lose the connection to iOS (both iOS and the sensors are to blame for this). What usually helps is to make sure your app is open and in the foreground and that your phone is unlocked. iOS seems to be better at reconnecting Bluetooth devices under such conditions (i.e. it gives more Bluetooth priority to the foreground app). If you need to modify how quickly your phone locks, this is found under iOS settings, Display & Brightness, Auto-Lock.
+*EU Libre* 2/2+ sensors have a firmware configuration that makes them slow to reconnect when they lose the connection to iOS (both iOS and the sensors are to blame for this). What usually helps is to make sure your app is open and in the foreground and that your phone is unlocked. iOS seems to be better at reconnecting Bluetooth devices under such conditions (i.e. it gives more Bluetooth priority to the foreground app). If you need to modify how quickly your phone locks, this is found under iOS settings, Display & Brightness, Auto-Lock.
 
 If you try to pair a sensor in the app multiple times in a short period (let's say within a couple of minutes), you may need to just stop and wait.
 
@@ -114,7 +116,7 @@ If you try to pair a sensor in the app multiple times in a short period (let's s
 * Multiple pairing attempts may make the sensor temporarily unable to function
 * If this matches your use case, shut off your phone and let it stay shut down for up to five minutes
 
-Optionally: you can use miaomiao or bubble third-party transmitters attached on top of your normal *EU Libre* 2/2+ sensors. Although the setup is a bit more bulky, it works and does not have connection problems. LibreTransmitter supports bubble and miaomiao on top of *Libre* 1 sensors, but it also works with *Libre* 2 sensors.
+Optionally: you can use miaomiao or bubble third-party transmitters attached on top of your normal *EU Libre* 2/2+ sensors. Although the setup is a bit more bulky, it works and does not have connection problems. LibreTransmitter supports bubble and miaomiao on top of *Libre* 1 sensors, but it also works with *Libre* 2/2+ sensors.
 
 ### Can I use *Libre* sensors with a reader like Miao Miao?
 
@@ -122,7 +124,7 @@ Loop 3.4.x and later enables the use of *Libre* sensors supported by [LibreTrans
 
 ### What about other *Libre* sensors?
 
-*Libre 3/3+* is currently available for testing in the `dev` branch; it is not yet part of the released version of Loop.
+For *Libre 2/2+*, the released version of the *Loop* app supports only European Gen 1 sensors. The `dev` branch supports all *Libre 2/2+* sensors, Gen 1 and Gen 2, and *Libre 3/3+*.
 
 * See [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
@@ -160,7 +162,7 @@ Yes. The *Loop* app allows you to use Nightscout as a remote source for CGM data
 
 ## CGM Customization
 
-> Coming soon *Libre* 3/3 Plus support is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
+> Coming soon support for all *Libre 2/2+* and *Libre 3/3+* sensors is available in the [`dev` branch](../version/development.md#status-for-dev-branch){: target="_blank"} for experienced users
 
 If you can connect your CGM directly to *Loop* that is preferred. You can customize the *Loop* app to interface with the open-source *xDrip4iOS* CGM app if you prefer.  You can use *xDrip4iOS* as a follower instead of a client to get some features from *xDrip4iOS* without any need to customize the *Loop* app.
 

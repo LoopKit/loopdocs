@@ -6,6 +6,8 @@
 
 ## Build the *Loop* App
 
+--8<-- "includes/bb-action-times.md"
+
 ??? abstract "Section Summary (click to open/close)"
     1. Click on the "Actions" tab of your LoopWorkspace repository.
     1. On the left side, select "4. Build Loop".

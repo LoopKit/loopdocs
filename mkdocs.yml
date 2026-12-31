@@ -197,7 +197,7 @@ nav:
     - 'Closed Loop': 'operation/loop/close-loop.md'
     - 'Meal Entries': 'operation/features/carbs.md'
     - 'Bolus': 'operation/features/bolus.md'
-    - 'Overrides': 'operation/features/overrides.md'
+    - 'Presets (Overrides)': 'operation/features/overrides.md'
     - 'Apple Watch': 'operation/features/watch.md'
     - 'Loop Notifications': 'operation/features/notifications.md'
     - 'Pre-Meal Target': 'operation/features/premeal.md'
@@ -220,38 +220,46 @@ nav:
     - 'MDT Pump Battery': 'operation/features/battery.md'
     - 'Dana (RS/-i) FAQ': 'troubleshooting/dana-faq.md'
     - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
-- Build with Browser:
-    - 'Browser Overview': browser/bb-overview.md
-    - 'Configure to use Browser':
-      - 'Introduction and Summary': browser/intro-summary.md
-      - 'Collect Secrets': browser/secrets.md
-      - 'Prepare Fork': browser/prepare-fork.md
-      - 'Prepare Identifiers': browser/identifiers.md
-      - 'Prepare App': browser/prepare-app.md
-      - 'Prepare TestFlight Group': browser/tf-users.md
-      - 'Create Certificates': browser/certs.md
-      - 'Build the App': browser/build-yml.md
-    - 'Install on Phone': browser/phone-install.md
-    - 'Errors with Browser': browser/bb-errors.md
-    - 'Update/Rebuild with Browser': browser/bb-update.md
-    - 'Automatic Update & Build': browser/automatic.md
-    - 'Customize using Browser': 'browser/custom-browser.md'
-    - 'Custom Edits with Browser': 'browser/edit-browser.md'
-    - 'Build Loop dev with Browser': browser/build-dev-browser.md
-    - 'Build Other Apps with Browser': browser/other-apps.md
-- Build with Mac:
-    - 'Mac Overview': 'build/overview.md'
-    - 'Compatible Computer': 'build/computer.md'
-    - 'Xcode Version': 'build/xcode-version.md'
-    - 'Xcode Settings': 'build/xcode-settings.md'
-    - 'Build Loop': 'build/build-app.md'
-    - 'Oh dear! Build errors?': 'build/build-errors.md'
-    - 'Update/Rebuild with Mac': 'build/updating.md'
-    - 'Customize using Mac': 'build/custom-mac.md'
-    - 'Custom Edits with Mac': 'build/edit-mac.md'
-    - 'Build Loop dev with Mac': 'build/build-dev-mac.md'
-    - 'Build Free Loop': 'build/build-free-loop.md'
-    - 'TestFlight from Xcode': 'build/testflight-xcode.md'
+- Build:
+    - 'Choose How to Build': 'build/build-overview.md'
+    - 'Build with Xcode Cloud':
+        - 'Xcode Cloud Overview': 'build/xcode-cloud.md'
+        - 'Set Up Xcode Cloud': 'build/xcode-cloud-setup.md'
+        - 'Set Up from a Computer': 'build/xcode-cloud-computer.md'
+        - 'Update with Xcode Cloud': 'build/xcode-cloud-update.md'
+        - 'Errors with Xcode Cloud': 'build/xcode-cloud-errors.md'
+    - 'Build with Mac':
+        - 'Mac Overview': 'build/overview.md'
+        - 'Compatible Computer': 'build/computer.md'
+        - 'Xcode Version': 'build/xcode-version.md'
+        - 'Xcode Settings': 'build/xcode-settings.md'
+        - 'Build Loop': 'build/build-app.md'
+        - 'Oh dear! Build errors?': 'build/build-errors.md'
+        - 'Update/Rebuild with Mac': 'build/updating.md'
+        - 'Customize using Mac': 'build/custom-mac.md'
+        - 'Custom Edits with Mac': 'build/edit-mac.md'
+        - 'Build Loop dev with Mac': 'build/build-dev-mac.md'
+        - 'Build Free Loop': 'build/build-free-loop.md'
+        - 'TestFlight from Xcode': 'build/testflight-xcode.md'
+    - 'Build with Browser':
+        - 'Browser Overview': browser/bb-overview.md
+        - 'Configure to use Browser':
+          - 'Introduction and Summary': browser/intro-summary.md
+          - 'Collect Secrets': browser/secrets.md
+          - 'Prepare Fork': browser/prepare-fork.md
+          - 'Prepare Identifiers': browser/identifiers.md
+          - 'Prepare App': browser/prepare-app.md
+          - 'Prepare TestFlight Group': browser/tf-users.md
+          - 'Create Certificates': browser/certs.md
+          - 'Build the App': browser/build-yml.md
+        - 'Install on Phone': browser/phone-install.md
+        - 'Errors with Browser': browser/bb-errors.md
+        - 'Update/Rebuild with Browser': browser/bb-update.md
+        - 'Automatic Update & Build': browser/automatic.md
+        - 'Customize using Browser': 'browser/custom-browser.md'
+        - 'Custom Edits with Browser': 'browser/edit-browser.md'
+        - 'Build Loop dev with Browser': browser/build-dev-browser.md
+        - 'Build Other Apps with Browser': browser/other-apps.md
 - 'Version':
     - 'Version Overview': 'version/overview-version.md'
     - 'Releases': 'version/releases.md'

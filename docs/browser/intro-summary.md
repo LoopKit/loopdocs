@@ -10,7 +10,8 @@
         * Request and get an <span>*Apple Developer* Account</span>: 1-2 days
         * Create and configure your *GitHub* account and `repositories`: 1-2 hours
         * Add <code>Secrets</code> (requires *Apple Developer* Account): 1 hour
-        * Perform the *GitHub* `Action` steps: 30 minutes to 2 hours
+        * Perform the *GitHub* `Action` steps: normally 30 minutes to 2 hours
+        * Building with a browser is not recommended right now (December 2026); use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead
     - If you have previously built the *Loop* app with *Xcode* you have fewer steps and are probably familiar with some of the concepts
         * Expect 1 to 4 hours
 
@@ -34,12 +35,14 @@
         * (Optional) [Create a Free *GitHub* Organization](secrets.md#create-a-free-github-organization){: target="_blank" } (strongly recommended)
     * [Make up a Password](secrets.md#make-up-a-password){: target="_blank" } and save it as your sixth `Secret`
 
-    Now it's time to use those <code>Secrets</code> to build the Loop app
+    Now it's time to use those <code>Secrets</code> to build the Loop app.
+
+    Building with a browser is not recommended right now (December 2026). Use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead.
 
     * *GitHub*:
         * [`Fork` the repository (make your copy of <code>LoopWorkspace</code>)](prepare-fork.md#fork-loopworkspace){: target="_blank" }
-            * Using an organization? Add `Secrets` and `Variables` to your Organization and all your apps can use them
-            * Not using an organization? You have to add `Secrets` and `Variables` to each repository individually
+            * If you use an organization, add `Secrets` and `Variables` to your Organization and all your apps can use them
+            * If you do not use an organization, you have to add `Secrets` and `Variables` to each repository individually
         * [Add <code>Secrets</code> to your `organization` or a single `fork`](prepare-fork.md#configure-secrets){: target="_blank" }
         * [`Action: 1. Validate Secrets`](identifiers.md#validate-secrets){: target="_blank" }
         * [`Action: 2. Add Identifiers`](identifiers.md#add-identifiers){: target="_blank" }
@@ -53,12 +56,17 @@
     * Phone: [Install the *Loop* app using the *TestFlight* app](phone-install.md){: target="_blank" }
 
 ???+ question "FAQs (click to open/close)"
-    - **Do I need a Mac computer?** No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.
-    - **Isn't it hard to build every 90 days?** The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a GitHub action failed - read the error and take action. For more information, see [Update & Build](automatic.md){: target="_blank" }.
-    - **When do I have to kick off my build?** Starting in May 2025, GitHub disables the automatic build feature for Loop so you need to take an extra action after 60 days with no updates to the app: [What Manual Action is Required?](automatic.md#what-manual-action-is-required){: target="_blank" } 
-    - **Can I use this for my child?** You, as the adult, can install using *TestFlight* on your child's phone. The explicit steps are provided at [Install on Phone: *TestFlight* for a Child](phone-install.md#testflight-for-a-child){: target="_blank" }.
-    - **Can I still use my customizations?** Yes. [Customize using Browser](custom-browser.md){: target="_blank" }
-    - **Is there a build video?** Yes. [How to Build the *Loop* App With a Web Browser](https://www.youtube.com/watch?v=kiu5ho0MTW8)
+    **Do I need a Mac computer?** No. This can be done on any browser, although it will be easier using a computer or tablet than just using a phone.
+
+    **Isn't it hard to build every 90 days?** The initial setup and installation take a lot of your focused time. But once you build, future updates and builds are really fast. You just need to keep your Apple Developer account up to date. Review any email that says a GitHub action failed - read the error and take action. For more information, see [Update & Build](automatic.md){: target="_blank" }.
+
+    **When do I have to kick off my build?** Starting in May 2025, GitHub disables the automatic build feature for Loop so you need to take an extra action after 60 days with no updates to the app: [What Manual Action is Required?](automatic.md#what-manual-action-is-required){: target="_blank" }. Right now this may take many tries; see [Browser Build Is Not Recommended Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
+
+    **Can I use this for my child?** You, as the adult, can install using *TestFlight* on your child's phone. The explicit steps are provided at [Install on Phone: *TestFlight* for a Child](phone-install.md#testflight-for-a-child){: target="_blank" }.
+
+    **Can I still use my customizations?** Yes. [Customize using Browser](custom-browser.md){: target="_blank" }.
+
+    **Is there a build video?** Yes. [How to Build the *Loop* App With a Web Browser](https://www.youtube.com/watch?v=kiu5ho0MTW8).
 
 ## Tips and Tricks
 
@@ -67,7 +75,7 @@ The steps to configure for building with a browser require a lot of focused atte
 !!! important "How to Ask for Help"
     First time setup should take several hours, but if you are having trouble don't get frustrated:
 
-    * [Click here to find help](bb-errors.md#help-with-errors){: target="_blank" }.
+    * [Click here to find help](bb-errors.md#help-with-errors){: target="_blank" }
 
 ???+ tips "Who should use a free GitHub Organization option (click to close/open)"
     There are several places where you see a recommendation to use a free GitHub Organization instead of building directly from your personal free GitHub account.
@@ -297,11 +305,9 @@ choose-something-hard-to-guess
 
 The <code>*GitHub* Browser Build</code> may use new and unfamiliar **terms**.
 
-These instructions can be used without knowing what any of these terms mean. But if you are curious:
+These instructions can be used without knowing what any of these terms mean. But if you are curious, some of these **terms** have ToolTips, so hover your mouse over those - or review them in the [Glossary](../faqs/glossary.md){: target="_blank" }.
 
-Some of these **terms** have ToolTips, so hover your mouse over those - or review them in the [Glossary](../faqs/glossary.md){: target="_blank" }.
-
-* Some terms in the Glossary are not in alphabetical order to improve logical grouping. All the individual <code>Secrets</code> are listed after <code>Secrets</code> in the Glossary.
+Some terms in the Glossary are not in alphabetical order to improve logical grouping. All the individual <code>Secrets</code> are listed after <code>Secrets</code> in the Glossary.
 
 * `Actions`: available in your *GitHub* repositories to build your app
     * You must be logged in to *GitHub* to run the actions manually

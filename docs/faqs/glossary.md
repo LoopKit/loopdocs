@@ -24,6 +24,8 @@ When Google Translate is selected:
 
 **<span translate="no">App Group</span>**&nbsp; (App Group): a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup
 
+**<span translate="no">App Store Connect</span>**&nbsp; (App Store Connect): Apple's website where you manage the apps you build and the people who can install them
+
 **<span translate="no">Automatic Bolus</span>**&nbsp; (Automatic Bolus): provide a fraction of the recommended insulin automatically with each updated CGM reading (default 40%)
 
 **<span translate="no">BAGE</span>**&nbsp; (BAGE): pump battery age on Nightscout site
@@ -34,7 +36,7 @@ When Google Translate is selected:
 
 **<span translate="no">Build Select Script</span>**&nbsp; (Build Select Script): by running a command in your terminal, this menu-driven tool assists in building Loop
 
-**<span translate="no">branch</span>**&nbsp; (branch): version of code within a single repository or workspace repository
+**<span translate="no">branch</span>**&nbsp; (branch): one version of the code in a repository; for the Loop app, main is the released version and dev is the development version
 
 **<span translate="no">CAGE</span>**&nbsp; (CAGE): cannula (or pump site) age on Nightscout site
 
@@ -92,7 +94,7 @@ When Google Translate is selected:
 
 **<span translate="no">Finder</span>**&nbsp; (Finder): graphical folder and file display on Mac
 
-**<span translate="no">fork</span>**&nbsp; (fork): a copy of code in a GitHub repository other than the original
+**<span translate="no">fork</span>**&nbsp; (fork): your own copy of the code for an app, stored in your GitHub account
 
 **<span translate="no">GBPA</span>**&nbsp; (GBPA): Glucose Based Partial Application: modification to Automatic Bolus Dosing Strategy
 
@@ -100,9 +102,9 @@ When Google Translate is selected:
 
 **<span translate="no">git</span>**&nbsp; (git): a tool for version control
 
-**<span translate="no">GitHub</span>**&nbsp; (GitHub): an online service for storing repositories, accessible from a browser
+**<span translate="no">GitHub</span>**&nbsp; (GitHub): a website that stores the code for apps such as Loop, and your own copy of that code
 
-**<span translate="no">github.com</span>**&nbsp; (github.com): an online service for storing repositories, accessible from a browser
+**<span translate="no">github.com</span>**&nbsp; (github.com): a website that stores the code for apps such as Loop, and your own copy of that code
 
 **<span translate="no">GitHub Personal Access Token</span>**&nbsp; (GitHub Personal Access Token): used to enable Browser Build of Loop
 
@@ -156,7 +158,7 @@ When Google Translate is selected:
 
 **<span translate="no">MTB</span>**&nbsp; (MTB): Manual Temp Basal: user initiated temporary basal, Omnipod Common feature
 
-**<span translate="no">MDT</span>**&nbsp; (MDT): common abbreviation for Medtronic pumps
+**<span translate="no">MDT</span>**&nbsp; (MDT): common abbreviation for older Medtronic MiniMed pumps
 
 **<span translate="no">modal</span>**&nbsp; (modal): message or alert appearing in front of app that must be acknowledged to return to app
 
@@ -182,7 +184,7 @@ When Google Translate is selected:
 
 **<span translate="no">OTP</span>**&nbsp; (OTP): one-time password, this is used to enable caregivers to securely execute remote commands to a Looper's phone
 
-**<span translate="no">Override</span>**&nbsp; (Override): a modification to Loop settings that can change the correction range, the sensitivity (basal, ISF and CR) or both.  Accessed by clicking the heart symbol on Loop's mainscreen, and referred to as a Custom Preset within the Loop app.
+**<span translate="no">Override</span>**&nbsp; (Override): a modification to Loop settings that can change the correction range, the sensitivity (basal, ISF and CR) or both.  Called a preset within the Loop app.
 
 **<span translate="no">Package Dependencies</span>**&nbsp; (Package Dependencies): packages that must be downloaded by Xcode (once) to build the app after downloading the LoopWorkspace to your computer
 
@@ -193,6 +195,8 @@ When Google Translate is selected:
 **<span translate="no">prebolus</span>**&nbsp; (prebolus): take some or all of a meal bolus before eating
 
 **<span translate="no">Pre-Meal Range</span>**&nbsp; (Pre-Meal Range): modify the correction range for up to one hour by tapping on an icon in the toolbar
+
+**<span translate="no">Preset</span>**&nbsp; (Preset): a saved set of temporary changes to Loop settings: the correction range, the overall insulin needs (basal, ISF and CR) or both.  Also called an override.
 
 **<span translate="no">Provisioning Profile</span>**&nbsp; (Provisioning Profile): associates your app with your Developer ID and limits app lifetime to 1 year (paid) or 1 week (free)
 
@@ -240,7 +244,7 @@ When Google Translate is selected:
 
 **<span translate="no">Terminal</span>**&nbsp; (Terminal): interface for entering commands to the computer
 
-**<span translate="no">TestFlight</span>**&nbsp; (TestFlight): a method to distribute apps without direct connection
+**<span translate="no">TestFlight</span>**&nbsp; (TestFlight): Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser
 
 **<span translate="no">Therapy Settings</span>**&nbsp; (Therapy Settings): Basal Rates, ISF, CR, correction and safety ranges and delivery limits
 
@@ -258,8 +262,10 @@ When Google Translate is selected:
 
 **<span translate="no">Workspace</span>**&nbsp; (Workspace): a grouping of several repositories into a complete package
 
+**<span translate="no">Xcode Cloud</span>**&nbsp; (Xcode Cloud): Apple's online service that builds the app for you and sends it to TestFlight; you do not need a Mac
+
 **<span translate="no">Xcode Preferences</span>**&nbsp; (Xcode Preferences): older name for Xcode Settings
 
 **<span translate="no">Xcode Settings</span>**&nbsp; (Xcode Settings): as of Xcode 14, Xcode menu uses Settings instead of Preferences
 
-**<span translate="no">Xcode</span>**&nbsp; (Xcode): program used to build an app
+**<span translate="no">Xcode</span>**&nbsp; (Xcode): Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac

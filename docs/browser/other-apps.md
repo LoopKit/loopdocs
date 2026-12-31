@@ -13,6 +13,9 @@ The same technique is used and the same six <code>Secrets</code> are used for ma
 
 * Did you start building with your personal account and want to switch to the recommended organization account for buiding?: [Switch to a GitHub Organization Account](#switch-to-a-github-organization-account)
 
+!!! warning "Actions Often Fail Right Now"
+    An action may fail because *GitHub* has no Mac free. Try again later; it may take many tries. See [Browser Build Is Not Recommended Right Now](bb-overview.md#github-mac-shortage){: target="_blank" }.
+
 ### Updating / Rebuilding Other Apps
 
 If you are coming to this page to update one of the other apps, follow the [How to Update or Rebuild](bb-update.md#how-to-update-or-rebuild){: target="_blank" } instructions provided for the *Loop* app, but substitute the repository name for the app you want to rebuild for all references to&nbsp;*<span translate="no">LoopWorkspace</span>*.

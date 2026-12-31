@@ -1,6 +1,6 @@
 ## Overview
 
-**This page is only relevant when building with a browser.**
+**This page is for building with a browser or with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }.** With v3.14.18 or newer, both use the customizations in the build_loop.yml file of your `fork`.
 
 **For *Mac*, please see: [Customize with *Mac*](../build/custom-mac.md)**
 

@@ -6,6 +6,8 @@ You can skip ahead to [Build the App](build-yml.md).
 
 ## `Create Certificates`
 
+--8<-- "includes/bb-action-times.md"
+
 ??? abstract "Section Summary (click to open/close)"
     1. Go back to the "Actions" tab of your LoopWorkspace repository in *GitHub*.
     1. On the left side, select "3. Create Certificates".

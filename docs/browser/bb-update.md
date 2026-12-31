@@ -25,12 +25,12 @@
 
 If you have any issues with your build, provide your GitHub Loopworkspace repository URL to mentors on Facebook or Zulipchat.  Do not post photos or screenshots.
 
-
-    Once a Year certificates must be renewed
+!!! important "Other Requirements"
+    **Once a Year:** certificates must be renewed
 
     * With `Loop 3.6.0` and newer, certificate renewal is automatic once you [Add Variable](prepare-fork.md#add-variable){: target="_blank" }
 
-    One Time: Complete the information for the Digital Service Act Compliance
+    **One Time:** complete the information for the Digital Service Act Compliance
 
     * This is a one-time requirement
     * See [Digital Service Act Compliance](prepare-app.md#digital-service-act-compliance){: target="_blank" } for instructions
@@ -62,6 +62,8 @@ Under ordinary circumstances, you do not *have to* rebuild or update your *Loop*
     * You can use *TestFlight* to quickly install the app if someone accidentally deletes the app from your phone
 
 ### How to Update or Rebuild
+
+--8<-- "includes/bb-action-times.md"
 
 !!! abstract "Summary of Update Steps"
     1. [Accept Agreements](#accept-agreements)
@@ -250,9 +252,14 @@ The bullets below show typical messages when you are building the `main` branch.
 
 ## Build the *Loop* App
 
+!!! tip "Update Your Fork First"
+    Before your first build of v3.14.16 or newer, make sure your `fork` is [up to date](#up-to-date-or-behind). A normal build then needs one Mac from *GitHub* instead of three, so it has a better chance. If you skip the update, that first build still needs three.
+
 > This is Step 3 of 5 - this is always required.
 
 #### Build the App
+
+--8<-- "includes/bb-action-times.md"
 
 Refer to graphic below as you follow the steps to build the *Loop* app. The numbers highlighted in the graphic correspond to numbers in parentheses in the bullet list below:
 
@@ -261,7 +268,7 @@ Refer to graphic below as you follow the steps to build the *Loop* app. The numb
     * If using a mobile browser, be sure to use landscape mode to more closely match how *GitHub* looks on a computer.
 * (3) If the action shows as disabled, click `Enable workflow`; otherwise skip this step
     * If you see `4. Build Loop Auto` or `4. Build Loop Manual`, your fork is older than v3.14.12: update to the latest version of `main` and return to actions
-    * In the `dev` branch (*Loop* 4), you only need to enable `4. Build Loop` to start a build by hand; the automatic build runs from the `Weekly Build` action
+    * In the `dev` branch (*Loop* 4), there is no automatic build, so this is how you build every time
 * (4) Look on the right and click `Run workflow` to  see the dropdown
 * (5) Click on the green `Run workflow` button in the dropdown
 * Wait ~25 min for the build to complete successfully
@@ -276,7 +283,7 @@ If a new release is announced at [Current Release](../version/releases.md#curren
 
 > When `Loop 3.14.12` was released, the schedule moved back to the `build_loop.yml` file. Only if you added customizations to the `build_loop_auto.yml` file, copy them into `build_loop.yml`. This is a one-time action, only needed for the *Loop* app. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
-> In the `dev` branch (*Loop* 4), the automatic build moved again, to a new action called `Weekly Build`, and the `zzz Phasing Out` action (the `build_loop_auto.yml` file) was removed. See [Build `dev` with Browser: One-Time Changes](build-dev-browser.md#one-time-changes){: target="_blank" }.
+> In the `dev` branch (*Loop* 4), there is no automatic build, and the `zzz Phasing Out` action (the `build_loop_auto.yml` file) was removed. See [Build `dev` with Browser: One-Time Changes](build-dev-browser.md#one-time-changes){: target="_blank" }.
 
 > Check out the [Ahead and Behind](#ahead-and-behind) instructions.
 
@@ -376,9 +383,9 @@ This section provides detailed instructions if you want to choose a previous bui
 
 First open the *TestFlight* app on your phone and select the *Loop* app.
 
-Near the bottom of the screen is a row labeled previous builds.
+Near the bottom of the screen is a row labeled **Versions & Build Groups**.
 
-* Tap on the previous builds row
+* Tap on the **Versions & Build Groups** row
 * The available builds are grouped by app version number, choose your desired version
 * Typically you choose the most recent build for that version and click Install and then Open after installation completes
 * All your settings should remain

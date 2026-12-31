@@ -4,7 +4,7 @@ The complete requirements for building the *Loop* app with a *Mac* and *Xcode* a
 
 * Common Requirements are the same regardless of build method
 * Additional Requirements are needed only for building with a *Mac*
-* If you prefer to use the Browser Build method, head over to [Build with Browser](../browser/bb-overview.md){: target="_blank" }
+* If you are not sure which method to use, see [Choose How to Build](build-overview.md){: target="_blank" }
 * As long as you use the same *Apple Developer* account, the app you build is the same regardless of build method
     * When you install the app on your phone, settings and history are preserved; pump and CGM remain attached; selected Services are maintained
 
@@ -44,6 +44,8 @@ After you build Loop on your phone, keep following along in the docs as you [Set
 
 Try to:
 
-* Scroll back in the directions and see if you missed a paragraph or step.
-* Compare your screen's display with the graphics in the step. Is something different or does yours have an error message? If you have an error message, does it guide you to the problem and solution?
-* If you are still stumped - reach out for help: [How to Find Help](../intro/loopdocs-how-to.md#how-to-find-help).
+* Scroll back in the directions and see if you missed a paragraph or step
+* Compare your screen's display with the graphics in the step
+    * Is something different, or does yours have an error message?
+    * If you have an error message, does it guide you to the problem and solution?
+* If you are still stumped - reach out for help: [How to Find Help](../intro/loopdocs-how-to.md#how-to-find-help)
