@@ -42,7 +42,7 @@ Whichever method you use, check every month whether there is a new version of th
 
     * The app expires after 90 days, so set a reminder to install a new build from *TestFlight* onto your phone every month
     * You can choose to have *Apple* build a new version every Sunday, and turn this on or off at any time; [automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" } are a new feature, being tested for the *Loop* app only
-    * [Customizations](https://www.loopandlearn.org/custom-code/){: target="_blank" } are used only if they are in the `patches` folder of your fork; developers are working to improve this
+    * [Customizations](https://www.loopandlearn.org/custom-code/){: target="_blank" } in your fork are used in every build; if you have any, [check them before you build](xcode-cloud.md#know-this-before-you-start){: target="_blank" }
 
 **Start here:** [Build with *Xcode* Cloud](xcode-cloud.md){: target="_blank" }
 
