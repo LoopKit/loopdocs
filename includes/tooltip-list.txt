@@ -5,12 +5,13 @@
 *[API]: Application Programming Interface
 *[APN]: Apple Push Notification service, required for issuing remote command via Nightscout
 *[App Group]: a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it, group.com.TEAMID.loopkit.LoopGroup
+*[App Store Connect]: Apple's website where you manage the apps you build and the people who can install them
 *[Automatic Bolus]: provide a fraction of the recommended insulin automatically with each updated CGM reading (default 40%)
 *[BAGE]: pump battery age on Nightscout site
 *[Big Sur]: older version for operating system for Mac, macOS 11.x
 *[BLE]: Bluetooth low energy, used for communication by phones, CGM and some pumps
 *[Build Select Script]: by running a command in your terminal, this menu-driven tool assists in building Loop
-*[branch]: version of code within a single repository or workspace repository
+*[branch]: one version of the code in a repository; for the Loop app, main is the released version and dev is the development version
 *[CAGE]: cannula (or pump site) age on Nightscout site
 *[carthage]: a program that used to be required to build Loop - no longer needed
 *[Catalina]: older version for operating system for Mac, macOS 10.x
@@ -39,12 +40,12 @@
 *[Expiration Date]: your Loop app has a finite life, the app warns you starting 3 weeks before the expiration date
 *[fastlane]: used as part of the GitHub Build Action method that enables building Loop without a Mac computer or Xcode
 *[Finder]: graphical folder and file display on Mac
-*[fork]: a copy of code in a GitHub repository other than the original
+*[fork]: your own copy of the code for an app, stored in your GitHub account
 *[GBPA]: Glucose Based Partial Application: modification to Automatic Bolus Dosing Strategy
 *[GIF]: Graphics Interchange Format (GIF) can be used for small animations and low-resolution video clips
 *[git]: a tool for version control
-*[GitHub]: an online service for storing repositories, accessible from a browser
-*[github.com]: an online service for storing repositories, accessible from a browser
+*[GitHub]: a website that stores the code for apps such as Loop, and your own copy of that code
+*[github.com]: a website that stores the code for apps such as Loop, and your own copy of that code
 *[GitHub Personal Access Token]: used to enable Browser Build of Loop
 *[Glucose Chart]: Display of measured and predicted glucose values
 *[Glucose Safety Limit]: Loop will not suggest insulin delivery when glucose prediction (in next 3 hours) goes below this limit; in Loop 2 this was called Suspend Threshold
@@ -114,7 +115,7 @@
 *[Temp Basal Only]: provide the recommended insulin automatically using an increase in temp basal over half an hour (limited by max temp basal)
 *[Temp Basal]: modify the scheduled basal rate for a pump
 *[Terminal]: interface for entering commands to the computer
-*[TestFlight]: a method to distribute apps without direct connection
+*[TestFlight]: Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser
 *[Therapy Settings]: Basal Rates, ISF, CR, correction and safety ranges and delivery limits
 *[Tokens]: in Nightscout Admin Tools, configure access permissions using tokens
 *[Tooltip]: brief definitions provided for important terms and abbreviations on the website
@@ -123,6 +124,7 @@
 *[watchOS]: Apple watch operating system; must be compatible with phone iOS
 *[workflow]: a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository
 *[Workspace]: a grouping of several repositories into a complete package
+*[Xcode Cloud]: Apple's online service that builds the app for you and sends it to TestFlight; you do not need a Mac
 *[Xcode Preferences]: older name for Xcode Settings
 *[Xcode Settings]: as of Xcode 14, Xcode menu uses Settings instead of Preferences
-*[Xcode]: program used to build an app
+*[Xcode]: Apple's program for building apps on a Mac; Xcode Cloud is Apple's online service that builds the app for you, so you do not need a Mac

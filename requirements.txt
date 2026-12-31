@@ -108,7 +108,7 @@ pygments==2.20.0
     # via mkdocs-material
 pymdown-extensions==11.0.1
     # via mkdocs-material
-pypdf==6.21.4
+pypdf==7.2.0
     # via mkdocs-exporter
 python-dateutil==2.9.0.post0
     # via
@@ -144,5 +144,5 @@ urllib3==2.8.0
     # via requests
 watchdog==6.0.0
     # via mkdocs
-wcmatch==11.2
+wcmatch==13.0
     # via mkdocs-include-markdown-plugin

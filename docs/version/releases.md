@@ -8,7 +8,7 @@ For information about version 2 releases and compatibility between version 2 and
 
 ## Current Release
 
-The current released version for the *Loop* app is v3.14.16 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
+The current released version for the *Loop* app is v3.14.18 and is built from the `main` branch of LoopWorkspace. The dates and contents for releases are summarized below in reverse chronological order (so newest release information comes first).
 
 ### What Version Do I Have?
 
@@ -26,6 +26,91 @@ Release information is found on the [*GitHub*&nbsp;_<span translate="no">LoopKit
 - - -
 
 ## Loop 3 Version History
+
+- - -
+
+## Loop v3.14.18
+
+[*Loop* v3.14.18](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.18) was released on 31 December 2026.
+
+This release is for people who build with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } and use [customizations](../browser/custom-browser.md){: target="_blank" }. The *Loop* app is identical to v3.14.17 except for the version number.
+
+#### v3.14.18 Highlights
+
+**Xcode Cloud Users with Customizations**
+
+* *Xcode* Cloud now uses the customizations you added to `build_loop.yml`
+    * Before, it used only those in the `patches` folder of your fork and left out the others without telling you
+* Check `build_loop.yml` in your fork **before** your next build, and remove any customization you no longer want
+    * The customizations listed there are included in your next build, even if *Apple* starts it automatically on Sunday
+    * Some customizations change how the *Loop* app doses
+* If a customization cannot be downloaded or does not fit this version, the build stops, so you do not get an app without it
+    * Fix or remove that customization, then build again; see [The Build Failed Because of a Customization](../build/xcode-cloud-errors.md#the-build-failed-because-of-a-customization){: target="_blank" }
+* Customizations in the older `build_loop_auto.yml` file are not used; move them to `build_loop.yml`
+
+**Xcode Cloud Users without Customizations**
+
+* If you have v3.14.17, you do not need to build again
+
+**All Other Users**
+
+* You do not need to build again unless your app is about to expire
+
+#### v3.14.18 PRs Included
+
+??? abstract "PRs included in v3.14.18 (click to open)"
+
+    [LoopWorkspace PR 649](https://github.com/LoopKit/LoopWorkspace/pull/649) added all the changes in v3.14.18 to `main`. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Xcode Cloud | [LoopWorkspace PR 649](https://github.com/LoopKit/LoopWorkspace/pull/649) | Run the Customize Loop step of the fork's own `build_loop.yml`, and stop the build if a customization cannot be downloaded or applied<br>Same change as [LoopWorkspace PR 648](https://github.com/LoopKit/LoopWorkspace/pull/648) in the `dev` branch |
+    | Build instructions | [LoopWorkspace PR 649](https://github.com/LoopKit/LoopWorkspace/pull/649) | Add a notice to `build_loop.yml`: the *Loop and Learn* customizations are not part of *Loop*, and some change how the *Loop* app doses |
+
+- - -
+
+## Loop v3.14.17
+
+[*Loop* v3.14.17](https://github.com/LoopKit/LoopWorkspace/releases/tag/v3.14.17) was released on 29 December 2026.
+
+This is the first numbered release that includes building with [*Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }. With *Xcode* Cloud, *Apple* builds the *Loop* app for you and sends it to *TestFlight*. You set it up once on your iPhone, and you do not need a Mac.
+
+*Xcode* Cloud was first added to the released code on 28 December 2026, without a new version number. If you built the released code with *Xcode* Cloud before v3.14.17, your app shows v3.14.16.
+
+The *Loop* app has two changes from v3.14.16: an app built with *Xcode* Cloud now shows when it expires, and an occasional crash when you open the app is fixed.
+
+#### v3.14.17 Highlights
+
+**All Users**
+
+* Fixes an occasional crash when you open the *Loop* app
+    * You do not need to build again because of this crash
+    * If it happens with an older version, open the app again until it stays open
+
+**Xcode Cloud Users**
+
+* The *Loop* app now shows when it expires, and warns you before it stops working
+    * Apps built with *Xcode* Cloud before this release do neither
+    * If you have one of those, [build again](../build/xcode-cloud-update.md#build-again){: target="_blank" } and install the new build
+* The build script is ready for [automatic builds](../build/xcode-cloud-update.md#automatic-builds){: target="_blank" }
+
+**Browser Build Users**
+
+* If your app expires soon, use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" }; building with a browser is not recommended right now
+* Otherwise, you do not need to build again yet
+
+#### v3.14.17 PRs Included
+
+??? abstract "PRs included in v3.14.17 (click to open)"
+
+    [LoopWorkspace PR 644](https://github.com/LoopKit/LoopWorkspace/pull/644) added the changes in v3.14.17 to `main`, except for LoopWorkspace PR 639, which was added to `main` on 28 December 2026. Most users do not need this level of detail.
+
+    | Area | PR | Change |
+    |:--|:--|:--|
+    | Loop app | [Loop PR 2775](https://github.com/LoopKit/Loop/pull/2775) | Show the expiration date in apps built with *Xcode* Cloud; it is the build time plus 90 days<br>Same fix as [Loop PR 2765](https://github.com/LoopKit/Loop/pull/2765) |
+    | Loop app | [Loop PR 2776](https://github.com/LoopKit/Loop/pull/2776) | Register the log export task once, while the app starts; registering it late or twice could crash the app<br>Adapted from [Loop PR 2658](https://github.com/LoopKit/Loop/pull/2658) |
+    | Xcode Cloud | [LoopWorkspace PR 639](https://github.com/LoopKit/LoopWorkspace/pull/639) | Prepare *Loop* for building with *Xcode* Cloud |
+    | Xcode Cloud | [LoopWorkspace PR 641](https://github.com/LoopKit/LoopWorkspace/pull/641) | Optional automatic updates: when `LOOP_AUTO_UPDATE` is `1`, each build adds the newest code without changing the fork; first made in the `dev` branch |
 
 - - -
 
