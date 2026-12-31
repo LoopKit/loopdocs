@@ -69,15 +69,15 @@ The Glucose Chart shows your glucose readings and the *Loop* prediction in your 
 
 The chart goes forward from now through your insulin duration, so you can see where *Loop* thinks your glucose will end up. It goes back in time as far as the screen allows; turn your phone sideways to see further back.
 
-Your [Correction Range](therapy-settings.md#correction-range) shows as a blue bar. A single-value range, such as 100-100 mg/dL, gives a narrower bar. When an override is on, a darker blue bar shows its correction range.
+Your [Correction Range](therapy-settings.md#correction-range) shows as a blue bar. A single-value range, such as 100-100 mg/dL, gives a narrower bar. When a preset is on, a darker blue bar shows its correction range.
 
 !!! question "Why is my Prediction so High?"
     New Loopers are often worried when they bolus for a meal and *Loop* then lowers basal and predicts a high glucose.
 
-    That prediction shows what would happen if *Loop* took no further action. The recommended meal bolus keeps near-term glucose above your Glucose Safety Limit. As the food is absorbed and glucose rises, *Loop* gives more insulin once your glucose is above the low end of your correction range. You can also bolus earlier yourself, or set an override with a lower correction range for a few hours.
+    That prediction shows what would happen if *Loop* took no further action. The recommended meal bolus keeps near-term glucose above your Glucose Safety Limit. As the food is absorbed and glucose rises, *Loop* gives more insulin once your glucose is above the low end of your correction range. You can also bolus earlier yourself, or start a preset with a lower correction range for a few hours.
 
 !!! warning "Negative Glucose Prediction"
-    A very negative glucose prediction usually means an [Override](../operation/features/overrides.md#avoid-extreme-insulin-needs-setting){: target="_blank" } with a tiny Overall Insulin Needs percentage is on.
+    A very negative glucose prediction usually means a [Preset](../operation/features/overrides.md#avoid-extreme-insulin-needs-setting){: target="_blank" } with a tiny Overall Insulin Needs percentage is on.
 
     * Don't panic: it is only a prediction. Follow the link above.
 
@@ -104,7 +104,7 @@ Tap the Glucose Chart to open the Predicted Glucose chart.
 
 === "Loop 4"
 
-    ![MISSING SCREENSHOT: Loop 4 Predicted Glucose chart](img/loop4-predicted-glucose.png){width="250"}
+    ![Loop 4 Predicted Glucose screen with the chart at the top and the list of parts below](img/loop4-predicted-glucose.png){width="250"}
     {align="center"}
 
     Tap the Glucose chart to see the parts that make up the *Loop* prediction. Tap any part to show its effect as a dashed line on the chart.
@@ -112,15 +112,17 @@ Tap the Glucose Chart to open the Predicted Glucose chart.
     In *Loop* 4:
 
     * The forecast includes a pump suspend or manual temp basal that is still running
-    * When the Guard + Runway Algorithm Experiment is on, this screen shows what it changed
+    * Algorithm Experiments you turn on are added to the list
+        * **Guard + Runway v2** (on in the picture above): the dotted line is the lower forecast *Loop* uses to check for lows; the dashed line is still your prediction
+        * **Slow Retrospective Correction**: shows how much it changed your insulin sensitivity
 
 !!! note "Display Only"
     Tapping a part does not change the *Loop* prediction. It only changes the chart so you can compare the effects.
 
 !!! tip "Algorithm Experiments"
-    Integral Retrospective Correction (IRC) is one of the Algorithm Experiments. When it is on, the Predicted Glucose chart shows both the retrospective and integral retrospective parts, as in the picture above. When it is off (the default), only the retrospective part is used.
+    Integral Retrospective Correction (IRC) is one of the Algorithm Experiments. When it is on, the Predicted Glucose chart shows both the retrospective and integral retrospective parts, as in the picture in the `Loop 3` tab. When it is off (the default), only the retrospective part is used.
 
-    The example above shows IRC helping *Loop* "put on the brakes" earlier, for a soft landing in the correction range. IRC is known for helping when you are stuck high, but it also helps when glucose drops faster than *Loop* expects.
+    That example shows IRC helping *Loop* "put on the brakes" earlier, for a soft landing in the correction range. IRC is known for helping when you are stuck high, but it also helps when glucose drops faster than *Loop* expects.
 
 ### Active Insulin Chart
 
@@ -198,7 +200,7 @@ Sometimes communication is cut off at a critical moment. Then the [Loop Alert - 
     * **Total Insulin Delivery**: insulin delivered since midnight, compared with what you usually have by this time
     * **Insulin Delivery Log**: every dose, newest first; tap `Filter` to show all doses or only the ones you started
         * A meal bolus shows the recommended amount and the carbs it was for
-        * Tap a dose to see its details, including why *Loop* gave it. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
+        * Tap a dose to see its details. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
     * **+** (top right): log insulin you took another way, such as an injection
     * If no pump is added, the *Loop* 3 screen (see the `Loop 3` tab) is shown instead
 
@@ -230,7 +232,7 @@ The toolbar is always at the bottom of the main screen, in portrait and landscap
 
 === "Loop 3"
 
-    ![Loop Toolbar showing meal entry, pre-meal, bolus, override and settings icons](img/toolbar.png){width="400"}
+    ![Loop Toolbar showing meal entry, pre-meal, bolus, presets and settings icons](img/toolbar.png){width="400"}
     {align="center"}
 
     From left to right, the icons are:
@@ -239,7 +241,7 @@ The toolbar is always at the bottom of the main screen, in portrait and landscap
         * _If you used to enter carbs on a Medtronic pump or in another open-source system, such as Trio or AAPS: *Loop* does not read carbs from a Medtronic pump or Nightscout, so use the meal entry tool._
     * **Pre-Meal Range**: start the [Pre-Meal Range](../operation/features/premeal.md){: target="_blank" } for one hour or until you enter carbs; the plate turns dark green while it is on
     * **Bolus**: open the [Bolus](../operation/features/bolus.md){: target="_blank" } tool
-    * **Overrides**: start a saved or custom [Override](../operation/features/overrides.md){: target="_blank" }, or cancel the one that is on; the heart turns dark blue while one is on
+    * **Presets** (also called overrides): start a saved or custom [Preset](../operation/features/overrides.md){: target="_blank" }, or cancel the one that is on; the heart turns dark blue while one is on
     * **Loop Settings**: change your [*Loop* settings](settings.md){: target="_blank" }
 
 === "Loop 4"

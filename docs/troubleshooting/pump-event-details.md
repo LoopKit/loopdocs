@@ -12,10 +12,18 @@ Each pump event, such as a bolus or temp basal, has details you can look at in t
 
 === "Loop 4"
 
-    ![MISSING SCREENSHOT: Loop 4 details for one dose in the Insulin Delivery Log](img/loop4-insulin-dose-detail.png){width="250"}
+    ![Loop 4 Insulin Event screen with the details for one automatic bolus and a Delete Dose button](img/loop4-insulin-dose-detail.png){width="250"}
     {align="center"}
 
-    Tap the Active Insulin chart on the main screen to open the Insulin screen. Tap a dose in the Insulin Delivery Log to see its details in plain language, including why *Loop* gave it.
+    Tap the Active Insulin chart on the main screen to open the Insulin screen. Tap a dose in the Insulin Delivery Log to see its details. The picture above shows an automatic bolus of 0.05 U.
+
+    * **Mutable**: `Yes` means the dose is still in progress and the amount can change; `No` means it is final
+    * **Insulin Delivery**: the amount delivered; for a basal, it shows only after the dose is final
+
+    Tap anywhere in the details to see the full record stored by the app. For a dose *Loop* decided on, the record includes the information behind that decision. It is technical and meant for troubleshooting.
+
+    !!! warning "Delete Dose"
+        Do not tap `Delete Dose` unless you are sure the insulin was not given. *Loop* stops counting a deleted dose as active insulin, so it may give you more insulin to make up for it.
 
 ## *Loop* 3 Examples
 
