@@ -2,6 +2,8 @@
 
 The app expires 90 days after it was built. With automatic builds, *Apple* builds the app for you every week. You still need to install a new build from *TestFlight* onto your phone before the old one expires.
 
+These pages use the shortcut on your iPhone. If you set up with the bookmark on a computer, see [Use the Bookmark Again](xcode-cloud-computer.md#use-the-bookmark-again){: target="_blank" }.
+
 ## Automatic Builds
 
 !!! info "For the *Loop* App Only, at This Time"
