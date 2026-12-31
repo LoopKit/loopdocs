@@ -48,9 +48,13 @@ This release is for people who build with [*Xcode* Cloud](../build/xcode-cloud.m
     * Fix or remove that customization, then build again; see [The Build Failed Because of a Customization](../build/xcode-cloud-errors.md#the-build-failed-because-of-a-customization){: target="_blank" }
 * Customizations in the older `build_loop_auto.yml` file are not used; move them to `build_loop.yml`
 
+**Xcode Cloud Users without Customizations**
+
+* If you have v3.14.17, you do not need to build again
+
 **All Other Users**
 
-* If you have v3.14.17, there is no change to the app; you do not need to update
+* You do not need to build again unless your app is about to expire
 
 #### v3.14.18 PRs Included
 
