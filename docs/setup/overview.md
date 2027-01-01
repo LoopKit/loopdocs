@@ -35,7 +35,7 @@ When you build over your existing *Loop* app, there is no onboarding. The app ju
 
 If the *Loop* app is new on that phone, follow the steps for [Brand New Loopers](#brand-new-loopers).
 
-!!! info "*Loop* 4"
+!!! info "`dev` Branch (*Loop* 4)"
     When you move to *Loop* 4, the main screen looks different and there are many new features, such as redesigned Presets, Glucose Alerts and Statistics. *Loop* 4 also adds a new option in Algorithm Experiments. Pages that differ for *Loop* 4 have `Loop 3` and `Loop 4` tabs.
 
     Before you move, read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }.

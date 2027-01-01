@@ -87,7 +87,7 @@ Tap the Glucose Chart to open the Predicted Glucose chart.
 
 === "Loop 3"
 
-    The Predicted Glucose chart shows the parts that make up the *Loop* prediction. The GIF below shows how the chart changes when you turn off one part.
+    The Predicted Glucose chart shows the parts that make up the *Loop* prediction. The GIF below shows how the chart changes when you turn Insulin off and on.
 
     ![Tap Graph of Blood Glucose to reveal separate elements of prediction selectable to demonstrate effects](img/glucose_hidden.gif){width="250"}
     {align="center"}
@@ -102,27 +102,30 @@ Tap the Glucose Chart to open the Predicted Glucose chart.
 
     Tap any part to show its effect as a dashed line. Suspension of Insulin Delivery shows how long you could safely delay a site change or suspend your pump.
 
+    !!! tip "Algorithm Experiments"
+        Integral Retrospective Correction (IRC) is a recommended Algorithm Experiment. It is off until you turn it on. When it is on, the Retrospective Correction part of the list has an extra line, `Integral effect`, as in the GIF above.
+
+        IRC is known for helping when you are stuck high, but it also helps when glucose drops faster than *Loop* expects.
+
 === "Loop 4"
 
     ![Loop 4 Predicted Glucose screen with the chart at the top and the list of parts below](img/loop4-predicted-glucose.png){width="250"}
     {align="center"}
 
-    Tap the Glucose chart to see the parts that make up the *Loop* prediction. Tap any part to show its effect as a dashed line on the chart.
+    Tap the Glucose chart to see the parts that make up the *Loop* prediction. Scroll down to see the whole list. Tap any part to show its effect as a dashed line on the chart.
 
-    In *Loop* 4:
+    The forecast includes a pump suspend or manual temp basal that is still running.
 
-    * The forecast includes a pump suspend or manual temp basal that is still running
-    * Algorithm Experiments you turn on are added to the list
-        * **Guard + Runway v2** (on in the picture above): the dotted line is the lower forecast *Loop* uses to check for lows; the dashed line is still your prediction
-        * **Slow Retrospective Correction**: shows how much it changed your insulin sensitivity
+    !!! tip "Algorithm Experiments"
+        The picture above has two optional Algorithm Experiments turned on. Both are off by default. An experiment shows in the list only when it is on.
+
+        * **Guard + Runway v2**: makes *Loop* more careful about lows when your glucose has been changing a lot, and can give a little more automatic insulin when you are high and steady
+            * The dotted line is the lower forecast *Loop* uses to check for lows; the dashed line is still your prediction
+        * **Slow Retrospective Correction**: adjusts your insulin sensitivity when your glucose over the last 3 days does not match what your settings predict
+            * The list shows how much your insulin sensitivity was changed
 
 !!! note "Display Only"
     Tapping a part does not change the *Loop* prediction. It only changes the chart so you can compare the effects.
-
-!!! tip "Algorithm Experiments"
-    Integral Retrospective Correction (IRC) is one of the Algorithm Experiments. When it is on, the Predicted Glucose chart shows both the retrospective and integral retrospective parts, as in the picture in the `Loop 3` tab. When it is off (the default), only the retrospective part is used.
-
-    That example shows IRC helping *Loop* "put on the brakes" earlier, for a soft landing in the correction range. IRC is known for helping when you are stuck high, but it also helps when glucose drops faster than *Loop* expects.
 
 ### Active Insulin Chart
 
@@ -191,15 +194,18 @@ Sometimes communication is cut off at a critical moment. Then the [Loop Alert - 
 
 === "Loop 4"
 
-    Tap the Active Insulin chart to open the Insulin screen.
+    Tap the Active Insulin chart to open the Insulin screen. What you see depends on your [Dosing Strategy](settings.md#dosing-strategy):
 
-    ![Loop 4 Insulin screen with current delivery, total insulin delivery and the insulin delivery log](img/loop4-insulin-log.png){width="250"}
+    * **Automatic Bolus** (left), the recommended choice: increases in insulin are a combination of manual and automatic boluses
+    * **Temp Basal Only** (right), which some people prefer: increases in insulin are a combination of manual boluses and higher basal rates, so there is no last automatic bolus
+
+    ![two Loop 4 Insulin screens: Automatic Bolus dosing strategy on the left, Temp Basal Only on the right](img/loop4-insulin-log.png){width="500"}
     {align="center"}
 
     * **Current Delivery**: what the pump is doing now, the current basal rate and the last automatic bolus
     * **Total Insulin Delivery**: insulin delivered since midnight, compared with what you usually have by this time
     * **Insulin Delivery Log**: every dose, newest first; tap `Filter` to show all doses or only the ones you started
-        * A meal bolus shows the recommended amount and the carbs it was for
+        * A meal bolus shows the recommended amount and the carbs it was for (right)
         * Tap a dose to see its details. For more, see [Pump Event Details](../troubleshooting/pump-event-details.md){: target="_blank" }.
     * **+** (top right): log insulin you took another way, such as an injection
     * If no pump is added, the *Loop* 3 screen (see the `Loop 3` tab) is shown instead
@@ -223,7 +229,7 @@ The Active Carbohydrates chart shows the carbs *Loop* uses to predict glucose. A
 
 The carb entries screen also shows the Insulin Counteraction Effects (ICE) chart. Read both [Meal Entry](../operation/features/carbs.md){: target="_blank" } and [Insulin Counteraction Effects](../operation/features/ice.md){: target="_blank" }; this is an important idea.
 
-!!! info "*Loop* 4"
+!!! info "`dev` Branch (*Loop* 4)"
     In *Loop* 4, the meal details show two full days of meal entries.
 
 ## Toolbar

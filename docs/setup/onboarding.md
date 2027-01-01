@@ -297,7 +297,7 @@ When you build over your existing *Loop* app, there is no onboarding. The app ju
 
 You only go through onboarding when the *Loop* app is new on that phone. Follow the [Onboarding Steps](#onboarding-steps). If you use Nightscout, you can import your settings, see [Connect Loop to Nightscout](#connect-loop-to-nightscout).
 
-!!! info "*Loop* 4"
+!!! info "`dev` Branch (*Loop* 4)"
     When you move to *Loop* 4, the main screen looks different and there are many new features, such as redesigned Presets, Glucose Alerts and Statistics. *Loop* 4 also adds a new option in Algorithm Experiments.
 
     Before you move, read [Status for `dev` Branch](../version/development.md#status-for-dev-branch){: target="_blank" }.
