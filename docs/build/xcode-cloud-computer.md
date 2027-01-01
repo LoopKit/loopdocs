@@ -1,26 +1,14 @@
 ## Set Up *Xcode* Cloud from a Computer
 
-Most people should [set up *Xcode* Cloud on their iPhone](xcode-cloud-setup.md){: target="_blank" }. Use this page if you want to use a computer, or if the shortcut does not work on your iPhone.
+You can [set up *Xcode* Cloud from your iPhone](xcode-cloud-setup.md){: target="_blank" }. Use this page if you want to use a computer, or if the shortcut does not work on your iPhone.
 
 After the setup, *Apple* builds the app. You still need your iPhone to install it from *TestFlight*.
 
 Before you start, read [Know This Before You Start](xcode-cloud.md#know-this-before-you-start){: target="_blank" }.
 
-## Choose One Way
-
-| | [Use the Bookmark](#use-the-bookmark) | [Use *Xcode*](#use-xcode) |
-|---|---|---|
-| **Who it is for** | Almost everyone | People who already know *Xcode* and want to do each step by hand |
-| **Computer** | Any computer with a web browser | A *Mac* with *Xcode* |
-| **Build number and *TestFlight* group** | Done for you | You do these yourself |
-| **[Automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" }** | You turn them on or off with a button | There is no button |
-
-!!! warning "Choose Before You Start"
-    **If you set up with *Xcode*, you cannot use the bookmark or the iPhone shortcut later.** Their form stops with the message "This app already has Xcode Cloud, set up some other way." It cannot start your builds or send them to your *TestFlight* group.
-
 ## Use the Bookmark
 
-The bookmark opens the same form as the iPhone shortcut. You do not need the shortcut on your iPhone.
+The bookmark opens the same form as the iPhone shortcut. You do not need the shortcut on your iPhone, but you can use either one and change between them at any time.
 
 ### Add the Bookmark
 
@@ -147,10 +135,21 @@ When *Xcode* Cloud is already set up, the form looks like this:
 
 ## Use *Xcode*
 
-!!! warning "Only If You Already Know *Xcode*"
-    These steps come from *Loop* developers. We have not tested them for *LoopDocs*, December 2026.
+Most people should [use the bookmark](#use-the-bookmark). Use *Xcode* only if you already know it and want to do each step by hand.
 
-    Read [Choose One Way](#choose-one-way) first, because you cannot switch to the bookmark or the shortcut later. If you already set up *Xcode* Cloud with one of those, do not use these steps.
+| | Bookmark | *Xcode* |
+|---|---|---|
+| **Computer** | Any computer with a web browser | A *Mac* with *Xcode* |
+| **Build number and *TestFlight* group** | Done for you | You do these yourself |
+| **[Automatic builds](xcode-cloud-update.md#automatic-builds){: target="_blank" }** | You turn them on or off with a button | There is no button |
+
+!!! warning "You Cannot Switch Later"
+    If you set up with *Xcode*, the bookmark and the iPhone shortcut will not work for you later. If you try, you see the message "This app already has Xcode Cloud, set up some other way."
+
+    If you already set up *Xcode* Cloud with the bookmark or the shortcut, do not use these steps.
+
+!!! info "Not Tested for *LoopDocs*"
+    These steps come from *Loop* developers. We have not tested them for *LoopDocs*, December 2026.
 
 ??? abstract "Steps to Set Up with *Xcode* (click to open/close)"
     **What You Need**
