@@ -131,8 +131,10 @@ Tap **Set Up Shortcut** and type your *GitHub* username. The keyboard covers the
 ![the username is typed, and a red ring marks the X above the keyboard](img/xcode-cloud-username.png){width="300"}
 {align="center"}
 
-!!! warning "If you use a *GitHub* Organization"
-    If you created a free *GitHub* Organization when you [created your *GitHub* Account](../browser/secrets.md#create-a-free-github-organization){: target="_blank" }, then you must use your *GitHub* `organization name`, not your personal account username. If you do not know your *GitHub* `organization name`, you can use *GitHub's* documentation on [Accessing an organization](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization) to locate it.
+!!! info "Only If You Used Browser Build with a *GitHub* Organization"
+    Did you make a [free *GitHub* organization](../browser/secrets.md#create-a-free-github-organization){: target="_blank" } for Browser Build? If your fork is there, type the organization name, not your personal username.
+
+    The name is in the address of your fork: `https://github.com/NAME/LoopWorkspace`. *GitHub* also shows [how to find your organization](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization){: target="_blank" }.
 
 #### Do Not Tap the Play Button
 
