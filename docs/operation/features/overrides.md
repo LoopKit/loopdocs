@@ -261,7 +261,7 @@ A preset works only while you are Looping. Its changes are not saved to your pum
     While the preset is on:
 
     * The heart has a blue square around it
-    * The [HUD Status Row](../../setup/displays.md#hud-status-row) shows the name of the preset
+    * The [HUD Status Row](../../setup/status-details.md#hud-status-row) shows the name of the preset
     * The Glucose Chart has a darker blue bar that shows the preset's range and how long it lasts
 
     ![Loop 3 main screen with an active preset](img/override-enacted.PNG){width="300"}
@@ -358,7 +358,7 @@ A preset does not need an end time. You can set it to stay on until you turn it 
 
 === "Loop 3"
 
-    Hold your phone upright and tap the preset name in the [HUD Status Row](../../setup/displays.md#hud-status-row). You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only this time. The saved preset stays the same.
+    Hold your phone upright and tap the preset name in the [HUD Status Row](../../setup/status-details.md#hud-status-row). You can change how long the preset lasts, the insulin needs or the correction range. The changes apply only this time. The saved preset stays the same.
 
     If you change insulin needs, *Loop* also recalculates some past effects, such as IOB. See [Recalculate When Needs Change](#recalculate-when-needs-change).
 

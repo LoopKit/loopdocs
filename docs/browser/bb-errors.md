@@ -1,3 +1,8 @@
+!!! warning "Building with a Browser Is Not Recommended Right Now"
+    As of December 2026, most actions at *GitHub* fail because of a lack of resources at *GitHub*. It is not related to your configuration.
+
+    * Use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead
+
 ## Help with Errors
 
 !!! important "Get Help, Not Frustrated"
@@ -182,7 +187,7 @@ The automatic build actions are scheduled every Sunday, but *GitHub* often disab
 
 If you previously disabled building manually, then follow the instructions [here](automatic.md#disable-automatic-actions) but select (rather than unselect) the workflow scope in order to enable automated builds.  
 
-!!! note "*Loop* 4"
+!!! note "`dev` Branch (*Loop* 4)"
     In the `dev` branch, there is no automatic build, so you always start `4. Build Loop` by hand. If it shows as disabled, enable it first, as shown above. See [Automatic Build](automatic.md#automatic-build){: target="_blank" }.
 
 

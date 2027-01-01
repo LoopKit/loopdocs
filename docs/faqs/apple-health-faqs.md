@@ -1,6 +1,8 @@
 ## How does *Loop* use *Apple* HealthKit?
 
-*Loop* uses *Apple* HealthKit as long term storage for glucose, insulin and carbohydrates.  But there is more going on than simple storage.
+The *Loop* app keeps its own storage of your glucose, insulin and carbohydrates. It writes a copy to *Apple* Health, which is a useful way to see your data.
+
+*Loop* can also read glucose and insulin that you or another app add to *Apple* Health. *Loop* adds them to its own storage and uses them.
 
 It is important that permissions for *Loop* be properly configured for the Health app.
 
@@ -27,7 +29,7 @@ To view the list of data stored in Health
 ### Apple Health Storage
 
 !!! question "Is Apple Health access Required?"
-    There is internal *Loop* storage of all data required for the app to operate: 7 days of history for *Loop* 3 and 90 days for *Loop* 4. So using Apple Health for data storage is not 100% required for the app to operate, but it is very useful and recommended.
+    No. *Loop* does not use *Apple* Health for storage. Everything the app needs is in its own storage: 7 days of history for *Loop* 3 and 90 days for *Loop* 4. Access to *Apple* Health is still recommended, because it lets you see your data there, for longer than *Loop* keeps it.
 
     If you do not give Loop permission to use Apple Health, you will see no records in the Health app from Loop for carbohydrates, insulin or glucose. LoopDocs assumes permission was enabled to Apple Health.
 
@@ -72,34 +74,45 @@ The relationship between *Loop* and *Apple* HealthKit is very important to under
 
 
 !!! abstract "Developer Notes: Pump Events and Insulin Delivery"
-    *Loop* stores Pump Events separately from Insulin Delivery. With permissions set to allow *Loop* to read insulin from Health (recommended), the Insulin Delivery store contains doses entered from Health as well as the subset of pump events that represent doses.
+    *Loop* has two internal stores for insulin: Pump Events and Insulin Delivery. The Insulin Delivery store contains the pump events that represent doses. If you allow *Loop* to read insulin from Health (recommended), doses that other apps add to Health are added to this store too.
 
-    Pump Events are displayed by tapping an insulin chart on the main screen and viewing the Event History tab.
+    In *Loop* 3, Pump Events are displayed by tapping an insulin chart on the main screen and viewing the Event History tab.
 
     When you delete a pump event using the Event History interface in *Loop*, the associated entry in Insulin Delivery is not deleted.
 
 #### Bolus
 
-* When *Loop* commands the pump to provide a bolus, either manual or automatic, it is shown in the `Event History` and in the Health app insulin data list
-    * It may take a loop cycle or two to show up in Health, but it will appear
-* When you add insulin, such as from an injection, to the Health app, *Loop* reads it and adds it to IOB
-    * It will not be added to the Event History because this is not a pump event
-    * The *Loop* app lets you add non-pump insulin from within the app. If Health permissions allow it, the *Loop* app also reads insulin added to the Health app and includes it in IOB, but it is better to enter non-pump insulin directly in the *Loop* app
-* If you delete an entry from the `Event History` list, but leave that same entry in Health, *Loop* reads it back from Health
-    * It will not show up in the Event History, but it will still contribute to IOB
-    * You must delete a pump event from both `Event History` and Health data; it is best if you do this within one loop cycle
-    * If that dose showed up in `Event History` but you could not find it in Health, look again after the next loop cycle
-* If you delete an entry from Health, but leave that same entry in `Event History`, *Loop* reports it to Health again
-    * You must delete a pump event from both the `Event History` list and Health data; it is best if you do this within one loop cycle
+=== "Loop 3"
 
-!!! tip "Pro Tip"
-    Write on a piece of paper the times and values you think you should delete.
+    * When *Loop* commands the pump to provide a bolus, either manual or automatic, it is shown in the `Event History` and in the Health app insulin data list
+        * It may take a loop cycle or two to show up in Health, but it will appear
+    * When you add insulin, such as from an injection, to the Health app, *Loop* reads it and adds it to IOB
+        * It will not be added to the Event History because this is not a pump event
+        * The *Loop* app lets you add non-pump insulin from within the app. If Health permissions allow it, the *Loop* app also reads insulin added to the Health app and includes it in IOB, but it is better to enter non-pump insulin directly in the *Loop* app
+    * If you delete an entry from the `Event History` list, but leave that same entry in Health, *Loop* still counts that dose, because it is also in the internal Insulin Delivery store
+        * It will not show up in the Event History, but it will still contribute to IOB
+        * You must delete a pump event from both `Event History` and Health data; it is best if you do this within one loop cycle
+        * If that dose showed up in `Event History` but you could not find it in Health, look again after the next loop cycle
+    * If you delete an entry from Health, but leave that same entry in `Event History`, *Loop* reports it to Health again
+        * You must delete a pump event from both the `Event History` list and Health data; it is best if you do this within one loop cycle
 
-    Look at those values in both `Event History` and Health Insulin data list.
+    !!! tip "Pro Tip"
+        Write on a piece of paper the times and values you think you should delete.
 
-    Record what *Loop* is reporting as IOB.
+        Look at those values in both `Event History` and Health Insulin data list.
 
-    Review the values one more time, and then delete those entries in both places. Review IOB again. If you made a mistake, you can refer to that written list and adjust appropriately.
+        Record what *Loop* is reporting as IOB.
+
+        Review the values one more time, and then delete those entries in both places. Review IOB again. If you made a mistake, you can refer to that written list and adjust appropriately.
+
+=== "Loop 4"
+
+    * When *Loop* commands the pump to provide a bolus, either manual or automatic, it is shown in the Insulin Delivery Log and in the Health app insulin data list
+        * It may take a loop cycle or two to show up in Health
+    * To record insulin from another source, such as an injection, tap **+** on the Insulin screen in the *Loop* app
+    * To remove insulin that was not given, delete the dose in the *Loop* app; *Loop* also removes it from Health
+        * Follow the steps in [Remove Insulin That Was Not Given](../troubleshooting/pump-event-details.md#remove-insulin-that-was-not-given)
+    * If you delete a dose only in Health, *Loop* still counts it if *Loop* recorded that dose
 
 #### Basal
 

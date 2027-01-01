@@ -184,6 +184,7 @@ nav:
     - 'Therapy Settings': 'setup/therapy-settings.md'
     - 'Optional: Services': 'setup/services.md'
     - 'Displays': 'setup/displays.md'
+    - 'Status Details': 'setup/status-details.md'
     - 'RileyLink Display': 'pumps/rileylink.md'
     - 'Eversense CGM': cgms/eversense.md
     - 'Dana Pump': pumps/dana.md
@@ -213,6 +214,7 @@ nav:
     - 'How to Ask for Help': 'troubleshooting/ask-for-help.md'
     - 'Loop App Crashes': 'troubleshooting/loop-crashing.md'
     - 'Red Loop': 'troubleshooting/red-loop.md'
+    - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
     - 'Pod Pairing Failures': 'troubleshooting/pod-pairing.md'
     - 'Omnipod Faults': 'troubleshooting/omnipod-faults.md'
     - 'MDT Pump Errors': 'troubleshooting/pump-errors.md'

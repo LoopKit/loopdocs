@@ -111,7 +111,7 @@ In a few seconds, the [Medtrum Nano Screen](#medtrum-nano-screen) opens.
 
 ## Medtrum Nano Screen
 
-To open the Medtrum Nano screen, tap the pump icon in the [HUD](../setup/displays.md#pump-status-icon){: target="_blank" } at the top of the *Loop* main screen.
+To open the Medtrum Nano screen, tap the pump icon in the [HUD](../setup/status-details.md#pump-status-icon){: target="_blank" } at the top of the *Loop* main screen.
 
 ![consolidated view of the status and command screen for Metrum Nano pumps](img/medtrum-screen.svg){width="300"}
 {align="center"}
@@ -124,7 +124,7 @@ The top of the screen summarizes the patch:
     * The bar is blue for at least the first 48 hours
     * It turns orange in the last 24 hours before expiration
     * After expiration, it turns red and the text shows the time until the patch stops delivering insulin
-    * The orange and red warnings also show on the [Pump Status Icon](../setup/displays.md#pump-status-icon){: target="_blank" } in the HUD
+    * The orange and red warnings also show on the [Pump Status Icon](../setup/status-details.md#pump-status-icon){: target="_blank" } in the HUD
 * **Basal rate**: the insulin rate being delivered now
 * **Insulin Remaining**: the reservoir level
 
@@ -146,7 +146,7 @@ Tap **Suspend Insulin Delivery** and choose 30 minutes, 1 hour, 1.5 hours or 2 h
     ![pump status icon when suspended](../setup/img/pump-alert-suspended.svg){width="150"}
     {align="center"}
 
-* You can also tap the [HUD Status Row](../setup/displays.md#hud-status-row){: target="_blank" } message to resume delivery
+* You can also tap the [HUD Status Row](../setup/status-details.md#hud-status-row){: target="_blank" } message to resume delivery
 
     ![status row message when pump is suspended](../setup/img/status-row-pump-suspended.svg){width="300"}
     {align="center"}
@@ -246,7 +246,7 @@ If the patch goes over Max hourly insulin or Max daily insulin, it suspends deli
 
 ### Patch Time
 
-The *Loop* app compares the patch time zone with the phone time zone. See [Time Zone](../setup/displays.md#time-zone){: target="_blank" } for how the *Loop* app handles pump time.
+The *Loop* app compares the patch time zone with the phone time zone. See [Time Zone](../setup/status-details.md#time-zone){: target="_blank" } for how the *Loop* app handles pump time.
 
 The Pump Time section shows the patch time and when it was last checked. When the patch time and phone time don't match:
 

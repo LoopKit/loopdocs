@@ -5,7 +5,7 @@
 * *GitHub* usually disables the automatic build schedule for the *Loop* app, so expect to build by hand
 * Some people still get automatic builds; if you are one of them, see [Scheduled Builds](#scheduled-builds) and keep checking *TestFlight*
 
-!!! note "*Loop* 4"
+!!! note "`dev` Branch (*Loop* 4)"
     In the `dev` branch, which will become [*Loop* 4](../version/development.md#status-for-dev-branch){: target="_blank" }, there is no automatic build at all. You always start `4. Build Loop` by hand.
 
 ## Build Each Month {#manual-action-for-automatic-build}
@@ -100,7 +100,7 @@ For *Loop* 3, `4. Build Loop` has a weekly schedule, but *GitHub* usually disabl
 * On the second Sunday of the month, it builds even without new code, so *TestFlight* always has a recent build
 * If *GitHub* disables the action, the scheduled run does not happen at all: no build, no warning email and no new entry in your Actions list
 
-!!! note "*Loop* 4"
+!!! note "`dev` Branch (*Loop* 4)"
     In the `dev` branch, there is no schedule. Only the `SCHEDULED_SYNC` variable matters; see [Modify Automatic Building](#modify-automatic-building).
 
 ### Skipped Build
@@ -157,7 +157,7 @@ You can change what `4. Build Loop` does with two variables, `SCHEDULED_SYNC` an
 
 A scheduled run that does not build still shows in your Actions list, as cancelled. A build you start by hand always builds; only `SCHEDULED_SYNC` changes what it does.
 
-!!! note "*Loop* 4"
+!!! note "`dev` Branch (*Loop* 4)"
     In the `dev` branch, there are no scheduled runs, so `SCHEDULED_BUILD` has no effect. Set `SCHEDULED_SYNC` to `false` if you do not want a build you start by hand to update your fork first.
 
 ### How to configure a variable

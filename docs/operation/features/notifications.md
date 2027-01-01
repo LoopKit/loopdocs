@@ -131,7 +131,7 @@ Select your desired notification level for low reservoir
 
 ## Empty Reservoir
 
-* The *Loop* app reports No Insulin on the [Heads-Up-Display](../../setup/displays.md#pump-status-icon).
+* The *Loop* app reports No Insulin on the [Heads-Up-Display](../../setup/status-details.md#pump-status-icon).
 
 ![pump alert - red exclamation point with phrase no insulin](../../setup/img/pump-alert-no-insulin.svg){width="125"}
 {align="center"}
