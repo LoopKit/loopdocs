@@ -87,6 +87,9 @@ You click the bookmark twice, on two different *Apple* websites.
 
 **Set up the builds:**
 
+!!! warning "If you use a *GitHub* Organization"
+   If you created a free *GitHub* Organization when you [created your *GitHub* Account](../browser/secrets.md#create-a-free-github-organization){: target="_blank" }, then you must use your *GitHub* `organization name` in Step 5, not your personal account username. If you do not know your *GitHub* `organization name`, you can use *GitHub's* documentation on [Accessing an organization](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization) to locate it.
+
 1. In the same browser, open [App Store Connect](https://appstoreconnect.apple.com/apps){: target="_blank" }
 1. Sign in if *Apple* asks you to
 1. Check that the address at the top of the window starts with `appstoreconnect.apple.com`, and stay on that page
