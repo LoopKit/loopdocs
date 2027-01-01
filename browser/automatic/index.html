@@ -1097,6 +1097,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../setup/status-details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Status Details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../pumps/rileylink/" class="md-nav__link">
         
   
@@ -1977,6 +2005,34 @@
     
   
     Red Loop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../troubleshooting/pump-event-details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pump Event Details
   
 
     
@@ -5078,7 +5134,7 @@
 <li>Some people still get automatic builds; if you are one of them, see <a href="#scheduled-builds">Scheduled Builds</a> and keep checking <em><abbr title="Apple's app for installing apps that are not in the App Store; used when you build with Xcode Cloud or with a browser">TestFlight</abbr></em></li>
 </ul>
 <div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
+<p class="admonition-title"><code>dev</code> Branch (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4)</p>
 <p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, which will become <a href="../../version/development/#status-for-dev-branch" target="_blank"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</a>, there is no automatic build at all. You always start <code>4. Build Loop</code> by hand.</p>
 </div>
 <h2 id="manual-action-for-automatic-build">Build Each Month<a class="headerlink" href="#manual-action-for-automatic-build" title="Anchor link to this Header on this Page">&para;</a></h2>
@@ -5174,7 +5230,7 @@
 <li>If <em><abbr title="a website that stores the code for apps such as Loop, and your own copy of that code">GitHub</abbr></em> disables the action, the scheduled run does not happen at all: no build, no warning email and no new entry in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list</li>
 </ul>
 <div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
+<p class="admonition-title"><code>dev</code> Branch (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4)</p>
 <p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there is no schedule. Only the <code>SCHEDULED_SYNC</code> variable matters; see <a href="#modify-automatic-building">Modify Automatic Building</a>.</p>
 </div>
 <h3 id="skipped-build">Skipped Build<a class="headerlink" href="#skipped-build" title="Anchor link to this Header on this Page">&para;</a></h3>
@@ -5304,7 +5360,7 @@
 </table>
 <p>A scheduled run that does not build still shows in your <abbr title="a custom application for the GitHub Actions platform that performs a complex but frequently repeated task; specifically used to build Loop from a browser">Actions</abbr> list, as cancelled. A build you start by hand always builds; only <code>SCHEDULED_SYNC</code> changes what it does.</p>
 <div class="admonition note">
-<p class="admonition-title"><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4</p>
+<p class="admonition-title"><code>dev</code> Branch (<em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4)</p>
 <p>In the <code>dev</code> <abbr title="one version of the code in a repository; for the Loop app, main is the released version and dev is the development version">branch</abbr>, there are no scheduled runs, so <code>SCHEDULED_BUILD</code> has no effect. Set <code>SCHEDULED_SYNC</code> to <code>false</code> if you do not want a build you start by hand to update your <abbr title="your own copy of the code for an app, stored in your GitHub account">fork</abbr> first.</p>
 </div>
 <h3 id="how-to-configure-a-variable">How to configure a variable<a class="headerlink" href="#how-to-configure-a-variable" title="Anchor link to this Header on this Page">&para;</a></h3>

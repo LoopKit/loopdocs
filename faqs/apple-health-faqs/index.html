@@ -1097,6 +1097,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../setup/status-details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Status Details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../pumps/rileylink/" class="md-nav__link">
         
   
@@ -1977,6 +2005,34 @@
     
   
     Red Loop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../troubleshooting/pump-event-details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pump Event Details
   
 
     
@@ -4982,7 +5038,8 @@
   <h1>Apple Health FAQs</h1>
 
 <h2 id="how-does-loop-use-apple-healthkit">How does <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> use <em>Apple</em> HealthKit?<a class="headerlink" href="#how-does-loop-use-apple-healthkit" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> uses <em>Apple</em> HealthKit as long term storage for glucose, insulin and carbohydrates.  But there is more going on than simple storage.</p>
+<p>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app keeps its own storage of your glucose, insulin and carbohydrates. It writes a copy to <em>Apple</em> Health, which is a useful way to see your data.</p>
+<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> can also read glucose and insulin that you or another app add to <em>Apple</em> Health. <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> adds them to its own storage and uses them.</p>
 <p>It is important that permissions for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> be properly configured for the Health app.</p>
 <ul>
 <li>See <a href="../../setup/onboarding/#apple-health-permissions" target="_blank">Apple Health Permissions</a></li>
@@ -5013,7 +5070,7 @@
 <h3 id="apple-health-storage">Apple Health Storage<a class="headerlink" href="#apple-health-storage" title="Anchor link to this Header on this Page">&para;</a></h3>
 <div class="admonition question">
 <p class="admonition-title">Is Apple Health access Required?</p>
-<p>There is internal <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> storage of all data required for the app to operate: 7 days of history for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 and 90 days for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. So using Apple Health for data storage is not 100% required for the app to operate, but it is very useful and recommended.</p>
+<p>No. <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> does not use <em>Apple</em> Health for storage. Everything the app needs is in its own storage: 7 days of history for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3 and 90 days for <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 4. Access to <em>Apple</em> Health is still recommended, because it lets you see your data there, for longer than <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> keeps it.</p>
 <p>If you do not give <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> permission to use Apple Health, you will see no records in the Health app from <abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr> for carbohydrates, insulin or glucose. LoopDocs assumes permission was enabled to Apple Health.</p>
 </div>
 <h2 id="healthkit-plots">HealthKit Plots<a class="headerlink" href="#healthkit-plots" title="Anchor link to this Header on this Page">&para;</a></h2>
@@ -5045,11 +5102,14 @@
 </div>
 <div class="admonition abstract">
 <p class="admonition-title">Developer Notes: Pump Events and Insulin Delivery</p>
-<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> stores Pump Events separately from Insulin Delivery. With permissions set to allow <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> to read insulin from Health (recommended), the Insulin Delivery store contains doses entered from Health as well as the subset of pump events that represent doses.</p>
-<p>Pump Events are displayed by tapping an insulin chart on the main screen and viewing the <abbr title="record of pump events (bolus or temp basal) reported and used by Loop">Event History</abbr> tab.</p>
+<p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> has two internal stores for insulin: Pump Events and Insulin Delivery. The Insulin Delivery store contains the pump events that represent doses. If you allow <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> to read insulin from Health (recommended), doses that other apps add to Health are added to this store too.</p>
+<p>In <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> 3, Pump Events are displayed by tapping an insulin chart on the main screen and viewing the <abbr title="record of pump events (bolus or temp basal) reported and used by Loop">Event History</abbr> tab.</p>
 <p>When you delete a pump event using the <abbr title="record of pump events (bolus or temp basal) reported and used by Loop">Event History</abbr> interface in <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, the associated entry in Insulin Delivery is not deleted.</p>
 </div>
 <h4 id="bolus">Bolus<a class="headerlink" href="#bolus" title="Anchor link to this Header on this Page">&para;</a></h4>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1"><abbr title="Loop version 3.x, the released version of the Loop app">Loop 3</abbr></label><label for="__tabbed_1_2"><abbr title="the next major version of the Loop app, being tested in the dev branch">Loop 4</abbr></label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
 <ul>
 <li>When <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> commands the pump to provide a bolus, either manual or automatic, it is shown in the <code>Event History</code> and in the Health app insulin data list<ul>
 <li>It may take a loop cycle or two to show up in Health, but it will appear</li>
@@ -5060,7 +5120,7 @@
 <li>The <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app lets you add non-pump insulin from within the app. If Health permissions allow it, the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app also reads insulin added to the Health app and includes it in <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr>, but it is better to enter non-pump insulin directly in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</li>
 </ul>
 </li>
-<li>If you delete an entry from the <code>Event History</code> list, but leave that same entry in Health, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> reads it back from Health<ul>
+<li>If you delete an entry from the <code>Event History</code> list, but leave that same entry in Health, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> still counts that dose, because it is also in the internal Insulin Delivery store<ul>
 <li>It will not show up in the <abbr title="record of pump events (bolus or temp basal) reported and used by Loop">Event History</abbr>, but it will still contribute to <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr></li>
 <li>You must delete a pump event from both <code>Event History</code> and Health data; it is best if you do this within one loop cycle</li>
 <li>If that dose showed up in <code>Event History</code> but you could not find it in Health, look again after the next loop cycle</li>
@@ -5077,6 +5137,23 @@
 <p>Look at those values in both <code>Event History</code> and Health Insulin data list.</p>
 <p>Record what <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> is reporting as <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr>.</p>
 <p>Review the values one more time, and then delete those entries in both places. Review <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr> again. If you made a mistake, you can refer to that written list and adjust appropriately.</p>
+</div>
+</div>
+<div class="tabbed-block">
+<ul>
+<li>When <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> commands the pump to provide a bolus, either manual or automatic, it is shown in the Insulin Delivery Log and in the Health app insulin data list<ul>
+<li>It may take a loop cycle or two to show up in Health</li>
+</ul>
+</li>
+<li>To record insulin from another source, such as an injection, tap <strong>+</strong> on the Insulin screen in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app</li>
+<li>To remove insulin that was not given, delete the dose in the <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> app; <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> also removes it from Health<ul>
+<li>Follow the steps in <a href="../../troubleshooting/pump-event-details/#remove-insulin-that-was-not-given">Remove Insulin That Was Not Given</a></li>
+</ul>
+</li>
+<li>If you delete a dose only in Health, <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> still counts it if <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> recorded that dose</li>
+</ul>
+</div>
+</div>
 </div>
 <h4 id="basal">Basal<a class="headerlink" href="#basal" title="Anchor link to this Header on this Page">&para;</a></h4>
 <p><em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em> keeps track of how much basal is delivered so the <abbr title="Insulin on Board, affects automated insulin delivery: the current active insulin (above or below the basal rate) that Loop calculates and uses for glucose prediction">IOB</abbr> is properly reported. In older versions of <em><abbr title="With a capital L, Loop is one of several open-source automated insulin delivery (OS-AID) systems">Loop</abbr></em>, there may be occasional display glitches, but the <strong>internal</strong> accounting is correct and updates every <abbr title="typically 5 minutes: new CGM reading, prediction update, pump update and, if in Closed Loop, dosing update if needed">Loop Cycle</abbr>.</p>
