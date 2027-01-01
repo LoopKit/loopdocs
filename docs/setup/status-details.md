@@ -92,6 +92,9 @@ The graphic below shows the result of tapping on the CGM icon when using a Dexco
 
 ### Pump Status Icon
 
+!!! info "`dev` Branch (*Loop* 4)"
+    In *Loop* 4, the basal delivery part of the icon no longer shows the difference from your scheduled basal rate. An arrow shows whether insulin delivery is increased, decreased or as scheduled. The pictures here are from *Loop* 3 and will be updated soon.
+
 The nominal pump icon displays high-level status information for the pump with two main components: left side is the basal delivery status and right side is the reservoir status. For Pods, a lifecycle line is displayed underneath the pump icon during the last 24 hours of nominal pod life.
 
 * The basal delivery status displays the enacted temp basal change relative to the scheduled basal.  For example, for a scheduled basal of 0.45 U/hr
@@ -165,6 +168,9 @@ The *Loop* app will display this warning modal screen if it detects a problem wi
 {align="center"}
 
 ### HUD Status Row
+
+!!! info "`dev` Branch (*Loop* 4)"
+    In *Loop* 4, an active preset has its own row, a blue banner at the top of the main screen, above the CGM, Loop and Pump Icons. The Status Row no longer shows presets, so you can see an active preset and a Status Row message, such as a bolus in progress, at the same time. Tap the banner to see or end the preset. See [Presets](../operation/features/overrides.md){: target="_blank" }.
 
 The Status Row is located immediately below the CGM, Loop and Pump Icons and is used to provide status, action buttons and information. The messages in the table are in order of priority. For example, a `No Recent Glucose` message is displayed even when a preset is active.
 

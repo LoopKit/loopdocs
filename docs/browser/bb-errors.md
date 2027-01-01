@@ -1,3 +1,8 @@
+!!! warning "Building with a Browser Is Not Recommended Right Now"
+    As of December 2026, most actions at *GitHub* fail because of a lack of resources at *GitHub*. It is not related to your configuration.
+
+    * Use [Build with *Xcode* Cloud](../build/xcode-cloud.md){: target="_blank" } instead
+
 ## Help with Errors
 
 !!! important "Get Help, Not Frustrated"

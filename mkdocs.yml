@@ -214,12 +214,12 @@ nav:
     - 'How to Ask for Help': 'troubleshooting/ask-for-help.md'
     - 'Loop App Crashes': 'troubleshooting/loop-crashing.md'
     - 'Red Loop': 'troubleshooting/red-loop.md'
+    - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
     - 'Pod Pairing Failures': 'troubleshooting/pod-pairing.md'
     - 'Omnipod Faults': 'troubleshooting/omnipod-faults.md'
     - 'MDT Pump Errors': 'troubleshooting/pump-errors.md'
     - 'MDT Pump Battery': 'operation/features/battery.md'
     - 'Dana (RS/-i) FAQ': 'troubleshooting/dana-faq.md'
-    - 'Pump Event Details': 'troubleshooting/pump-event-details.md'
 - Build:
     - 'Choose How to Build': 'build/build-overview.md'
     - 'Build with Xcode Cloud':
