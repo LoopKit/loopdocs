@@ -131,6 +131,9 @@ Tap **Set Up Shortcut** and type your *GitHub* username. The keyboard covers the
 ![the username is typed, and a red ring marks the X above the keyboard](img/xcode-cloud-username.png){width="300"}
 {align="center"}
 
+!!! warning "If you use a *GitHub* Organization"
+    If you created a free *GitHub* Organization when you [created your *GitHub* Account](../browser/secrets.md#create-a-free-github-organization){: target="_blank" }, then you must use your *GitHub* `organization name`, not your personal account username. If you do not know your *GitHub* `organization name`, you can use *GitHub's* documentation on [Accessing an organization](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization) to locate it.
+
 #### Do Not Tap the Play Button
 
 After you tap Add Shortcut, you may see the shortcut with a large play button. Do not tap it, because the shortcut works only from the Share list in Safari. If you did tap it, nothing is wrong: tap **OK** and continue with the setup guide.
