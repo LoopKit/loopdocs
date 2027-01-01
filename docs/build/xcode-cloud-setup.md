@@ -131,6 +131,11 @@ Tap **Set Up Shortcut** and type your *GitHub* username. The keyboard covers the
 ![the username is typed, and a red ring marks the X above the keyboard](img/xcode-cloud-username.png){width="300"}
 {align="center"}
 
+!!! info "Only If You Used Browser Build with a *GitHub* Organization"
+    Did you make a [free *GitHub* organization](../browser/secrets.md#create-a-free-github-organization){: target="_blank" } for Browser Build? If your fork is there, type the organization name, not your personal username.
+
+    The name is in the address of your fork: `https://github.com/NAME/LoopWorkspace`. *GitHub* also shows [how to find your organization](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization){: target="_blank" }.
+
 #### Do Not Tap the Play Button
 
 After you tap Add Shortcut, you may see the shortcut with a large play button. Do not tap it, because the shortcut works only from the Share list in Safari. If you did tap it, nothing is wrong: tap **OK** and continue with the setup guide.

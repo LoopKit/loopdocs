@@ -113,6 +113,7 @@ You click the bookmark twice, on two different *Apple* websites.
     {align="center"}
 
 1. Choose your team, type your *GitHub* username, and make sure the branch is right
+    * If you made a [free *GitHub* organization](../browser/secrets.md#create-a-free-github-organization){: target="_blank" } for Browser Build and your fork is there, type the organization name instead; *GitHub* shows [how to find it](https://docs.github.com/en/account-and-profile/how-tos/organization-membership/accessing-an-organization){: target="_blank" }
 1. Click **Check**, then continue with [Finish the Setup](#finish-the-setup)
 
 ### Finish the Setup
@@ -131,6 +132,7 @@ Other pages tell you to run the shortcut on your iPhone, for example to [build a
 1. Sign in if *Apple* asks you to, and stay on that page
 1. Click the bookmark **Set Up Loop Builds**
 1. Type your *GitHub* username, make sure the branch is right, and click **Check**
+    * Use the same name as when you set up *Xcode* Cloud
 
 When *Xcode* Cloud is already set up, the form looks like this:
 
